@@ -64,14 +64,34 @@ func told() -> Dictionary:
 func _gui_input(event: InputEvent) -> void:
 	if event is InputEventMouseMotion:
 		_mouse = get_global_transform() * event.position
+	elif event is InputEventMouseButton and event.pressed and event.button_index == MOUSE_BUTTON_LEFT:
+		var key := _cell_at(event.position)
+		if not _clickable(key):
+			return
+		accept_event()
+		app.sound.ui("ui.confirm")
+		if key == "rooms":
+			app.enter_online()
+		else:
+			app.confirm_start_matching()
+
+func _cell_at(at: Vector2) -> String:
+	for key: String in _cells:
+		if _cells[key].has_point(at):
+			return key
+	return ""
+
+func _clickable(key: String) -> bool:
+	if key.is_empty() or app.system.dialog != null or not told().has(key) or _clear() <= 0.0:
+		return false
+	if key == "rooms":
+		return app.screen == "home"
+	return not app.matchmaker.queued() and app.online == null and app.bot_room == null
 
 ## The count under the mouse ("" none).
 func pointed() -> String:
 	if _inside and is_visible_in_tree():
-		var x: float = (get_global_transform().affine_inverse() * _mouse).x
-		for key: String in _cells:
-			if x >= _cells[key].position.x and x < _cells[key].end.x:
-				return key
+		return _cell_at(get_global_transform().affine_inverse() * _mouse)
 	return ""
 
 ## What `key`'s caption says: 在线, with who is matching and who is fighting once the server has
@@ -97,6 +117,7 @@ func _process(delta: float) -> void:
 	_take()
 	var values := told()
 	var over := pointed()
+	mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND if _clickable(over) else Control.CURSOR_ARROW
 	if over == "online":
 		app.look_at_counts()
 	for key: String in KEYS:

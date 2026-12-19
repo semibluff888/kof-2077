@@ -2230,6 +2230,14 @@ func _on_online_desync(frame: int) -> void:
 	if online != null and online.is_host():
 		net_flow.go_room("desync")
 
+## The online count is a shortcut, so ask before joining the queue from another page.
+func confirm_start_matching() -> void:
+	var confirm := func() -> void:
+		system.close_dialog()
+		start_matching()
+	system.open_dialog({"id": "start_matching", "heading": "开始天梯匹配？",
+		"buttons": [["start_matching_confirm", "确定", confirm], ["start_matching_cancel", "取消", system.close_dialog]]})
+
 ## 天梯匹配: this game queues in the background (the status bar says 正在搜索对手 and the time), once the
 ## player has a nickname (asked for the first time); the queue takes players only, so it waits for
 ## a sign-up still running. Nothing without a relay server, online or while matching already.
