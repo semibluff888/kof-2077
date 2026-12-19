@@ -4,7 +4,7 @@
 
 ## 下载正式版
 
-[下载 KOF2077 v1.0.0](https://github.com/semibluff888/kof-2077/releases/tag/v1.0.0) · Windows x64 / macOS 通用版。解压对应平台的游戏包即可运行，无需安装 Godot。
+[下载 KOF2077 v1.0.1](https://github.com/semibluff888/kof-2077/releases/tag/v1.0.1) · Windows x64 / macOS 通用版。解压对应平台的游戏包即可运行，无需安装 Godot。
 
 ## 从源码运行
 
