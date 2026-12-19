@@ -1,0 +1,1192 @@
+{
+  "atlas": "ambient.png",
+  "atlas_scale": 1.5,
+  "sprites": {
+    "boy_0": {
+      "region": [
+        1267,
+        233,
+        52,
+        92
+      ],
+      "pivot": [
+        27.6,
+        92.0
+      ]
+    },
+    "boy_1": {
+      "region": [
+        1327,
+        233,
+        36,
+        92
+      ],
+      "pivot": [
+        21.4,
+        92.0
+      ]
+    },
+    "boy_2": {
+      "region": [
+        1371,
+        233,
+        34,
+        92
+      ],
+      "pivot": [
+        15.8,
+        92.0
+      ]
+    },
+    "boy_3": {
+      "region": [
+        1142,
+        233,
+        36,
+        93
+      ],
+      "pivot": [
+        15.9,
+        93.0
+      ]
+    },
+    "boy_4": {
+      "region": [
+        1413,
+        233,
+        56,
+        92
+      ],
+      "pivot": [
+        28.6,
+        92.0
+      ]
+    },
+    "boy_5": {
+      "region": [
+        1477,
+        233,
+        42,
+        92
+      ],
+      "pivot": [
+        21.4,
+        92.0
+      ]
+    },
+    "boy_6": {
+      "region": [
+        1527,
+        233,
+        30,
+        92
+      ],
+      "pivot": [
+        15.1,
+        92.0
+      ]
+    },
+    "boy_7": {
+      "region": [
+        1186,
+        233,
+        30,
+        93
+      ],
+      "pivot": [
+        15.5,
+        93.0
+      ]
+    },
+    "fountain": {
+      "region": [
+        4,
+        4,
+        628,
+        221
+      ],
+      "pivot": [
+        0.0,
+        0.0
+      ]
+    },
+    "girl_0": {
+      "region": [
+        1787,
+        233,
+        55,
+        90
+      ],
+      "pivot": [
+        25.5,
+        90.0
+      ]
+    },
+    "girl_1": {
+      "region": [
+        1850,
+        233,
+        31,
+        90
+      ],
+      "pivot": [
+        17.0,
+        90.0
+      ]
+    },
+    "girl_2": {
+      "region": [
+        1605,
+        233,
+        29,
+        91
+      ],
+      "pivot": [
+        15.2,
+        91.0
+      ]
+    },
+    "girl_3": {
+      "region": [
+        1565,
+        233,
+        32,
+        92
+      ],
+      "pivot": [
+        16.6,
+        92.0
+      ]
+    },
+    "girl_4": {
+      "region": [
+        1642,
+        233,
+        58,
+        91
+      ],
+      "pivot": [
+        26.3,
+        91.0
+      ]
+    },
+    "girl_5": {
+      "region": [
+        1708,
+        233,
+        33,
+        91
+      ],
+      "pivot": [
+        18.8,
+        91.0
+      ]
+    },
+    "girl_6": {
+      "region": [
+        1749,
+        233,
+        30,
+        91
+      ],
+      "pivot": [
+        15.7,
+        91.0
+      ]
+    },
+    "girl_7": {
+      "region": [
+        1224,
+        233,
+        35,
+        93
+      ],
+      "pivot": [
+        18.6,
+        93.0
+      ]
+    },
+    "lamp_a": {
+      "region": [
+        640,
+        4,
+        99,
+        213
+      ],
+      "pivot": [
+        0.0,
+        0.0
+      ]
+    },
+    "lamp_b": {
+      "region": [
+        842,
+        4,
+        126,
+        208
+      ],
+      "pivot": [
+        0.0,
+        0.0
+      ]
+    },
+    "lamp_c": {
+      "region": [
+        976,
+        4,
+        118,
+        208
+      ],
+      "pivot": [
+        0.0,
+        0.0
+      ]
+    },
+    "lamp_d": {
+      "region": [
+        747,
+        4,
+        87,
+        213
+      ],
+      "pivot": [
+        0.0,
+        0.0
+      ]
+    },
+    "pair_0": {
+      "region": [
+        48,
+        233,
+        74,
+        105
+      ],
+      "pivot": [
+        36.2,
+        105.0
+      ]
+    },
+    "pair_1": {
+      "region": [
+        273,
+        233,
+        62,
+        104
+      ],
+      "pivot": [
+        32.7,
+        104.0
+      ]
+    },
+    "pair_2": {
+      "region": [
+        343,
+        233,
+        62,
+        104
+      ],
+      "pivot": [
+        32.9,
+        104.0
+      ]
+    },
+    "pair_3": {
+      "region": [
+        615,
+        233,
+        62,
+        103
+      ],
+      "pivot": [
+        34.2,
+        103.0
+      ]
+    },
+    "pair_4": {
+      "region": [
+        413,
+        233,
+        80,
+        104
+      ],
+      "pivot": [
+        38.9,
+        104.0
+      ]
+    },
+    "pair_5": {
+      "region": [
+        130,
+        233,
+        64,
+        105
+      ],
+      "pivot": [
+        34.1,
+        105.0
+      ]
+    },
+    "pair_6": {
+      "region": [
+        202,
+        233,
+        63,
+        105
+      ],
+      "pivot": [
+        34.5,
+        105.0
+      ]
+    },
+    "pair_7": {
+      "region": [
+        501,
+        233,
+        63,
+        104
+      ],
+      "pivot": [
+        34.6,
+        104.0
+      ]
+    },
+    "pigeon": {
+      "region": [
+        100,
+        347,
+        41,
+        38
+      ],
+      "pivot": [
+        27.3,
+        38.0
+      ]
+    },
+    "pigeon_down": {
+      "region": [
+        149,
+        347,
+        47,
+        33
+      ],
+      "pivot": [
+        24.5,
+        33.0
+      ]
+    },
+    "pigeon_glide": {
+      "region": [
+        261,
+        347,
+        62,
+        22
+      ],
+      "pivot": [
+        28.2,
+        22.0
+      ]
+    },
+    "pigeon_look": {
+      "region": [
+        52,
+        347,
+        40,
+        39
+      ],
+      "pivot": [
+        27.9,
+        39.0
+      ]
+    },
+    "pigeon_peck": {
+      "region": [
+        204,
+        347,
+        49,
+        24
+      ],
+      "pivot": [
+        25.2,
+        24.0
+      ]
+    },
+    "pigeon_up": {
+      "region": [
+        4,
+        347,
+        40,
+        45
+      ],
+      "pivot": [
+        18.1,
+        45.0
+      ]
+    },
+    "pointer": {
+      "region": [
+        1911,
+        4,
+        32,
+        108
+      ],
+      "pivot": [
+        17.5,
+        108.0
+      ]
+    },
+    "pointer_point": {
+      "region": [
+        1951,
+        4,
+        56,
+        107
+      ],
+      "pivot": [
+        23.5,
+        107.0
+      ]
+    },
+    "reader": {
+      "region": [
+        4,
+        233,
+        36,
+        106
+      ],
+      "pivot": [
+        19.2,
+        106.0
+      ]
+    },
+    "reader_laugh": {
+      "region": [
+        572,
+        233,
+        35,
+        104
+      ],
+      "pivot": [
+        17.4,
+        104.0
+      ]
+    },
+    "runner_0": {
+      "region": [
+        685,
+        233,
+        67,
+        96
+      ],
+      "pivot": [
+        35.4,
+        96.0
+      ]
+    },
+    "runner_1": {
+      "region": [
+        910,
+        233,
+        71,
+        95
+      ],
+      "pivot": [
+        39.8,
+        95.0
+      ]
+    },
+    "runner_2": {
+      "region": [
+        1966,
+        233,
+        72,
+        85
+      ],
+      "pivot": [
+        39.7,
+        85.0
+      ]
+    },
+    "runner_3": {
+      "region": [
+        989,
+        233,
+        67,
+        95
+      ],
+      "pivot": [
+        35.2,
+        95.0
+      ]
+    },
+    "runner_4": {
+      "region": [
+        1064,
+        233,
+        70,
+        94
+      ],
+      "pivot": [
+        39.7,
+        94.0
+      ]
+    },
+    "runner_5": {
+      "region": [
+        1889,
+        233,
+        69,
+        87
+      ],
+      "pivot": [
+        39.6,
+        87.0
+      ]
+    },
+    "runner_6": {
+      "region": [
+        760,
+        233,
+        67,
+        96
+      ],
+      "pivot": [
+        34.5,
+        96.0
+      ]
+    },
+    "runner_7": {
+      "region": [
+        835,
+        233,
+        67,
+        96
+      ],
+      "pivot": [
+        35.5,
+        96.0
+      ]
+    },
+    "teacher": {
+      "region": [
+        1818,
+        4,
+        31,
+        114
+      ],
+      "pivot": [
+        16.3,
+        114.0
+      ]
+    },
+    "teacher_raise": {
+      "region": [
+        1857,
+        4,
+        46,
+        113
+      ],
+      "pivot": [
+        18.3,
+        113.0
+      ]
+    },
+    "trunk_a": {
+      "region": [
+        1102,
+        4,
+        200,
+        173
+      ],
+      "pivot": [
+        0.0,
+        0.0
+      ]
+    },
+    "trunk_b": {
+      "region": [
+        1514,
+        4,
+        143,
+        164
+      ],
+      "pivot": [
+        0.0,
+        0.0
+      ]
+    },
+    "trunk_c": {
+      "region": [
+        1665,
+        4,
+        145,
+        159
+      ],
+      "pivot": [
+        0.0,
+        0.0
+      ]
+    },
+    "trunk_d": {
+      "region": [
+        1310,
+        4,
+        196,
+        173
+      ],
+      "pivot": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "actors": [
+    {
+      "kind": "walker",
+      "frames": [
+        "boy_0",
+        "boy_1",
+        "boy_2",
+        "boy_3",
+        "boy_4",
+        "boy_5",
+        "boy_6",
+        "boy_7"
+      ],
+      "variants": [
+        [
+          "boy_0",
+          "boy_1",
+          "boy_2",
+          "boy_3",
+          "boy_4",
+          "boy_5",
+          "boy_6",
+          "boy_7"
+        ],
+        [
+          "girl_0",
+          "girl_1",
+          "girl_2",
+          "girl_3",
+          "girl_4",
+          "girl_5",
+          "girl_6",
+          "girl_7"
+        ]
+      ],
+      "path": [
+        [
+          -0.02999,
+          0.68813
+        ],
+        [
+          1.02999,
+          0.68813
+        ]
+      ],
+      "speed": 42,
+      "stride": 52,
+      "period": 96,
+      "phase": 6,
+      "pause": [
+        0.4,
+        4
+      ],
+      "pause_frame": 2,
+      "pause_chance": 0.35
+    },
+    {
+      "kind": "walker",
+      "frames": [
+        "pair_0",
+        "pair_1",
+        "pair_2",
+        "pair_3",
+        "pair_4",
+        "pair_5",
+        "pair_6",
+        "pair_7"
+      ],
+      "path": [
+        [
+          1.02999,
+          0.69066
+        ],
+        [
+          -0.02999,
+          0.69066
+        ]
+      ],
+      "direction": 1,
+      "speed": 34,
+      "stride": 46,
+      "period": 124,
+      "phase": 44
+    },
+    {
+      "kind": "walker",
+      "frames": [
+        "girl_0",
+        "girl_1",
+        "girl_2",
+        "girl_3",
+        "girl_4",
+        "girl_5",
+        "girl_6",
+        "girl_7"
+      ],
+      "variants": [
+        [
+          "girl_0",
+          "girl_1",
+          "girl_2",
+          "girl_3",
+          "girl_4",
+          "girl_5",
+          "girl_6",
+          "girl_7"
+        ],
+        [
+          "boy_0",
+          "boy_1",
+          "boy_2",
+          "boy_3",
+          "boy_4",
+          "boy_5",
+          "boy_6",
+          "boy_7"
+        ]
+      ],
+      "path": [
+        [
+          1.02999,
+          0.68687
+        ],
+        [
+          -0.02999,
+          0.68687
+        ]
+      ],
+      "speed": 40,
+      "stride": 50,
+      "period": 110,
+      "phase": 81
+    },
+    {
+      "kind": "walker",
+      "frames": [
+        "runner_0",
+        "runner_1",
+        "runner_2",
+        "runner_3",
+        "runner_4",
+        "runner_5",
+        "runner_6",
+        "runner_7"
+      ],
+      "path": [
+        [
+          -0.02999,
+          0.68939
+        ],
+        [
+          1.02999,
+          0.68939
+        ]
+      ],
+      "speed": 120,
+      "stride": 92,
+      "period": 73,
+      "phase": 30
+    },
+    {
+      "kind": "idle",
+      "frames": [
+        "reader"
+      ],
+      "at": [
+        0.37121,
+        0.69192
+      ],
+      "scale": 0.82,
+      "breathe": 0.008,
+      "alt": {
+        "frames": [
+          "reader_laugh"
+        ],
+        "every": 9,
+        "hold": 2.4,
+        "phase": 3
+      }
+    },
+    {
+      "kind": "idle",
+      "frames": [
+        "pointer"
+      ],
+      "at": [
+        0.38321,
+        0.69318
+      ],
+      "scale": 0.82,
+      "flip": true,
+      "breathe": 0.008,
+      "phase": 1.3,
+      "alt": {
+        "frames": [
+          "pointer_point"
+        ],
+        "every": 13,
+        "hold": 2.2,
+        "phase": 8
+      }
+    },
+    {
+      "kind": "idle",
+      "frames": [
+        "teacher"
+      ],
+      "at": [
+        0.62658,
+        0.69192
+      ],
+      "flip": true,
+      "breathe": 0.007,
+      "breathe_period": 5,
+      "alt": {
+        "frames": [
+          "teacher_raise"
+        ],
+        "every": 16,
+        "hold": 2.0,
+        "phase": 11
+      }
+    },
+    {
+      "kind": "perch",
+      "frames": [
+        "pigeon"
+      ],
+      "alt": {
+        "frames": [
+          "pigeon_peck",
+          "pigeon",
+          "pigeon_peck",
+          "pigeon_look"
+        ],
+        "every": 4.5,
+        "hold": 2.2,
+        "phase": 0.7
+      },
+      "fly_frames": [
+        "pigeon_up",
+        "pigeon_glide",
+        "pigeon_down",
+        "pigeon_glide"
+      ],
+      "fps": 11,
+      "at": [
+        0.38889,
+        0.75884
+      ],
+      "sit": 19,
+      "fly": 3.4,
+      "loop": [
+        150,
+        85
+      ],
+      "layer": 2
+    },
+    {
+      "kind": "perch",
+      "frames": [
+        "pigeon"
+      ],
+      "alt": {
+        "frames": [
+          "pigeon_look",
+          "pigeon_peck",
+          "pigeon_peck"
+        ],
+        "every": 5.2,
+        "hold": 2.0,
+        "phase": 2.1
+      },
+      "fly_frames": [
+        "pigeon_up",
+        "pigeon_glide",
+        "pigeon_down",
+        "pigeon_glide"
+      ],
+      "fps": 11,
+      "at": [
+        0.39962,
+        0.76136
+      ],
+      "flip": true,
+      "sit": 19,
+      "fly": 3.4,
+      "loop": [
+        130,
+        70
+      ],
+      "phase": 0.25,
+      "layer": 2
+    },
+    {
+      "kind": "perch",
+      "frames": [
+        "pigeon"
+      ],
+      "alt": {
+        "frames": [
+          "pigeon_peck",
+          "pigeon_look"
+        ],
+        "every": 6.1,
+        "hold": 1.8,
+        "phase": 1.0
+      },
+      "fly_frames": [
+        "pigeon_up",
+        "pigeon_glide",
+        "pigeon_down",
+        "pigeon_glide"
+      ],
+      "fps": 11,
+      "at": [
+        0.60859,
+        0.75758
+      ],
+      "flip": true,
+      "sit": 27,
+      "fly": 3.8,
+      "loop": [
+        170,
+        90
+      ],
+      "phase": 9,
+      "layer": 2
+    }
+  ],
+  "lights": [
+    {
+      "at": [
+        0.47348,
+        0.5303
+      ],
+      "size": [
+        11,
+        11
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        0.55
+      ],
+      "pattern": "twinkle",
+      "phase": 0.0,
+      "rate": 1.0
+    },
+    {
+      "at": [
+        0.49242,
+        0.59343
+      ],
+      "size": [
+        11,
+        11
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        0.55
+      ],
+      "pattern": "twinkle",
+      "phase": 0.7,
+      "rate": 1.0
+    },
+    {
+      "at": [
+        0.51136,
+        0.57449
+      ],
+      "size": [
+        11,
+        11
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        0.55
+      ],
+      "pattern": "twinkle",
+      "phase": 1.3,
+      "rate": 1.0
+    },
+    {
+      "at": [
+        0.52715,
+        0.54293
+      ],
+      "size": [
+        11,
+        11
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        0.55
+      ],
+      "pattern": "twinkle",
+      "phase": 1.9,
+      "rate": 1.0
+    },
+    {
+      "at": [
+        0.48295,
+        0.63763
+      ],
+      "size": [
+        11,
+        11
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        0.55
+      ],
+      "pattern": "twinkle",
+      "phase": 2.6,
+      "rate": 1.0
+    },
+    {
+      "at": [
+        0.52083,
+        0.63131
+      ],
+      "size": [
+        11,
+        11
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        0.55
+      ],
+      "pattern": "twinkle",
+      "phase": 3.2,
+      "rate": 1.0
+    },
+    {
+      "at": [
+        0.50032,
+        0.49874
+      ],
+      "size": [
+        11,
+        11
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        0.55
+      ],
+      "pattern": "twinkle",
+      "phase": 0.4,
+      "rate": 1.0
+    },
+    {
+      "at": [
+        0.53662,
+        0.61869
+      ],
+      "size": [
+        11,
+        11
+      ],
+      "color": [
+        1.0,
+        1.0,
+        1.0,
+        0.55
+      ],
+      "pattern": "twinkle",
+      "phase": 2.2,
+      "rate": 1.0
+    }
+  ],
+  "occluders": [
+    {
+      "sprite": "trunk_a",
+      "at": [
+        0.04541,
+        0.5625
+      ]
+    },
+    {
+      "sprite": "trunk_b",
+      "at": [
+        0.231445,
+        0.5625
+      ]
+    },
+    {
+      "sprite": "trunk_c",
+      "at": [
+        0.759928,
+        0.5625
+      ]
+    },
+    {
+      "sprite": "trunk_d",
+      "at": [
+        0.914876,
+        0.5625
+      ]
+    },
+    {
+      "sprite": "lamp_a",
+      "at": [
+        0.016927,
+        0.5625
+      ]
+    },
+    {
+      "sprite": "lamp_b",
+      "at": [
+        0.185059,
+        0.5625
+      ]
+    },
+    {
+      "sprite": "lamp_c",
+      "at": [
+        0.793457,
+        0.5625
+      ]
+    },
+    {
+      "sprite": "lamp_d",
+      "at": [
+        0.967936,
+        0.5625
+      ]
+    },
+    {
+      "sprite": "fountain",
+      "at": [
+        0.435059,
+        0.527995
+      ]
+    }
+  ],
+  "weather": {}
+}

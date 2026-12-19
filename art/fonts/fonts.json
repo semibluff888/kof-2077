@@ -1,0 +1,24 @@
+{
+  "fonts": [
+    {
+      "output": "NotoSansSC-ui.ttf",
+      "bytes": 2270600,
+      "weight": 500
+    },
+    {
+      "output": "NotoSerifSC-title.ttf",
+      "bytes": 3135048,
+      "weight": 900
+    },
+    {
+      "output": "MaShanZheng-display.ttf",
+      "bytes": 5786216,
+      "weight": null
+    },
+    {
+      "output": "Oswald-numeric.ttf",
+      "bytes": 15692,
+      "weight": 700
+    }
+  ]
+}

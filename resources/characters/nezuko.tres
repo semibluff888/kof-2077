@@ -1,0 +1,95 @@
+[gd_resource type="Resource" script_class="CharacterDefinition" load_steps=30 format=3]
+
+[ext_resource type="Script" path="res://scripts/character_definition.gd" id="1"]
+[ext_resource type="Resource" path="res://moves/core/nezuko_5A.tres" id="2"]
+[ext_resource type="Resource" path="res://moves/core/nezuko_5B.tres" id="3"]
+[ext_resource type="Resource" path="res://moves/core/nezuko_5C.tres" id="4"]
+[ext_resource type="Resource" path="res://moves/core/nezuko_5D.tres" id="5"]
+[ext_resource type="Resource" path="res://moves/core/nezuko_2A.tres" id="6"]
+[ext_resource type="Resource" path="res://moves/core/nezuko_2B.tres" id="7"]
+[ext_resource type="Resource" path="res://moves/core/nezuko_2C.tres" id="8"]
+[ext_resource type="Resource" path="res://moves/core/nezuko_2D.tres" id="9"]
+[ext_resource type="Resource" path="res://moves/core/nezuko_jA.tres" id="10"]
+[ext_resource type="Resource" path="res://moves/core/nezuko_jB.tres" id="11"]
+[ext_resource type="Resource" path="res://moves/core/nezuko_jC.tres" id="12"]
+[ext_resource type="Resource" path="res://moves/core/nezuko_jD.tres" id="13"]
+[ext_resource type="Resource" path="res://moves/core/nezuko_236A.tres" id="14"]
+[ext_resource type="Resource" path="res://moves/core/nezuko_236C.tres" id="15"]
+[ext_resource type="Resource" path="res://moves/core/nezuko_623A.tres" id="16"]
+[ext_resource type="Resource" path="res://moves/core/nezuko_623C.tres" id="17"]
+[ext_resource type="Resource" path="res://moves/core/nezuko_214B.tres" id="18"]
+[ext_resource type="Resource" path="res://moves/core/nezuko_214D.tres" id="19"]
+[ext_resource type="Resource" path="res://moves/core/nezuko_super.tres" id="20"]
+[ext_resource type="Resource" path="res://moves/core/nezuko_max.tres" id="21"]
+[ext_resource type="Resource" path="res://moves/core/nezuko_throw.tres" id="22"]
+
+[ext_resource type="Resource" path="res://moves/core/nezuko_6B.tres" id="x6B"]
+[ext_resource type="Resource" path="res://moves/core/nezuko_3D.tres" id="x3D"]
+[ext_resource type="Resource" path="res://moves/core/nezuko_j236A.tres" id="xj236A"]
+[ext_resource type="Resource" path="res://moves/core/nezuko_j236C.tres" id="xj236C"]
+[ext_resource type="Resource" path="res://moves/core/nezuko_j214B.tres" id="xj214B"]
+[ext_resource type="Resource" path="res://moves/core/nezuko_j214D.tres" id="xj214D"]
+
+[ext_resource type="Resource" path="res://resources/awakening/nezuko.tres" id="awakening"]
+
+[resource]
+script = ExtResource("1")
+awakening = ExtResource("awakening")
+id = "nezuko"
+roster_order = 30
+display_name = "灶门祢豆子"
+epithet = "守护之火，永不熄灭"
+win_quote = "嗯——！"
+element_name = "血鬼术·爆血"
+role = "灵巧 · 近身压制"
+accent = Color(1.0, 0.40, 0.61, 1)
+walk_speed = 2.4
+visual_directory = "res://art/characters/nezuko/"
+model_scale = 0.95
+hit_reaction_frames = PackedInt32Array(2, 1, 3)
+state_animations = {
+"round_intro": "round_intro",
+"round_victory": "round_victory",
+"round_defeat": "round_defeat","roll_forward": "roll_forward", "roll_back": "roll_back", "throw_forward": "throw_forward", "throw_back": "throw_success", "thrown_forward": "thrown_forward", "thrown_back": "thrown", "throw_tech": "throw_tech"}
+normals = {
+"5A": ExtResource("2"),
+"5B": ExtResource("3"),
+"5C": ExtResource("4"),
+"5D": ExtResource("5"),
+"2A": ExtResource("6"),
+"2B": ExtResource("7"),
+"2C": ExtResource("8"),
+"2D": ExtResource("9"),
+"jA": ExtResource("10"),
+"jB": ExtResource("11"),
+"jC": ExtResource("12"),
+"jD": ExtResource("13")
+}
+motions = {
+"236A": ExtResource("14"),
+"236C": ExtResource("15"),
+"623A": ExtResource("16"),
+"623C": ExtResource("17"),
+"214B": ExtResource("18"),
+"214D": ExtResource("19"),
+"super": ExtResource("20"),
+"max": ExtResource("21")
+}
+throw_move = ExtResource("22")
+command_normals = {
+"6B": ExtResource("x6B"),
+"3D": ExtResource("x3D")
+}
+air_motions = {
+"j236A": ExtResource("xj236A"),
+"j236C": ExtResource("xj236C"),
+"j214B": ExtResource("xj214B"),
+"j214D": ExtResource("xj214D")
+}
+advanced_list = Array[Dictionary]([{"input": "5B > B > D", "name": "连续踢", "description": "三段连踢派生；末段仅命中可取消必杀"},
+{"input": "6 + B", "name": "踵落", "description": "跃起下劈的中段踵落；命中可接轻踢"},
+{"input": "3 + D", "name": "滑踢", "description": "贴地滑行的下段踢，命中击倒"},
+{"input": "j.A/B > j.C/D", "name": "空中连携", "description": "空中轻技接触后可接重技或空中必杀；每跳同招一次"}])
+move_list = Array[Dictionary]([{"input": "236 + A/C", "name": "爆血飞踢", "description": "突进踢击 · 游戏演绎"}, {"input": "623 + A/C", "name": "升空踢", "description": "上升对空 · 游戏演绎"}, {"input": "214 + B/D", "name": "回旋踢", "description": "回旋连踢 · 游戏演绎"}, {"input": "j.236 + A/C", "name": "爆血飞踢·落 / 鬼化 爆血飞爪·落", "description": "空中斜下俯冲；须站防，打得深可接轻踢"}, {"input": "j.214 + B/D", "name": "回旋踢·空", "description": "空中回旋两段，越过对手也能打背；命中击倒"}, {"input": "236236 + A/C", "name": "血鬼术·爆血", "description": "多段爆血 · 1格"}, {"input": "236236 + A+C", "name": "爆血·觉醒连击", "description": "短暂觉醒连击 · 2格"}])
+portrait_faces_right = true
+menu_focus_x = 0.64

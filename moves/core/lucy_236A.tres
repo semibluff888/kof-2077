@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="DuelMove" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/move_data.gd" id="1"]
+
+[ext_resource type="Resource" path="res://resources/presentation/wire_lance.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+presentation = ExtResource("2")
+display_name = "单分子线·远袭·轻"
+kind = "skill"
+startup = 11
+active = 3
+recovery = 26
+damage = 64
+hitstun = 34
+blockstun = 16
+hitstop = 6
+push = 0.6
+box = Rect2(8, -48, 65, 32)
+cancel_targets = PackedStringArray("super", "max")
+cancel_window = 26
+animation_id = "wire_lance"
+projectile_speed = 7.0
+projectile_lifetime = 24
+effect_id = "wire_lance"
+projectile_box = Rect2(-12, -8, 24, 16)
+id = "lucy_236A"

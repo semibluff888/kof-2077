@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="DuelMove" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/move_data.gd" id="1"]
+
+[ext_resource type="Resource" path="res://resources/presentation/blade.tres" id="2"]
+
+[ext_resource type="Resource" path="res://moves/core/lucy_5AA.tres" id="3"]
+
+[resource]
+script = ExtResource("1")
+presentation = ExtResource("2")
+display_name = "轻线鞭"
+kind = "light"
+level = "mid"
+startup = 5
+active = 3
+recovery = 11
+damage = 29
+hitstun = 25
+blockstun = 11
+hitstop = 4
+push = 0.55
+stance = "stand"
+animation_id = "stand_light"
+effect_id = "stand_light"
+knockdown = false
+box = Rect2(7, -52, 46, 37)
+cancel_targets = PackedStringArray("light", "heavy", "skill", "super", "max")
+follow_ups = {
+"A": ExtResource("3")
+}
+id = "lucy_5A"

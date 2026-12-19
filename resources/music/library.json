@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "tracks": {
+    "homura_movie": {
+      "title": "炎 · 电影版",
+      "file": "res://art/music/homura_movie.ogg",
+      "duration": 288.774,
+      "gain_db": 0.0,
+      "cues": {
+        "title": {
+          "start": 0.0,
+          "loop_start": 0.0,
+          "loop_end": 280.9,
+          "crossfade": 4.0
+        }
+      }
+    },
+    "tanjiro_no_uta": {
+      "title": "灶门炭治郎之歌",
+      "file": "res://art/music/tanjiro_no_uta.ogg",
+      "duration": 330.43,
+      "gain_db": 0.0,
+      "cues": {
+        "title": {
+          "start": 0.0,
+          "loop_start": 0.0,
+          "loop_end": 325.7,
+          "crossfade": 4.0
+        }
+      }
+    },
+    "hakuji_okaeri": {
+      "title": "狛治 · 欢迎回家",
+      "file": "res://art/music/hakuji_okaeri.ogg",
+      "duration": 110.016,
+      "gain_db": 0.0,
+      "cues": {
+        "title": {
+          "start": 0.0,
+          "loop_start": 0.0,
+          "loop_end": 107.4,
+          "crossfade": 3.0
+        }
+      }
+    },
+    "dota_startup": {
+      "title": "刀塔 · 开场",
+      "file": "res://art/music/dota_startup.ogg",
+      "duration": 96.47,
+      "gain_db": 0.0,
+      "cues": {
+        "title": {
+          "start": 0.0,
+          "loop_start": 0.0,
+          "loop_end": 92.0,
+          "crossfade": 3.0
+        }
+      }
+    },
+    "dota_reborn": {
+      "title": "刀塔 · 重生",
+      "file": "res://art/music/dota_reborn.ogg",
+      "duration": 199.224,
+      "gain_db": 0.0,
+      "cues": {
+        "title": {
+          "start": 0.0,
+          "loop_start": 0.0,
+          "loop_end": 195.0,
+          "crossfade": 3.0
+        }
+      }
+    },
+    "dota_menu": {
+      "title": "刀塔 · 主菜单",
+      "file": "res://art/music/dota_menu.ogg",
+      "duration": 111.203,
+      "gain_db": 0.0,
+      "cues": {
+        "title": {
+          "start": 2.2,
+          "loop_start": 2.2,
+          "loop_end": 105.5,
+          "crossfade": 3.0
+        }
+      }
+    },
+    "hashira_infinity_castle": {
+      "title": "柱结集 · 无限城之邀",
+      "file": "res://art/music/hashira_infinity_castle.ogg",
+      "duration": 346.475,
+      "gain_db": 0.0,
+      "cues": {
+        "select": {
+          "start": 172.0,
+          "loop_start": 171.08,
+          "loop_end": 336.41
+        },
+        "battle": {
+          "start": 141.25,
+          "loop_start": 141.25,
+          "loop_end": 336.27,
+          "climax": 277.22
+        }
+      }
+    },
+    "dota_hero_select": {
+      "title": "刀塔 · 英雄选择",
+      "file": "res://art/music/dota_hero_select.ogg",
+      "duration": 61.136,
+      "gain_db": 0.0,
+      "cues": {
+        "select": {
+          "start": 0.0,
+          "loop_start": 0.031429,
+          "seamless": true
+        }
+      }
+    },
+    "rengoku_kyojuro": {
+      "title": "炎柱 · 炼狱杏寿郎",
+      "file": "res://art/music/rengoku_kyojuro.ogg",
+      "duration": 97.766,
+      "gain_db": 0.0,
+      "cues": {
+        "battle": {
+          "start": 0.0,
+          "loop_start": 0.14,
+          "loop_end": 89.35,
+          "climax": 71.61
+        }
+      }
+    },
+    "hekireki_issen": {
+      "title": "霹雳一闪 · 六连",
+      "file": "res://art/music/hekireki_issen.ogg",
+      "duration": 126.977,
+      "gain_db": 0.0,
+      "cues": {
+        "battle": {
+          "start": 0.0,
+          "loop_start": 7.11,
+          "loop_end": 117.77,
+          "climax": 80.9
+        }
+      }
+    },
+    "shinobu_vs_doma": {
+      "title": "蝴蝶忍 vs 童磨",
+      "file": "res://art/music/shinobu_vs_doma.ogg",
+      "duration": 164.01,
+      "gain_db": 0.0,
+      "cues": {
+        "battle": {
+          "start": 0.0,
+          "loop_start": 28.17,
+          "loop_end": 159.92,
+          "climax": 109.9
+        }
+      }
+    },
+    "into_infinity_castle": {
+      "title": "进入无限城",
+      "file": "res://art/music/into_infinity_castle.ogg",
+      "duration": 180.069,
+      "gain_db": 0.0,
+      "cues": {
+        "battle": {
+          "start": 0.0,
+          "loop_start": 5.09,
+          "loop_end": 171.48,
+          "climax": 157.52
+        }
+      }
+    },
+    "aion_fairy": {
+      "title": "永恒之塔 · 和平精灵",
+      "file": "res://art/music/aion_fairy.ogg",
+      "duration": 169.0,
+      "gain_db": 0.0,
+      "cues": {
+        "title": {
+          "start": 0.4,
+          "loop_start": 6.36,
+          "loop_end": 166.05,
+          "crossfade": 4.0
+        }
+      }
+    },
+    "aion_magma_beast": {
+      "title": "永恒之塔 · 熔岩与野兽",
+      "file": "res://art/music/aion_magma_beast.ogg",
+      "duration": 96.5,
+      "gain_db": 0.0,
+      "cues": {
+        "battle": {
+          "start": 0.0,
+          "loop_start": 5.13,
+          "loop_end": 96.2,
+          "climax": 32.37
+        }
+      }
+    }
+  },
+  "scenes": {
+    "title": {
+      "label": "主界面",
+      "choices": [
+        "homura_movie",
+        "tanjiro_no_uta",
+        "hakuji_okaeri",
+        "dota_startup",
+        "dota_reborn",
+        "dota_menu",
+        "aion_fairy",
+        "random"
+      ],
+      "default": "dota_startup"
+    },
+    "select": {
+      "label": "选人",
+      "choices": [
+        "random",
+        "hashira_infinity_castle",
+        "dota_hero_select",
+        "follow_title"
+      ],
+      "default": "random"
+    },
+    "battle": {
+      "label": "战斗",
+      "choices": [
+        "random",
+        "rengoku_kyojuro",
+        "hashira_infinity_castle",
+        "hekireki_issen",
+        "shinobu_vs_doma",
+        "into_infinity_castle",
+        "aion_magma_beast"
+      ],
+      "default": "random"
+    }
+  },
+  "choice_labels": {
+    "random": "随机",
+    "follow_title": "延续主界面音乐"
+  },
+  "mix": {
+    "levels_db": {
+      "title": 1.0,
+      "select": -1.0,
+      "battle": -7.0,
+      "result": -12.0
+    },
+    "duck_db": {
+      "pause": -3.0,
+      "round_end": -5.0,
+      "cinematic": -14.0,
+      "match": -10.0
+    },
+    "pause_lowpass_hz": 2500.0,
+    "fades": {
+      "boot": 1.0,
+      "menu": 1.2,
+      "battle_out": 0.8,
+      "battle_in": 1.0,
+      "loop": 2.0,
+      "climax": 1.5,
+      "pause_in": 0.25,
+      "pause_out": 0.35,
+      "round_end_in": 0.15,
+      "round_restore": 1.0,
+      "cinematic_in": 0.2,
+      "cinematic_out": 1.0,
+      "result": 1.5,
+      "preview": 0.6,
+      "match_in": 0.3,
+      "match_out": 1.2
+    }
+  }
+}

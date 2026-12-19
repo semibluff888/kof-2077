@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MovePresentation" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/presentation/move_presentation.gd" id="1"]
+
+[ext_resource type="Texture2D" path="res://art/ui/super-titles/moon_promise.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+shape = "blade"
+color = Color(0.78, 0.7, 1.0, 1)
+sound_key = "net"
+trail_count = 8
+trail_alpha = 0.3
+body_opacity = 0.88
+glow_strength = 0.55
+particle_scale = 1.0
+super_tier = 2
+trail_interval = 0.03333333
+trail_lifetime = 0.24
+trail_color = Color(0.78, 0.7, 1.0, 1)
+trail_end_color = Color(0.30, 0.10, 0.48, 1)
+title_texture = ExtResource("2")

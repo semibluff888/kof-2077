@@ -1,0 +1,47 @@
+config_version=5
+
+[application]
+config/name="KOF2077"
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.7", "GL Compatibility")
+config/description="KOF2077 / 手绘动漫格斗"
+config/version="1.0.0"
+boot_splash/bg_color=Color(0.024, 0.031, 0.051, 1)
+boot_splash/show_image=false
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/size/window_width_override=1280
+window/size/window_height_override=720
+window/size/min_width=960
+window/size/min_height=540
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+window/stretch/scale_mode="fractional"
+
+[input_devices]
+joypads/ignore_joypad_on_unfocused_application=true
+
+[physics]
+common/physics_ticks_per_second=60
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+textures/default_filters/use_nearest_mipmap_filter=false
+textures/canvas_textures/default_texture_filter=1
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.025, 0.043, 0.065, 1)
+
+[editor]
+export/convert_text_resources_to_binary=false
+
+[importer_defaults]
+
+wav={
+"compress/mode": 0,
+"edit/loop_mode": 0,
+"edit/normalize": false,
+"edit/trim": false
+}

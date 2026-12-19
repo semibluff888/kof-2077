@@ -1,0 +1,35 @@
+[gd_resource type="Resource" script_class="DuelMove" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/move_data.gd" id="1"]
+
+[ext_resource type="Resource" path="res://resources/presentation/air_lance.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+presentation = ExtResource("2")
+display_name = "单分子线·坠袭·重"
+kind = "skill"
+level = "high"
+startup = 14
+active = 3
+recovery = 28
+damage = 72
+hitstun = 32
+blockstun = 14
+hitstop = 6
+push = 0.5
+stance = "air"
+animation_id = "air_lance"
+effect_id = "wire_lance"
+knockdown = true
+box = Rect2(8, -48, 65, 32)
+cancel_targets = PackedStringArray()
+projectile_speed = 5.6
+projectile_vy = 4.2
+projectile_lifetime = 44
+projectile_box = Rect2(-14, -12, 28, 24)
+landing_recovery = 16
+air_gravity_percent = 50
+air_velocity_frames = PackedInt32Array(0)
+air_velocities = PackedVector2Array(0, -1.6)
+id = "lucy_j236C"

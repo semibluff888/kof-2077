@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="StageVisual" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/presentation/stage_visual.gd" id="1"]
+[resource]
+script = ExtResource("1")
+id = "practice_dojo"
+display_name = "修炼道场"
+asset_directory = "res://art/stages/practice_dojo/"
+roster_order = 100
+practice = true

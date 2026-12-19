@@ -1,0 +1,98 @@
+[gd_resource type="Resource" script_class="CharacterDefinition" load_steps=30 format=3]
+
+[ext_resource type="Script" path="res://scripts/character_definition.gd" id="1"]
+[ext_resource type="Resource" path="res://moves/core/zenitsu_5A.tres" id="2"]
+[ext_resource type="Resource" path="res://moves/core/zenitsu_5B.tres" id="3"]
+[ext_resource type="Resource" path="res://moves/core/zenitsu_5C.tres" id="4"]
+[ext_resource type="Resource" path="res://moves/core/zenitsu_5D.tres" id="5"]
+[ext_resource type="Resource" path="res://moves/core/zenitsu_2A.tres" id="6"]
+[ext_resource type="Resource" path="res://moves/core/zenitsu_2B.tres" id="7"]
+[ext_resource type="Resource" path="res://moves/core/zenitsu_2C.tres" id="8"]
+[ext_resource type="Resource" path="res://moves/core/zenitsu_2D.tres" id="9"]
+[ext_resource type="Resource" path="res://moves/core/zenitsu_jA.tres" id="10"]
+[ext_resource type="Resource" path="res://moves/core/zenitsu_jB.tres" id="11"]
+[ext_resource type="Resource" path="res://moves/core/zenitsu_jC.tres" id="12"]
+[ext_resource type="Resource" path="res://moves/core/zenitsu_jD.tres" id="13"]
+[ext_resource type="Resource" path="res://moves/core/zenitsu_236A.tres" id="14"]
+[ext_resource type="Resource" path="res://moves/core/zenitsu_236C.tres" id="15"]
+[ext_resource type="Resource" path="res://moves/core/zenitsu_623A.tres" id="16"]
+[ext_resource type="Resource" path="res://moves/core/zenitsu_623C.tres" id="17"]
+[ext_resource type="Resource" path="res://moves/core/zenitsu_214B.tres" id="18"]
+[ext_resource type="Resource" path="res://moves/core/zenitsu_214D.tres" id="19"]
+[ext_resource type="Resource" path="res://moves/core/zenitsu_super.tres" id="20"]
+[ext_resource type="Resource" path="res://moves/core/zenitsu_max.tres" id="21"]
+[ext_resource type="Resource" path="res://moves/core/zenitsu_throw.tres" id="22"]
+
+[ext_resource type="Resource" path="res://moves/core/zenitsu_6C.tres" id="x6C"]
+[ext_resource type="Resource" path="res://moves/core/zenitsu_3C.tres" id="x3C"]
+[ext_resource type="Resource" path="res://moves/core/zenitsu_j236A.tres" id="xj236A"]
+[ext_resource type="Resource" path="res://moves/core/zenitsu_j236C.tres" id="xj236C"]
+[ext_resource type="Resource" path="res://moves/core/zenitsu_j214B.tres" id="xj214B"]
+[ext_resource type="Resource" path="res://moves/core/zenitsu_j214D.tres" id="xj214D"]
+
+[ext_resource type="Resource" path="res://resources/awakening/zenitsu.tres" id="awakening"]
+
+[resource]
+script = ExtResource("1")
+awakening = ExtResource("awakening")
+portrait_faces_right = true
+id = "zenitsu"
+roster_order = 10
+display_name = "我妻善逸"
+epithet = "雷鸣一瞬，意志不息"
+win_quote = "咦，我刚才在干什么来着？"
+element_name = "雷之呼吸"
+role = "迅速 · 居合突进"
+accent = Color(0.941, 0.773, 0.471, 1)
+walk_speed = 2.45
+visual_directory = "res://art/characters/zenitsu/"
+state_animations = {
+"round_intro": "round_intro",
+"round_victory": "round_victory",
+"round_defeat": "round_defeat","roll_forward": "roll_forward", "roll_back": "roll_back", "throw_forward": "throw_forward", "throw_back": "throw_success", "thrown_forward": "thrown_forward", "thrown_back": "thrown", "throw_tech": "throw_tech"}
+normals = {
+"5A": ExtResource("2"),
+"5B": ExtResource("3"),
+"5C": ExtResource("4"),
+"5D": ExtResource("5"),
+"2A": ExtResource("6"),
+"2B": ExtResource("7"),
+"2C": ExtResource("8"),
+"2D": ExtResource("9"),
+"jA": ExtResource("10"),
+"jB": ExtResource("11"),
+"jC": ExtResource("12"),
+"jD": ExtResource("13")
+}
+motions = {
+"236A": ExtResource("14"),
+"236C": ExtResource("15"),
+"623A": ExtResource("16"),
+"623C": ExtResource("17"),
+"214B": ExtResource("18"),
+"214D": ExtResource("19"),
+"super": ExtResource("20"),
+"max": ExtResource("21")
+}
+throw_move = ExtResource("22")
+command_normals = {
+"6C": ExtResource("x6C"),
+"3C": ExtResource("x3C")
+}
+air_motions = {
+"j236A": ExtResource("xj236A"),
+"j236C": ExtResource("xj236C"),
+"j214B": ExtResource("xj214B"),
+"j214D": ExtResource("xj214D")
+}
+advanced_list = Array[Dictionary]([{"input": "5A > A > C", "name": "雷之呼吸·贰之型 稻魂", "description": "三段派生，发生最快；命中或被防均可续段，末段可取消必杀"},
+{"input": "6 + C", "name": "雷之呼吸·伍之型 热界雷", "description": "上撩对空，压制空中招式；仅命中可取消必杀"},
+{"input": "3 + C", "name": "居合·低身斩", "description": "前滑下段，须蹲防；命中击倒"},
+{"input": "j.A/B > j.C/D", "name": "空中连携", "description": "空中轻技接触后可接重技或空中必杀；每跳同招一次"}])
+move_list = Array[Dictionary]([{"input": "236 + A/C", "name": "雷之呼吸·壹之型 霹雳一闪", "description": "直线突进；重版更远"},
+{"input": "623 + A/C", "name": "居合·上撩", "description": "快速对空（演绎技）"},
+{"input": "214 + B/D", "name": "居合·回身斩", "description": "撤步回斩（演绎技）"},
+{"input": "j.236 + A/C", "name": "雷之呼吸·壹之型 霹雳一闪·空", "description": "空中斜下突进斩；须站防，命中击倒"},
+{"input": "j.214 + B/D", "name": "雷之呼吸·肆之型 远雷", "description": "空中急停后水平闪斩；命中击倒"},
+{"input": "236236 + A/C", "name": "雷之呼吸·壹之型·霹雳一闪·六连", "description": "六段突进 · 1格"},
+{"input": "236236 + A+C", "name": "雷之呼吸·壹之型·霹雳一闪·神速", "description": "高速居合 · 2格 MAX"}])

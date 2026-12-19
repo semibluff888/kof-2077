@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="DuelMove" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/move_data.gd" id="1"]
+
+[ext_resource type="Resource" path="res://resources/presentation/rose_dive.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+presentation = ExtResource("2")
+display_name = "荆棘·蔷薇坠·轻"
+kind = "skill"
+level = "high"
+startup = 10
+active = 6
+recovery = 16
+damage = 54
+hitstun = 32
+blockstun = 15
+hitstop = 6
+push = 0.6
+stance = "air"
+animation_id = "rose_dive"
+effect_id = "body"
+knockdown = true
+box = Rect2(-6, -46, 84, 54)
+cancel_targets = PackedStringArray()
+landing_recovery = 8
+air_gravity_percent = 0
+air_velocity_frames = PackedInt32Array(0, 10, 16)
+air_velocities = PackedVector2Array(0.0, 0.0, 5.8, 3.4, 1.0, 3.0)
+id = "yor_j214B"

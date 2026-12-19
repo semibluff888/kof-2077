@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "frame": [
+    576,
+    864
+  ],
+  "gutter": 16,
+  "fps": 24.0,
+  "frames": 92,
+  "loop": {
+    "fade": 4
+  },
+  "edges": {
+    "left": true,
+    "right": true,
+    "top": true,
+    "bottom": true
+  }
+}

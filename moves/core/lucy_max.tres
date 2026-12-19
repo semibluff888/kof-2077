@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="DuelMove" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/move_data.gd" id="1"]
+
+[ext_resource type="Resource" path="res://resources/presentation/moon_promise.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+presentation = ExtResource("2")
+display_name = "月面之约"
+kind = "max"
+startup = 11
+active = 66
+recovery = 34
+damage = 289
+hitstun = 35
+blockstun = 15
+hitstop = 4
+push = 0.2
+meter_cost = 200
+freeze_frames = 18
+travel = 10.0
+knockdown = true
+hit_frames = PackedInt32Array(11, 19, 27, 38, 46, 57, 71)
+rush_turns = PackedInt32Array(17, 25, 33, 44, 52, 63)
+rush_dash = 6
+rush_reach = 56.0
+rush_float = 40.0
+rush_fling = Vector2(0.6, 4.0)
+animation_id = "moon_waltz"
+effect_id = "moon_promise"
+box = Rect2(-8, -210, 112, 205)
+id = "lucy_max"

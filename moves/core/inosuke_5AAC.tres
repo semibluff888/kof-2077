@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="DuelMove" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/move_data.gd" id="1"]
+
+[ext_resource type="Resource" path="res://resources/presentation/blade.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+presentation = ExtResource("2")
+display_name = "兽之呼吸·肆之牙 切细"
+kind = "heavy"
+level = "mid"
+startup = 8
+active = 6
+recovery = 19
+damage = 42
+hitstun = 28
+blockstun = 15
+hitstop = 6
+push = 1.1
+startup_travel = 1.2
+stance = "stand"
+animation_id = "slice_3"
+effect_id = "stand_heavy"
+knockdown = false
+hit_frames = PackedInt32Array(8, 10, 12)
+box = Rect2(6, -58, 74, 48)
+cancel_targets = PackedStringArray("skill", "super", "max")
+cancel_requires_hit = true
+id = "inosuke_5AAC"

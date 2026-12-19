@@ -1,0 +1,415 @@
+{
+  "atlas": "ambient.png",
+  "atlas_scale": 1.5,
+  "sprites": {
+    "bay_rail": {
+      "region": [
+        56,
+        4,
+        381,
+        66
+      ],
+      "pivot": [
+        0.0,
+        0.0
+      ]
+    },
+    "crow_caw": {
+      "region": [
+        913,
+        4,
+        43,
+        36
+      ],
+      "pivot": [
+        26.1,
+        36.0
+      ]
+    },
+    "crow_down": {
+      "region": [
+        1055,
+        4,
+        41,
+        27
+      ],
+      "pivot": [
+        21.8,
+        27.0
+      ]
+    },
+    "crow_glide": {
+      "region": [
+        1104,
+        4,
+        58,
+        23
+      ],
+      "pivot": [
+        24.1,
+        23.0
+      ]
+    },
+    "crow_perch": {
+      "region": [
+        964,
+        4,
+        39,
+        33
+      ],
+      "pivot": [
+        24.0,
+        33.0
+      ]
+    },
+    "crow_preen": {
+      "region": [
+        1011,
+        4,
+        36,
+        32
+      ],
+      "pivot": [
+        23.1,
+        32.0
+      ]
+    },
+    "crow_up": {
+      "region": [
+        867,
+        4,
+        38,
+        39
+      ],
+      "pivot": [
+        17.3,
+        39.0
+      ]
+    },
+    "kagaya": {
+      "region": [
+        490,
+        4,
+        42,
+        63
+      ],
+      "pivot": [
+        21.0,
+        63.0
+      ]
+    },
+    "kagaya_bow": {
+      "region": [
+        540,
+        4,
+        41,
+        60
+      ],
+      "pivot": [
+        20.2,
+        60.0
+      ]
+    },
+    "kakushi_a": {
+      "region": [
+        4,
+        4,
+        44,
+        75
+      ],
+      "pivot": [
+        16.1,
+        75.0
+      ]
+    },
+    "kakushi_a_bow": {
+      "region": [
+        589,
+        4,
+        65,
+        51
+      ],
+      "pivot": [
+        35.0,
+        51.0
+      ]
+    },
+    "kakushi_b": {
+      "region": [
+        445,
+        4,
+        37,
+        65
+      ],
+      "pivot": [
+        14.1,
+        65.0
+      ]
+    },
+    "kakushi_b_bow": {
+      "region": [
+        802,
+        4,
+        57,
+        41
+      ],
+      "pivot": [
+        30.7,
+        41.0
+      ]
+    },
+    "twin_a": {
+      "region": [
+        662,
+        4,
+        27,
+        46
+      ],
+      "pivot": [
+        13.0,
+        46.0
+      ]
+    },
+    "twin_a_turn": {
+      "region": [
+        697,
+        4,
+        27,
+        46
+      ],
+      "pivot": [
+        12.8,
+        46.0
+      ]
+    },
+    "twin_b": {
+      "region": [
+        732,
+        4,
+        27,
+        46
+      ],
+      "pivot": [
+        13.0,
+        46.0
+      ]
+    },
+    "twin_b_turn": {
+      "region": [
+        767,
+        4,
+        27,
+        46
+      ],
+      "pivot": [
+        13.1,
+        46.0
+      ]
+    }
+  },
+  "actors": [
+    {
+      "kind": "idle",
+      "frames": [
+        "kagaya"
+      ],
+      "at": [
+        0.4849,
+        0.549
+      ],
+      "breathe": 0.012,
+      "breathe_period": 4.8,
+      "alt": {
+        "frames": [
+          "kagaya_bow"
+        ],
+        "every": 17,
+        "hold": 2.6,
+        "phase": 6
+      },
+      "tint": [
+        0.86,
+        0.87,
+        0.93,
+        1
+      ]
+    },
+    {
+      "kind": "idle",
+      "frames": [
+        "twin_a"
+      ],
+      "at": [
+        0.4672,
+        0.549
+      ],
+      "breathe": 0.01,
+      "breathe_period": 3.9,
+      "phase": 1.1,
+      "alt": {
+        "frames": [
+          "twin_a_turn"
+        ],
+        "every": 11,
+        "hold": 2.2,
+        "phase": 3
+      },
+      "tint": [
+        0.86,
+        0.87,
+        0.93,
+        1
+      ]
+    },
+    {
+      "kind": "idle",
+      "frames": [
+        "twin_b"
+      ],
+      "at": [
+        0.5026,
+        0.549
+      ],
+      "breathe": 0.01,
+      "breathe_period": 4.1,
+      "phase": 2.3,
+      "alt": {
+        "frames": [
+          "twin_b_turn"
+        ],
+        "every": 13,
+        "hold": 2.0,
+        "phase": 8
+      },
+      "tint": [
+        0.86,
+        0.87,
+        0.93,
+        1
+      ]
+    },
+    {
+      "kind": "idle",
+      "frames": [
+        "kakushi_a"
+      ],
+      "at": [
+        0.392,
+        0.676
+      ],
+      "breathe": 0.008,
+      "breathe_period": 4.4,
+      "alt": {
+        "frames": [
+          "kakushi_a_bow"
+        ],
+        "every": 23,
+        "hold": 2.4,
+        "phase": 5
+      }
+    },
+    {
+      "kind": "idle",
+      "frames": [
+        "kakushi_b"
+      ],
+      "at": [
+        0.588,
+        0.676
+      ],
+      "flip": true,
+      "breathe": 0.008,
+      "breathe_period": 4.7,
+      "phase": 1.7,
+      "alt": {
+        "frames": [
+          "kakushi_b_bow"
+        ],
+        "every": 23,
+        "hold": 2.4,
+        "phase": 16
+      }
+    },
+    {
+      "kind": "perch",
+      "layer": 0,
+      "frames": [
+        "crow_perch"
+      ],
+      "at": [
+        0.6364,
+        0.3119
+      ],
+      "alt": {
+        "frames": [
+          "crow_caw",
+          "crow_perch",
+          "crow_caw",
+          "crow_preen",
+          "crow_preen"
+        ],
+        "every": 9,
+        "hold": 2.5,
+        "phase": 2
+      },
+      "fly_frames": [
+        "crow_up",
+        "crow_glide",
+        "crow_down",
+        "crow_glide"
+      ],
+      "fps": 9,
+      "sit": 26,
+      "fly": 5,
+      "loop": [
+        120,
+        70
+      ],
+      "flip": true
+    },
+    {
+      "kind": "flyer",
+      "layer": 0,
+      "frames": [
+        "crow_up",
+        "crow_glide",
+        "crow_down",
+        "crow_glide"
+      ],
+      "fps": 8,
+      "path": [
+        [
+          -0.03,
+          0.238
+        ],
+        [
+          0.5,
+          0.21
+        ],
+        [
+          1.03,
+          0.228
+        ]
+      ],
+      "speed": 140,
+      "period": 41,
+      "phase": 12,
+      "wave": [
+        5,
+        1.7
+      ],
+      "scale": 0.85
+    }
+  ],
+  "lights": [],
+  "occluders": [
+    {
+      "sprite": "bay_rail",
+      "at": [
+        0.444982,
+        0.544659
+      ]
+    }
+  ],
+  "weather": {}
+}

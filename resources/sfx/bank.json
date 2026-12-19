@@ -1,0 +1,1895 @@
+{
+  "schema_version": 1,
+  "root": "res://art/sfx/",
+  "mix": {
+    "file_gain_db": -8.0,
+    "positional_comp_db": 6.02,
+    "pan_width": 0.35,
+    "defaults": {
+      "volume_db": 0.0,
+      "pitch_cents": 10,
+      "jitter_db": 0.3,
+      "max_instances": 3,
+      "cooldown_ms": 0
+    },
+    "pools": {
+      "impact": {
+        "voices": 14,
+        "positional": true
+      },
+      "combat": {
+        "voices": 14,
+        "positional": true
+      },
+      "stinger": {
+        "voices": 8,
+        "positional": false
+      },
+      "ui": {
+        "voices": 6,
+        "positional": false,
+        "persistent": true
+      },
+      "announcer": {
+        "voices": 2,
+        "positional": false,
+        "bus": "Voice"
+      },
+      "voice": {
+        "voices": 2,
+        "positional": true,
+        "bus": "Voice"
+      }
+    },
+    "later_segment_db": -5.0,
+    "contact_whoosh_db": -6.0,
+    "element_hit_db": -8.0,
+    "element_cast_db": -2.0,
+    "whoosh_under_cast_db": -7.0,
+    "accent_db": -2.0,
+    "awakened_normal_element_db": -9.0,
+    "slowmo": {
+      "pitch_floor": 0.62
+    },
+    "cinematic_fade": 0.08,
+    "reset_fade": 0.06
+  },
+  "fallbacks": {
+    "impact.serrated.": "impact.blade.",
+    "impact.claw.": "impact.blade.",
+    "impact.headbutt.": "impact.fist.",
+    "impact.kick.": "impact.fist.",
+    "impact.energy.": "impact.blade.",
+    "impact.fist.": "impact.kick.",
+    "whoosh.serrated.": "whoosh.blade.",
+    "whoosh.claw.": "whoosh.blade.",
+    "whoosh.headbutt.": "whoosh.fist.",
+    "whoosh.kick.": "whoosh.fist.",
+    "whoosh.fist.": "whoosh.kick.",
+    "awaken.start.": "awaken.start",
+    "move.jump_dash": "move.jump",
+    "move.land_heavy": "move.land",
+    "move.backdash": "move.dash",
+    "ui.select_move": "ui.focus",
+    "ui.start": "ui.confirm"
+  },
+  "aliases": {
+    "ui_move": "ui.focus",
+    "select": "ui.confirm",
+    "throw": "fall.knockdown"
+  },
+  "cinematic_tails": {
+    "water": "water",
+    "flame": "fire",
+    "blood": "blood",
+    "thunder": "thunder",
+    "shockwave": "shockwave",
+    "beast": "beast"
+  },
+  "characters": {
+    "tanjiro": {
+      "hand": "blade",
+      "foot": "kick",
+      "skill_ac": "blade",
+      "skill_bd": "blade",
+      "super": "blade",
+      "guard": "blade",
+      "element": "water",
+      "awakened_elements": [
+        "water",
+        "fire"
+      ],
+      "breath": true,
+      "iai": false,
+      "moves": {
+        "tanjiro_6B": {
+          "material": "headbutt"
+        },
+        "tanjiro_max": {
+          "element": "fire"
+        }
+      },
+      "voice": {
+        "intro": {
+          "at": 0.15
+        },
+        "win": {
+          "at": 0.3
+        }
+      }
+    },
+    "zenitsu": {
+      "hand": "blade",
+      "foot": "kick",
+      "skill_ac": "blade",
+      "skill_bd": "blade",
+      "super": "blade",
+      "guard": "blade",
+      "element": "thunder",
+      "awakened_elements": [
+        "thunder"
+      ],
+      "breath": true,
+      "iai": true,
+      "moves": {},
+      "voice": {
+        "intro": {
+          "at": 1.15,
+          "wait": [
+            0,
+            2
+          ]
+        },
+        "win": {
+          "at": 1.0,
+          "length": 4.1,
+          "timeline": [
+            0.0,
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.5,
+            0.6,
+            0.7,
+            0.8,
+            0.9,
+            1.0,
+            1.5,
+            1.9,
+            2.2,
+            2.9,
+            3.7,
+            3.85,
+            4.0
+          ]
+        }
+      }
+    },
+    "akaza": {
+      "hand": "fist",
+      "foot": "kick",
+      "skill_ac": "fist",
+      "skill_bd": "fist",
+      "super": "fist",
+      "guard": "arm",
+      "element": "shockwave",
+      "awakened_elements": [
+        "shockwave"
+      ],
+      "breath": false,
+      "iai": false,
+      "moves": {
+        "akaza_623A": {
+          "material": "kick"
+        },
+        "akaza_623C": {
+          "material": "kick"
+        },
+        "akaza_j214B": {
+          "material": "kick"
+        },
+        "akaza_j214D": {
+          "material": "kick"
+        }
+      },
+      "voice": {
+        "intro": {
+          "at": 0.23
+        },
+        "win": {
+          "at": 1.0,
+          "length": 4.1,
+          "timeline": [
+            0.0,
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.5,
+            0.6,
+            0.7,
+            0.8,
+            0.9,
+            1.0,
+            1.35,
+            1.7,
+            2.05,
+            2.45,
+            2.85,
+            3.55,
+            4.0
+          ]
+        }
+      }
+    },
+    "nezuko": {
+      "hand": "claw",
+      "foot": "kick",
+      "skill_ac": "kick",
+      "skill_bd": "kick",
+      "super": "kick",
+      "guard": "arm",
+      "element": "blood",
+      "awakened_elements": [
+        "blood"
+      ],
+      "breath": false,
+      "iai": false,
+      "moves": {},
+      "voice": {
+        "intro": {
+          "at": 0.3
+        },
+        "win": {
+          "at": 0.45
+        }
+      }
+    },
+    "inosuke": {
+      "hand": "serrated",
+      "foot": "kick",
+      "skill_ac": "serrated",
+      "skill_bd": "headbutt",
+      "super": "serrated",
+      "guard": "blade",
+      "element": "beast",
+      "awakened_elements": [
+        "beast"
+      ],
+      "breath": true,
+      "iai": false,
+      "moves": {
+        "inosuke_6B": {
+          "material": "headbutt"
+        }
+      },
+      "voice": {
+        "intro": {
+          "at": 0.0,
+          "wait": [
+            6,
+            6
+          ],
+          "length": 3.6,
+          "timeline": [
+            0.0,
+            0.22,
+            0.44,
+            0.66,
+            0.88,
+            1.1,
+            1.32,
+            1.55,
+            2.5,
+            2.61,
+            2.72,
+            2.83,
+            2.94,
+            3.06,
+            3.17,
+            3.28,
+            3.39,
+            3.5
+          ]
+        },
+        "win": {
+          "at": 1.08,
+          "length": 5.2,
+          "timeline": [
+            0.0,
+            0.09,
+            0.18,
+            0.27,
+            0.36,
+            0.45,
+            0.54,
+            0.63,
+            0.72,
+            0.81,
+            0.9,
+            0.99,
+            1.08,
+            1.35,
+            3.05,
+            3.35,
+            4.4,
+            5.0
+          ]
+        }
+      }
+    },
+    "yor": {
+      "hand": "blade",
+      "foot": "kick",
+      "skill_ac": "blade",
+      "skill_bd": "kick",
+      "super": "blade",
+      "guard": "blade",
+      "element": "thorn",
+      "awakened_elements": [
+        "thorn"
+      ],
+      "breath": false,
+      "iai": false,
+      "voice": {
+        "intro": {
+          "at": 0.1,
+          "length": 2.0,
+          "timeline": [
+            0.0,
+            0.17,
+            0.3,
+            0.43,
+            0.95,
+            1.15,
+            1.45,
+            1.75
+          ]
+        },
+        "win": {
+          "at": 1.6,
+          "length": 3.3,
+          "timeline": [
+            0.0,
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.5,
+            0.6,
+            0.7,
+            0.8,
+            1.2,
+            1.3,
+            1.4,
+            1.5,
+            1.62,
+            1.75,
+            2.45,
+            2.6,
+            2.75
+          ]
+        }
+      }
+    },
+    "lucy": {
+      "hand": "blade",
+      "foot": "kick",
+      "skill_ac": "blade",
+      "skill_bd": "kick",
+      "super": "blade",
+      "guard": "blade",
+      "element": "net",
+      "awakened_elements": [
+        "net"
+      ],
+      "breath": false,
+      "iai": false,
+      "voice": {
+        "intro": {
+          "at": 0.6,
+          "length": 2.65,
+          "timeline": [
+            0.0,
+            0.15,
+            0.3,
+            0.55,
+            1.2,
+            2.0,
+            2.2,
+            2.4
+          ]
+        },
+        "win": {
+          "at": 0.7,
+          "length": 2.95,
+          "timeline": [
+            0.0,
+            0.1,
+            0.2,
+            0.35,
+            0.5,
+            0.65,
+            1.75,
+            1.95,
+            2.45,
+            2.6
+          ]
+        }
+      }
+    }
+  },
+  "cues": {
+    "impact.blade.heavy": {
+      "pool": "impact",
+      "priority": 72,
+      "files": [
+        "impact/impact_blade_heavy_01.wav",
+        "impact/impact_blade_heavy_02.wav"
+      ],
+      "max_instances": 3,
+      "pitch_cents": 8,
+      "level_db": 0.0,
+      "jitter_db": 0.3
+    },
+    "impact.blade.light": {
+      "pool": "impact",
+      "priority": 60,
+      "files": [
+        "impact/impact_blade_light_01.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 0.0,
+      "pitch_cents": 8,
+      "jitter_db": 0.3
+    },
+    "impact.blade.medium": {
+      "pool": "impact",
+      "priority": 65,
+      "files": [
+        "impact/impact_blade_medium_01.wav",
+        "impact/impact_blade_medium_02.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 0.0,
+      "pitch_cents": 8,
+      "jitter_db": 0.3
+    },
+    "impact.blade.rapid": {
+      "pool": "impact",
+      "priority": 58,
+      "files": [
+        "impact/impact_blade_rapid_01.wav"
+      ],
+      "max_instances": 4,
+      "level_db": 0.0,
+      "pitch_cents": 12,
+      "jitter_db": 0.3
+    },
+    "impact.blade.super": {
+      "pool": "impact",
+      "priority": 76,
+      "max_instances": 2,
+      "files": [
+        "impact/impact_blade_super_01.wav"
+      ],
+      "pitch_cents": 8,
+      "jitter_db": 0.3,
+      "level_db": 0.0
+    },
+    "impact.claw.heavy": {
+      "pool": "impact",
+      "priority": 72,
+      "files": [
+        "impact/impact_claw_heavy_01.wav"
+      ],
+      "max_instances": 3,
+      "pitch_cents": 8,
+      "jitter_db": 0.3,
+      "level_db": 0.0
+    },
+    "impact.claw.light": {
+      "pool": "impact",
+      "priority": 60,
+      "files": [
+        "impact/impact_claw_light_01.wav"
+      ],
+      "max_instances": 3,
+      "pitch_cents": 8,
+      "jitter_db": 0.3,
+      "level_db": 0.0
+    },
+    "impact.claw.medium": {
+      "pool": "impact",
+      "priority": 65,
+      "files": [
+        "impact/impact_claw_medium_01.wav"
+      ],
+      "max_instances": 3,
+      "pitch_cents": 8,
+      "jitter_db": 0.3,
+      "level_db": 0.0
+    },
+    "impact.claw.rapid": {
+      "pool": "impact",
+      "priority": 58,
+      "files": [
+        "impact/impact_claw_rapid_01.wav"
+      ],
+      "max_instances": 4,
+      "pitch_cents": 12,
+      "jitter_db": 0.3,
+      "level_db": 0.0
+    },
+    "impact.claw.super": {
+      "pool": "impact",
+      "priority": 76,
+      "max_instances": 2,
+      "files": [
+        "impact/impact_claw_super_01.wav"
+      ],
+      "pitch_cents": 8,
+      "jitter_db": 0.3,
+      "level_db": 0.0
+    },
+    "impact.energy.heavy": {
+      "pool": "impact",
+      "priority": 72,
+      "files": [],
+      "max_instances": 3,
+      "pitch_cents": 8,
+      "jitter_db": 0.3
+    },
+    "impact.energy.light": {
+      "pool": "impact",
+      "priority": 60,
+      "files": [],
+      "max_instances": 3,
+      "pitch_cents": 8,
+      "jitter_db": 0.3
+    },
+    "impact.energy.medium": {
+      "pool": "impact",
+      "priority": 65,
+      "files": [],
+      "max_instances": 3,
+      "pitch_cents": 8,
+      "jitter_db": 0.3
+    },
+    "impact.energy.rapid": {
+      "pool": "impact",
+      "priority": 58,
+      "files": [],
+      "max_instances": 4,
+      "pitch_cents": 12,
+      "jitter_db": 0.3
+    },
+    "impact.energy.super": {
+      "pool": "impact",
+      "priority": 76,
+      "max_instances": 2,
+      "files": [],
+      "pitch_cents": 8,
+      "jitter_db": 0.3
+    },
+    "impact.fist.heavy": {
+      "pool": "impact",
+      "priority": 72,
+      "files": [
+        "impact/impact_fist_heavy_01.wav"
+      ],
+      "max_instances": 3,
+      "pitch_cents": 8,
+      "level_db": 1.2,
+      "jitter_db": 0.3
+    },
+    "impact.fist.light": {
+      "pool": "impact",
+      "priority": 60,
+      "files": [
+        "impact/impact_fist_light_01.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 0.0,
+      "pitch_cents": 8,
+      "jitter_db": 0.3
+    },
+    "impact.fist.medium": {
+      "pool": "impact",
+      "priority": 65,
+      "files": [
+        "impact/impact_fist_medium_01.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 0.0,
+      "pitch_cents": 8,
+      "jitter_db": 0.3
+    },
+    "impact.fist.rapid": {
+      "pool": "impact",
+      "priority": 58,
+      "files": [
+        "impact/impact_fist_rapid_01.wav"
+      ],
+      "max_instances": 4,
+      "level_db": 0.0,
+      "pitch_cents": 12,
+      "jitter_db": 0.3
+    },
+    "impact.fist.super": {
+      "pool": "impact",
+      "priority": 76,
+      "max_instances": 2,
+      "files": [
+        "impact/impact_fist_super_01.wav"
+      ],
+      "pitch_cents": 8,
+      "jitter_db": 0.3,
+      "level_db": 0.0
+    },
+    "impact.headbutt.heavy": {
+      "pool": "impact",
+      "priority": 72,
+      "files": [
+        "impact/impact_headbutt_heavy_01.wav"
+      ],
+      "max_instances": 3,
+      "pitch_cents": 8,
+      "level_db": 2.0,
+      "jitter_db": 0.3
+    },
+    "impact.headbutt.light": {
+      "pool": "impact",
+      "priority": 60,
+      "files": [
+        "impact/impact_headbutt_light_01.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 0.8,
+      "pitch_cents": 8,
+      "jitter_db": 0.3
+    },
+    "impact.headbutt.medium": {
+      "pool": "impact",
+      "priority": 65,
+      "files": [
+        "impact/impact_headbutt_medium_01.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 0.4,
+      "pitch_cents": 8,
+      "jitter_db": 0.3
+    },
+    "impact.headbutt.rapid": {
+      "pool": "impact",
+      "priority": 58,
+      "files": [
+        "impact/impact_headbutt_rapid_01.wav"
+      ],
+      "max_instances": 4,
+      "level_db": 0.0,
+      "pitch_cents": 12,
+      "jitter_db": 0.3
+    },
+    "impact.headbutt.super": {
+      "pool": "impact",
+      "priority": 76,
+      "max_instances": 2,
+      "files": [],
+      "pitch_cents": 8,
+      "jitter_db": 0.3
+    },
+    "impact.kick.heavy": {
+      "pool": "impact",
+      "priority": 72,
+      "files": [
+        "impact/impact_kick_heavy_01.wav"
+      ],
+      "max_instances": 3,
+      "pitch_cents": 8,
+      "level_db": 0.0,
+      "jitter_db": 0.3
+    },
+    "impact.kick.light": {
+      "pool": "impact",
+      "priority": 60,
+      "files": [
+        "impact/impact_kick_light_01.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 0.0,
+      "pitch_cents": 8,
+      "jitter_db": 0.3
+    },
+    "impact.kick.medium": {
+      "pool": "impact",
+      "priority": 65,
+      "files": [
+        "impact/impact_kick_medium_01.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 0.0,
+      "pitch_cents": 8,
+      "jitter_db": 0.3
+    },
+    "impact.kick.rapid": {
+      "pool": "impact",
+      "priority": 58,
+      "files": [
+        "impact/impact_kick_rapid_01.wav"
+      ],
+      "max_instances": 4,
+      "level_db": 0.0,
+      "pitch_cents": 12,
+      "jitter_db": 0.3
+    },
+    "impact.kick.super": {
+      "pool": "impact",
+      "priority": 76,
+      "max_instances": 2,
+      "files": [
+        "impact/impact_kick_super_01.wav"
+      ],
+      "pitch_cents": 8,
+      "jitter_db": 0.3,
+      "level_db": 0.0
+    },
+    "impact.serrated.heavy": {
+      "pool": "impact",
+      "priority": 72,
+      "files": [
+        "impact/impact_serrated_heavy_01.wav"
+      ],
+      "max_instances": 3,
+      "pitch_cents": 8,
+      "jitter_db": 0.3,
+      "level_db": 0.0
+    },
+    "impact.serrated.light": {
+      "pool": "impact",
+      "priority": 60,
+      "files": [
+        "impact/impact_serrated_light_01.wav"
+      ],
+      "max_instances": 3,
+      "pitch_cents": 8,
+      "jitter_db": 0.3,
+      "level_db": 0.0
+    },
+    "impact.serrated.medium": {
+      "pool": "impact",
+      "priority": 65,
+      "files": [
+        "impact/impact_serrated_medium_01.wav"
+      ],
+      "max_instances": 3,
+      "pitch_cents": 8,
+      "jitter_db": 0.3,
+      "level_db": 0.0
+    },
+    "impact.serrated.rapid": {
+      "pool": "impact",
+      "priority": 58,
+      "files": [
+        "impact/impact_serrated_rapid_01.wav"
+      ],
+      "max_instances": 4,
+      "pitch_cents": 12,
+      "jitter_db": 0.3,
+      "level_db": 0.0
+    },
+    "impact.serrated.super": {
+      "pool": "impact",
+      "priority": 76,
+      "max_instances": 2,
+      "files": [
+        "impact/impact_serrated_super_01.wav"
+      ],
+      "pitch_cents": 8,
+      "jitter_db": 0.3,
+      "level_db": 0.0
+    },
+    "accent.lethal": {
+      "pool": "stinger",
+      "priority": 100,
+      "files": [
+        "accent/accent_lethal_01.wav"
+      ],
+      "max_instances": 1,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "level_db": 0.0
+    },
+    "whoosh.blade.heavy": {
+      "pool": "combat",
+      "priority": 42,
+      "files": [
+        "whoosh/whoosh_blade_heavy_01.wav",
+        "whoosh/whoosh_blade_heavy_02.wav",
+        "whoosh/whoosh_blade_heavy_03.wav",
+        "whoosh/whoosh_blade_heavy_04.wav",
+        "whoosh/whoosh_blade_heavy_05.wav",
+        "whoosh/whoosh_blade_heavy_06.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 0.0
+    },
+    "whoosh.blade.light": {
+      "pool": "combat",
+      "priority": 35,
+      "files": [
+        "whoosh/whoosh_blade_light_01.wav",
+        "whoosh/whoosh_blade_light_02.wav",
+        "whoosh/whoosh_blade_light_03.wav",
+        "whoosh/whoosh_blade_light_04.wav",
+        "whoosh/whoosh_blade_light_05.wav",
+        "whoosh/whoosh_blade_light_06.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 0.0
+    },
+    "whoosh.blade.medium": {
+      "pool": "combat",
+      "priority": 38,
+      "files": [
+        "whoosh/whoosh_blade_medium_01.wav",
+        "whoosh/whoosh_blade_medium_02.wav",
+        "whoosh/whoosh_blade_medium_03.wav",
+        "whoosh/whoosh_blade_medium_04.wav",
+        "whoosh/whoosh_blade_medium_05.wav",
+        "whoosh/whoosh_blade_medium_06.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 0.0
+    },
+    "whoosh.claw.heavy": {
+      "pool": "combat",
+      "priority": 42,
+      "files": [],
+      "max_instances": 3
+    },
+    "whoosh.claw.light": {
+      "pool": "combat",
+      "priority": 35,
+      "files": [],
+      "max_instances": 3
+    },
+    "whoosh.claw.medium": {
+      "pool": "combat",
+      "priority": 38,
+      "files": [],
+      "max_instances": 3
+    },
+    "whoosh.fist.heavy": {
+      "pool": "combat",
+      "priority": 42,
+      "files": [
+        "whoosh/whoosh_fist_heavy_01.wav",
+        "whoosh/whoosh_fist_heavy_02.wav",
+        "whoosh/whoosh_fist_heavy_03.wav",
+        "whoosh/whoosh_fist_heavy_04.wav",
+        "whoosh/whoosh_fist_heavy_05.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 0.0
+    },
+    "whoosh.fist.light": {
+      "pool": "combat",
+      "priority": 35,
+      "files": [
+        "whoosh/whoosh_fist_light_01.wav",
+        "whoosh/whoosh_fist_light_02.wav",
+        "whoosh/whoosh_fist_light_03.wav",
+        "whoosh/whoosh_fist_light_04.wav",
+        "whoosh/whoosh_fist_light_05.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 0.0
+    },
+    "whoosh.fist.medium": {
+      "pool": "combat",
+      "priority": 38,
+      "files": [
+        "whoosh/whoosh_fist_medium_01.wav",
+        "whoosh/whoosh_fist_medium_02.wav",
+        "whoosh/whoosh_fist_medium_03.wav",
+        "whoosh/whoosh_fist_medium_04.wav",
+        "whoosh/whoosh_fist_medium_05.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 0.0
+    },
+    "whoosh.headbutt.heavy": {
+      "pool": "combat",
+      "priority": 42,
+      "files": [
+        "whoosh/whoosh_headbutt_heavy_01.wav",
+        "whoosh/whoosh_headbutt_heavy_02.wav",
+        "whoosh/whoosh_headbutt_heavy_03.wav",
+        "whoosh/whoosh_headbutt_heavy_04.wav",
+        "whoosh/whoosh_headbutt_heavy_05.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 0.0
+    },
+    "whoosh.headbutt.light": {
+      "pool": "combat",
+      "priority": 35,
+      "files": [
+        "whoosh/whoosh_headbutt_light_01.wav",
+        "whoosh/whoosh_headbutt_light_02.wav",
+        "whoosh/whoosh_headbutt_light_03.wav",
+        "whoosh/whoosh_headbutt_light_04.wav",
+        "whoosh/whoosh_headbutt_light_05.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 0.0
+    },
+    "whoosh.headbutt.medium": {
+      "pool": "combat",
+      "priority": 38,
+      "files": [
+        "whoosh/whoosh_headbutt_medium_01.wav",
+        "whoosh/whoosh_headbutt_medium_02.wav",
+        "whoosh/whoosh_headbutt_medium_03.wav",
+        "whoosh/whoosh_headbutt_medium_04.wav",
+        "whoosh/whoosh_headbutt_medium_05.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 0.0
+    },
+    "whoosh.kick.heavy": {
+      "pool": "combat",
+      "priority": 42,
+      "files": [
+        "whoosh/whoosh_kick_heavy_01.wav",
+        "whoosh/whoosh_kick_heavy_02.wav",
+        "whoosh/whoosh_kick_heavy_03.wav",
+        "whoosh/whoosh_kick_heavy_04.wav",
+        "whoosh/whoosh_kick_heavy_05.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 0.0
+    },
+    "whoosh.kick.light": {
+      "pool": "combat",
+      "priority": 35,
+      "files": [
+        "whoosh/whoosh_kick_light_01.wav",
+        "whoosh/whoosh_kick_light_02.wav",
+        "whoosh/whoosh_kick_light_03.wav",
+        "whoosh/whoosh_kick_light_04.wav",
+        "whoosh/whoosh_kick_light_05.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 0.0
+    },
+    "whoosh.kick.medium": {
+      "pool": "combat",
+      "priority": 38,
+      "files": [
+        "whoosh/whoosh_kick_medium_01.wav",
+        "whoosh/whoosh_kick_medium_02.wav",
+        "whoosh/whoosh_kick_medium_03.wav",
+        "whoosh/whoosh_kick_medium_04.wav",
+        "whoosh/whoosh_kick_medium_05.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 0.0
+    },
+    "whoosh.serrated.heavy": {
+      "pool": "combat",
+      "priority": 42,
+      "files": [],
+      "max_instances": 3
+    },
+    "whoosh.serrated.light": {
+      "pool": "combat",
+      "priority": 35,
+      "files": [],
+      "max_instances": 3
+    },
+    "whoosh.serrated.medium": {
+      "pool": "combat",
+      "priority": 38,
+      "files": [],
+      "max_instances": 3
+    },
+    "whoosh.throw": {
+      "pool": "combat",
+      "priority": 36,
+      "files": [
+        "whoosh/whoosh_throw_01.wav",
+        "whoosh/whoosh_throw_02.wav",
+        "whoosh/whoosh_throw_03.wav"
+      ],
+      "level_db": 0.0
+    },
+    "cloth.start": {
+      "pool": "combat",
+      "priority": 18,
+      "files": [
+        "cloth/cloth_start_01.wav",
+        "cloth/cloth_start_02.wav",
+        "cloth/cloth_start_03.wav",
+        "cloth/cloth_start_04.wav",
+        "cloth/cloth_start_05.wav",
+        "cloth/cloth_start_06.wav"
+      ],
+      "max_instances": 2,
+      "level_db": 0.0
+    },
+    "guard.arm.heavy": {
+      "pool": "impact",
+      "priority": 64,
+      "files": [
+        "guard/guard_arm_heavy_01.wav",
+        "guard/guard_arm_heavy_02.wav",
+        "guard/guard_arm_heavy_03.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 3.3
+    },
+    "guard.arm.light": {
+      "pool": "impact",
+      "priority": 58,
+      "files": [
+        "guard/guard_arm_light_01.wav",
+        "guard/guard_arm_light_02.wav",
+        "guard/guard_arm_light_03.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 1.5
+    },
+    "guard.blade.heavy": {
+      "pool": "impact",
+      "priority": 64,
+      "files": [
+        "guard/guard_blade_heavy_01.wav",
+        "guard/guard_blade_heavy_02.wav",
+        "guard/guard_blade_heavy_03.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 2.9
+    },
+    "guard.blade.light": {
+      "pool": "impact",
+      "priority": 58,
+      "files": [
+        "guard/guard_blade_light_01.wav",
+        "guard/guard_blade_light_02.wav",
+        "guard/guard_blade_light_03.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 0.0
+    },
+    "clash.projectile": {
+      "pool": "impact",
+      "priority": 70,
+      "files": [
+        "clash/clash_projectile_01.wav",
+        "clash/clash_projectile_02.wav",
+        "clash/clash_projectile_03.wav"
+      ],
+      "level_db": 0.9
+    },
+    "throw.grab": {
+      "pool": "combat",
+      "priority": 55,
+      "files": [
+        "throw/throw_grab_01.wav",
+        "throw/throw_grab_02.wav",
+        "throw/throw_grab_03.wav"
+      ],
+      "max_instances": 1,
+      "level_db": 0.9
+    },
+    "throw.slam": {
+      "pool": "impact",
+      "priority": 75,
+      "files": [
+        "throw/throw_slam_01.wav",
+        "throw/throw_slam_02.wav",
+        "throw/throw_slam_03.wav"
+      ],
+      "max_instances": 1,
+      "level_db": 3.0
+    },
+    "throw.tech": {
+      "pool": "impact",
+      "priority": 72,
+      "files": [
+        "throw/throw_tech_01.wav",
+        "throw/throw_tech_02.wav"
+      ],
+      "max_instances": 1,
+      "level_db": 3.0
+    },
+    "element.beast.cast": {
+      "pool": "combat",
+      "priority": 45,
+      "files": [],
+      "max_instances": 3
+    },
+    "element.beast.end": {
+      "pool": "combat",
+      "priority": 30,
+      "files": [],
+      "max_instances": 2
+    },
+    "element.beast.hit": {
+      "pool": "impact",
+      "priority": 62,
+      "files": [],
+      "max_instances": 3
+    },
+    "element.thorn.cast": {
+      "pool": "combat",
+      "priority": 45,
+      "files": [
+        "element/element_thorn_cast_01.wav",
+        "element/element_thorn_cast_02.wav",
+        "element/element_thorn_cast_03.wav",
+        "element/element_thorn_cast_04.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 0.0
+    },
+    "element.thorn.end": {
+      "pool": "combat",
+      "priority": 30,
+      "files": [
+        "element/element_thorn_end_01.wav",
+        "element/element_thorn_end_02.wav"
+      ],
+      "max_instances": 2,
+      "level_db": 1.2
+    },
+    "element.thorn.hit": {
+      "pool": "impact",
+      "priority": 62,
+      "files": [
+        "element/element_thorn_hit_01.wav",
+        "element/element_thorn_hit_02.wav",
+        "element/element_thorn_hit_03.wav",
+        "element/element_thorn_hit_04.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 2.6
+    },
+    "element.net.cast": {
+      "pool": "combat",
+      "priority": 45,
+      "files": [
+        "element/element_net_cast_01.wav",
+        "element/element_net_cast_02.wav",
+        "element/element_net_cast_03.wav",
+        "element/element_net_cast_04.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 0.0
+    },
+    "element.net.end": {
+      "pool": "combat",
+      "priority": 30,
+      "files": [
+        "element/element_net_end_01.wav",
+        "element/element_net_end_02.wav"
+      ],
+      "max_instances": 2,
+      "level_db": 0.0
+    },
+    "element.net.hit": {
+      "pool": "impact",
+      "priority": 62,
+      "files": [
+        "element/element_net_hit_01.wav",
+        "element/element_net_hit_02.wav",
+        "element/element_net_hit_03.wav",
+        "element/element_net_hit_04.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 2.0
+    },
+    "element.blood.cast": {
+      "pool": "combat",
+      "priority": 45,
+      "files": [],
+      "max_instances": 3
+    },
+    "element.blood.end": {
+      "pool": "combat",
+      "priority": 30,
+      "files": [],
+      "max_instances": 2
+    },
+    "element.blood.hit": {
+      "pool": "impact",
+      "priority": 62,
+      "files": [],
+      "max_instances": 3
+    },
+    "element.fire.cast": {
+      "pool": "combat",
+      "priority": 45,
+      "files": [
+        "element/element_fire_cast_01.wav",
+        "element/element_fire_cast_02.wav",
+        "element/element_fire_cast_03.wav",
+        "element/element_fire_cast_04.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 0.0
+    },
+    "element.fire.end": {
+      "pool": "combat",
+      "priority": 30,
+      "files": [
+        "element/element_fire_end_01.wav",
+        "element/element_fire_end_02.wav"
+      ],
+      "max_instances": 2,
+      "level_db": 3.2
+    },
+    "element.fire.hit": {
+      "pool": "impact",
+      "priority": 62,
+      "files": [
+        "element/element_fire_hit_01.wav",
+        "element/element_fire_hit_02.wav",
+        "element/element_fire_hit_03.wav",
+        "element/element_fire_hit_04.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 1.4
+    },
+    "element.shockwave.cast": {
+      "pool": "combat",
+      "priority": 45,
+      "files": [
+        "element/element_shockwave_cast_01.wav",
+        "element/element_shockwave_cast_02.wav",
+        "element/element_shockwave_cast_03.wav",
+        "element/element_shockwave_cast_04.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 0.0
+    },
+    "element.shockwave.end": {
+      "pool": "combat",
+      "priority": 30,
+      "files": [
+        "element/element_shockwave_end_01.wav",
+        "element/element_shockwave_end_02.wav"
+      ],
+      "max_instances": 2,
+      "level_db": 0.0
+    },
+    "element.shockwave.hit": {
+      "pool": "impact",
+      "priority": 62,
+      "files": [
+        "element/element_shockwave_hit_01.wav",
+        "element/element_shockwave_hit_02.wav",
+        "element/element_shockwave_hit_03.wav",
+        "element/element_shockwave_hit_04.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 0.0
+    },
+    "element.thunder.cast": {
+      "pool": "combat",
+      "priority": 45,
+      "files": [],
+      "max_instances": 3
+    },
+    "element.thunder.end": {
+      "pool": "combat",
+      "priority": 30,
+      "files": [],
+      "max_instances": 2
+    },
+    "element.thunder.hit": {
+      "pool": "impact",
+      "priority": 62,
+      "files": [],
+      "max_instances": 3
+    },
+    "element.water.cast": {
+      "pool": "combat",
+      "priority": 45,
+      "files": [
+        "element/element_water_cast_01.wav",
+        "element/element_water_cast_02.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 0.0
+    },
+    "element.water.end": {
+      "pool": "combat",
+      "priority": 30,
+      "files": [
+        "element/element_water_end_01.wav",
+        "element/element_water_end_02.wav"
+      ],
+      "max_instances": 2,
+      "level_db": 0.0
+    },
+    "element.water.hit": {
+      "pool": "impact",
+      "priority": 62,
+      "files": [
+        "element/element_water_hit_01.wav",
+        "element/element_water_hit_02.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 1.3
+    },
+    "iai.draw": {
+      "pool": "combat",
+      "priority": 46,
+      "files": [],
+      "max_instances": 2
+    },
+    "move.backdash": {
+      "pool": "combat",
+      "priority": 24,
+      "files": [
+        "move/move_backdash_01.wav"
+      ],
+      "max_instances": 2,
+      "pitch_cents": 0,
+      "jitter_db": 0.3,
+      "level_db": 0.0
+    },
+    "move.dash": {
+      "pool": "combat",
+      "priority": 26,
+      "files": [
+        "move/move_dash_01.wav"
+      ],
+      "max_instances": 2,
+      "pitch_cents": 0,
+      "jitter_db": 0.3,
+      "level_db": 0.0
+    },
+    "move.run": {
+      "pool": "combat",
+      "priority": 25,
+      "files": [
+        "move/move_run_01.wav"
+      ],
+      "max_instances": 2,
+      "pitch_cents": 0,
+      "jitter_db": 0.3,
+      "level_db": 0.0
+    },
+    "move.jump": {
+      "pool": "combat",
+      "priority": 22,
+      "files": [],
+      "max_instances": 2
+    },
+    "move.jump_dash": {
+      "pool": "combat",
+      "priority": 24,
+      "files": [],
+      "max_instances": 2
+    },
+    "move.land": {
+      "pool": "combat",
+      "priority": 22,
+      "files": [],
+      "max_instances": 2
+    },
+    "move.land_heavy": {
+      "pool": "combat",
+      "priority": 26,
+      "files": [],
+      "max_instances": 2
+    },
+    "move.roll": {
+      "pool": "combat",
+      "priority": 28,
+      "files": [],
+      "max_instances": 2
+    },
+    "move.sheathe": {
+      "pool": "combat",
+      "priority": 30,
+      "files": [],
+      "max_instances": 2
+    },
+    "move.wake": {
+      "pool": "combat",
+      "priority": 20,
+      "files": [],
+      "max_instances": 2
+    },
+    "fall.knockdown": {
+      "pool": "impact",
+      "priority": 66,
+      "files": [
+        "fall/fall_knockdown_01.wav",
+        "fall/fall_knockdown_02.wav",
+        "fall/fall_knockdown_03.wav",
+        "fall/fall_knockdown_04.wav"
+      ],
+      "max_instances": 2,
+      "level_db": 0.4
+    },
+    "fall.ko": {
+      "pool": "impact",
+      "priority": 85,
+      "files": [
+        "fall/fall_ko_01.wav",
+        "fall/fall_ko_02.wav",
+        "fall/fall_ko_03.wav"
+      ],
+      "max_instances": 2,
+      "level_db": 0.5
+    },
+    "flash.max": {
+      "pool": "stinger",
+      "priority": 92,
+      "files": [
+        "flash/flash_max_01.wav"
+      ],
+      "max_instances": 1,
+      "pitch_cents": 0,
+      "level_db": 0.0,
+      "jitter_db": 0
+    },
+    "flash.super": {
+      "pool": "stinger",
+      "priority": 90,
+      "files": [
+        "flash/flash_super_01.wav"
+      ],
+      "max_instances": 1,
+      "pitch_cents": 0,
+      "level_db": 0.0,
+      "jitter_db": 0
+    },
+    "awaken.end": {
+      "pool": "stinger",
+      "priority": 55,
+      "files": [
+        "awaken/awaken_end_01.wav"
+      ],
+      "max_instances": 1,
+      "level_db": 0.0
+    },
+    "awaken.start": {
+      "pool": "stinger",
+      "priority": 88,
+      "files": [
+        "awaken/awaken_start_01.wav"
+      ],
+      "max_instances": 1,
+      "pitch_cents": 0,
+      "level_db": 0.0,
+      "jitter_db": 0
+    },
+    "awaken.warning": {
+      "pool": "stinger",
+      "priority": 60,
+      "files": [
+        "awaken/awaken_warning_01.wav"
+      ],
+      "max_instances": 1,
+      "level_db": 0.0
+    },
+    "announce.double_ko": {
+      "pool": "announcer",
+      "priority": 99,
+      "max_instances": 1,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "files": [
+        "announce/announce_double_ko_01.wav"
+      ],
+      "level_db": 0.0
+    },
+    "announce.draw_game": {
+      "pool": "announcer",
+      "priority": 97,
+      "max_instances": 1,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "files": [
+        "announce/announce_draw_game_01.wav"
+      ],
+      "level_db": 0.0
+    },
+    "announce.fight": {
+      "pool": "announcer",
+      "priority": 97,
+      "files": [
+        "announce/announce_fight_01.wav"
+      ],
+      "max_instances": 1,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "level_db": 1.3
+    },
+    "announce.final_round": {
+      "pool": "announcer",
+      "priority": 97,
+      "files": [
+        "announce/announce_final_round_01.wav"
+      ],
+      "max_instances": 1,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "level_db": 0.0
+    },
+    "announce.ko": {
+      "pool": "announcer",
+      "priority": 99,
+      "max_instances": 1,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "files": [
+        "announce/announce_ko_01.wav"
+      ],
+      "level_db": 0.0
+    },
+    "announce.perfect": {
+      "pool": "announcer",
+      "priority": 97,
+      "max_instances": 1,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "files": [
+        "announce/announce_perfect_01.wav"
+      ],
+      "level_db": 0.0
+    },
+    "announce.round_1": {
+      "pool": "announcer",
+      "priority": 97,
+      "files": [
+        "announce/announce_round_1_01.wav"
+      ],
+      "max_instances": 1,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "level_db": 0.0
+    },
+    "announce.round_2": {
+      "pool": "announcer",
+      "priority": 97,
+      "files": [
+        "announce/announce_round_2_01.wav"
+      ],
+      "max_instances": 1,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "level_db": 0.0
+    },
+    "announce.round_3": {
+      "pool": "announcer",
+      "priority": 97,
+      "files": [
+        "announce/announce_round_3_01.wav"
+      ],
+      "max_instances": 1,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "level_db": 0.0
+    },
+    "announce.round_4": {
+      "pool": "announcer",
+      "priority": 97,
+      "files": [
+        "announce/announce_round_4_01.wav"
+      ],
+      "max_instances": 1,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "level_db": 0.0
+    },
+    "announce.round_5": {
+      "pool": "announcer",
+      "priority": 97,
+      "files": [
+        "announce/announce_round_5_01.wav"
+      ],
+      "max_instances": 1,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "level_db": 0.0
+    },
+    "announce.time_over": {
+      "pool": "announcer",
+      "priority": 99,
+      "max_instances": 1,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "files": [
+        "announce/announce_time_over_01.wav"
+      ],
+      "level_db": 0.0
+    },
+    "announce.winner": {
+      "pool": "announcer",
+      "priority": 98,
+      "max_instances": 1,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "files": [
+        "announce/announce_winner_01.wav"
+      ],
+      "level_db": 0.0
+    },
+    "ui.confirm": {
+      "pool": "ui",
+      "priority": 40,
+      "files": [
+        "ui/ui_confirm_01.wav"
+      ],
+      "max_instances": 2,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "level_db": 0.0
+    },
+    "ui.focus": {
+      "pool": "ui",
+      "priority": 40,
+      "files": [
+        "ui/ui_focus_01.wav"
+      ],
+      "max_instances": 2,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "cooldown_ms": 30,
+      "level_db": 0.0
+    },
+    "ui.lock": {
+      "pool": "ui",
+      "priority": 40,
+      "files": [
+        "ui/ui_lock_01.wav"
+      ],
+      "max_instances": 2,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "level_db": 0.0
+    },
+    "ui.match_found": {
+      "pool": "ui",
+      "priority": 60,
+      "files": [
+        "ui/ui_match_found_01.wav"
+      ],
+      "max_instances": 1,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "level_db": 0.0
+    },
+    "ui.match_join": {
+      "pool": "ui",
+      "priority": 60,
+      "files": [
+        "ui/ui_match_join_01.wav"
+      ],
+      "max_instances": 1,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "level_db": 0.0
+    },
+    "ui.roulette": {
+      "pool": "ui",
+      "priority": 40,
+      "files": [
+        "ui/ui_roulette_01.wav"
+      ],
+      "max_instances": 2,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "cooldown_ms": 70,
+      "level_db": 0.0
+    },
+    "ui.select_move": {
+      "pool": "ui",
+      "priority": 40,
+      "files": [
+        "ui/ui_select_move_01.wav"
+      ],
+      "max_instances": 2,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "cooldown_ms": 30,
+      "level_db": 0.0
+    },
+    "ui.start": {
+      "pool": "ui",
+      "priority": 40,
+      "files": [
+        "ui/ui_start_01.wav"
+      ],
+      "max_instances": 2,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "level_db": 0.0
+    },
+    "ui.tab": {
+      "pool": "ui",
+      "priority": 40,
+      "files": [
+        "ui/ui_tab_01.wav"
+      ],
+      "max_instances": 2,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "level_db": 0.0
+    },
+    "ui.toggle": {
+      "pool": "ui",
+      "priority": 40,
+      "files": [
+        "ui/ui_toggle_01.wav"
+      ],
+      "max_instances": 2,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "level_db": 0.0
+    },
+    "voice.tanjiro.intro": {
+      "pool": "voice",
+      "priority": 96,
+      "max_instances": 2,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "files": [
+        "voice/voice_tanjiro_intro_01.wav"
+      ],
+      "level_db": 0.0
+    },
+    "voice.tanjiro.win": {
+      "pool": "voice",
+      "priority": 96,
+      "max_instances": 2,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "files": [
+        "voice/voice_tanjiro_win_01.wav"
+      ],
+      "level_db": 0.0
+    },
+    "voice.zenitsu.intro": {
+      "pool": "voice",
+      "priority": 96,
+      "max_instances": 2,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "files": [
+        "voice/voice_zenitsu_intro_01.wav"
+      ],
+      "level_db": 0.0
+    },
+    "voice.zenitsu.win": {
+      "pool": "voice",
+      "priority": 96,
+      "max_instances": 2,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "files": [
+        "voice/voice_zenitsu_win_01.wav"
+      ],
+      "level_db": 0.0
+    },
+    "voice.nezuko.intro": {
+      "pool": "voice",
+      "priority": 96,
+      "max_instances": 2,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "files": [
+        "voice/voice_nezuko_intro_01.wav"
+      ],
+      "level_db": 0.0
+    },
+    "voice.nezuko.win": {
+      "pool": "voice",
+      "priority": 96,
+      "max_instances": 2,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "files": [
+        "voice/voice_nezuko_win_01.wav"
+      ],
+      "level_db": 0.0
+    },
+    "voice.inosuke.intro": {
+      "pool": "voice",
+      "priority": 96,
+      "max_instances": 2,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "files": [
+        "voice/voice_inosuke_intro_01.wav"
+      ],
+      "level_db": 0.0
+    },
+    "voice.inosuke.win": {
+      "pool": "voice",
+      "priority": 96,
+      "max_instances": 2,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "files": [
+        "voice/voice_inosuke_win_01.wav"
+      ],
+      "level_db": 0.0
+    },
+    "voice.akaza.intro": {
+      "pool": "voice",
+      "priority": 96,
+      "max_instances": 2,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "files": [
+        "voice/voice_akaza_intro_01.wav"
+      ],
+      "level_db": 0.0
+    },
+    "voice.akaza.win": {
+      "pool": "voice",
+      "priority": 96,
+      "max_instances": 2,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "files": [
+        "voice/voice_akaza_win_01.wav"
+      ],
+      "level_db": 0.0
+    },
+    "voice.yor.intro": {
+      "pool": "voice",
+      "priority": 96,
+      "max_instances": 2,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "files": [
+        "voice/voice_yor_intro_01.wav"
+      ],
+      "level_db": 0.0
+    },
+    "voice.yor.win": {
+      "pool": "voice",
+      "priority": 96,
+      "max_instances": 2,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "files": [
+        "voice/voice_yor_win_01.wav"
+      ],
+      "level_db": 0.0
+    },
+    "voice.lucy.intro": {
+      "pool": "voice",
+      "priority": 96,
+      "max_instances": 2,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "files": [
+        "voice/voice_lucy_intro_01.wav"
+      ],
+      "level_db": 0.0
+    },
+    "voice.lucy.win": {
+      "pool": "voice",
+      "priority": 96,
+      "max_instances": 2,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "files": [
+        "voice/voice_lucy_win_01.wav"
+      ],
+      "level_db": 0.0
+    }
+  }
+}

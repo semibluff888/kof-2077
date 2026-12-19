@@ -1,0 +1,18 @@
+[gd_resource type="Resource" script_class="AwakeningDefinition" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/awakening_definition.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+display_name = "网络行者·深潜"
+damage_percent = 112
+received_percent = 100
+chip_percent = 120
+walk_percent = 110
+dash_percent = 120
+healing_percent = 0
+healing_limit = 0
+color = Color(0.95, 0.35, 0.85, 1)
+sound = "net"
+form_atlas = "res://art/characters/lucy/awakening/atlas.json"
+form_scale = 1

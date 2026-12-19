@@ -1,0 +1,85 @@
+{
+  "size": [
+    6144,
+    1536
+  ],
+  "render_size": [
+    3168,
+    792
+  ],
+  "world_width": 960,
+  "layers": [
+    "panorama"
+  ],
+  "parallax": [
+    1.0
+  ],
+  "origin_y": -92,
+  "floor": {
+    "lift": 56,
+    "rows": 110,
+    "stretch_from": 1275
+  },
+  "tiles": [
+    {
+      "texture": "panorama-0.png",
+      "rect": [
+        0,
+        0,
+        1536,
+        1646
+      ],
+      "region": [
+        8,
+        8,
+        1536,
+        1646
+      ]
+    },
+    {
+      "texture": "panorama-1.png",
+      "rect": [
+        1536,
+        0,
+        1536,
+        1646
+      ],
+      "region": [
+        8,
+        8,
+        1536,
+        1646
+      ]
+    },
+    {
+      "texture": "panorama-2.png",
+      "rect": [
+        3072,
+        0,
+        1536,
+        1646
+      ],
+      "region": [
+        8,
+        8,
+        1536,
+        1646
+      ]
+    },
+    {
+      "texture": "panorama-3.png",
+      "rect": [
+        4608,
+        0,
+        1536,
+        1646
+      ],
+      "region": [
+        8,
+        8,
+        1536,
+        1646
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+ "tanjiro": {
+  "feet_x": 0.6412,
+  "height": 0.94
+ },
+ "zenitsu": {
+  "feet_x": 0.5964,
+  "height": 0.935
+ },
+ "nezuko": {
+  "feet_x": 0.5314,
+  "height": 0.875
+ },
+ "akaza": {
+  "feet_x": 0.5,
+  "height": 1.0
+ },
+ "inosuke": {
+  "feet_x": 0.5073,
+  "height": 0.93
+ },
+ "yor": {
+  "feet_x": 0.734,
+  "height": 0.975
+ },
+ "lucy": {
+  "feet_x": 0.51,
+  "height": 0.955
+ }
+}

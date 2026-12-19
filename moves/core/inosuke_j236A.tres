@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="DuelMove" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/move_data.gd" id="1"]
+
+[ext_resource type="Resource" path="res://resources/presentation/pierce_dive.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+presentation = ExtResource("2")
+display_name = "兽之呼吸·壹之牙 穿透·落·轻"
+kind = "skill"
+level = "high"
+startup = 10
+active = 16
+recovery = 12
+damage = 72
+hitstun = 34
+blockstun = 16
+hitstop = 7
+push = 0.4
+stance = "air"
+animation_id = "pierce_dive"
+effect_id = "air_heavy"
+knockdown = true
+box = Rect2(-2, -34, 56, 48)
+cancel_targets = PackedStringArray()
+landing_recovery = 19
+air_gravity_percent = 40
+air_velocity_frames = PackedInt32Array(0, 10)
+air_velocities = PackedVector2Array(0.5, -1.2, 1.8, 7.4)
+id = "inosuke_j236A"

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MovePresentation" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/presentation/move_presentation.gd" id="1"]
+
+[ext_resource type="Texture2D" path="res://art/ui/super-titles/palisade.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+shape = "blade"
+color = Color(0.62, 0.9, 1.0, 1)
+sound_key = "iai"
+trail_count = 6
+trail_alpha = 0.38
+body_opacity = 0.94
+glow_strength = 0.7
+particle_scale = 1.7
+super_tier = 2
+trail_interval = 0.05
+trail_lifetime = 0.3
+trail_color = Color(0.7, 0.94, 1.0, 1)
+trail_end_color = Color(0.16, 0.42, 0.55, 1)
+title_texture = ExtResource("2")

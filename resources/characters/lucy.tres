@@ -1,0 +1,99 @@
+[gd_resource type="Resource" script_class="CharacterDefinition" load_steps=30 format=3]
+
+[ext_resource type="Script" path="res://scripts/character_definition.gd" id="1"]
+[ext_resource type="Resource" path="res://moves/core/lucy_5A.tres" id="2"]
+[ext_resource type="Resource" path="res://moves/core/lucy_5B.tres" id="3"]
+[ext_resource type="Resource" path="res://moves/core/lucy_5C.tres" id="4"]
+[ext_resource type="Resource" path="res://moves/core/lucy_5D.tres" id="5"]
+[ext_resource type="Resource" path="res://moves/core/lucy_2A.tres" id="6"]
+[ext_resource type="Resource" path="res://moves/core/lucy_2B.tres" id="7"]
+[ext_resource type="Resource" path="res://moves/core/lucy_2C.tres" id="8"]
+[ext_resource type="Resource" path="res://moves/core/lucy_2D.tres" id="9"]
+[ext_resource type="Resource" path="res://moves/core/lucy_jA.tres" id="10"]
+[ext_resource type="Resource" path="res://moves/core/lucy_jB.tres" id="11"]
+[ext_resource type="Resource" path="res://moves/core/lucy_jC.tres" id="12"]
+[ext_resource type="Resource" path="res://moves/core/lucy_jD.tres" id="13"]
+[ext_resource type="Resource" path="res://moves/core/lucy_236A.tres" id="14"]
+[ext_resource type="Resource" path="res://moves/core/lucy_236C.tres" id="15"]
+[ext_resource type="Resource" path="res://moves/core/lucy_623A.tres" id="16"]
+[ext_resource type="Resource" path="res://moves/core/lucy_623C.tres" id="17"]
+[ext_resource type="Resource" path="res://moves/core/lucy_214B.tres" id="18"]
+[ext_resource type="Resource" path="res://moves/core/lucy_214D.tres" id="19"]
+[ext_resource type="Resource" path="res://moves/core/lucy_super.tres" id="20"]
+[ext_resource type="Resource" path="res://moves/core/lucy_max.tres" id="21"]
+[ext_resource type="Resource" path="res://moves/core/lucy_throw.tres" id="22"]
+
+[ext_resource type="Resource" path="res://moves/core/lucy_6B.tres" id="x6B"]
+[ext_resource type="Resource" path="res://moves/core/lucy_3C.tres" id="x3C"]
+[ext_resource type="Resource" path="res://moves/core/lucy_j236A.tres" id="xj236A"]
+[ext_resource type="Resource" path="res://moves/core/lucy_j236C.tres" id="xj236C"]
+[ext_resource type="Resource" path="res://moves/core/lucy_j214B.tres" id="xj214B"]
+[ext_resource type="Resource" path="res://moves/core/lucy_j214D.tres" id="xj214D"]
+
+[ext_resource type="Resource" path="res://resources/awakening/lucy.tres" id="awakening"]
+
+[resource]
+script = ExtResource("1")
+awakening = ExtResource("awakening")
+portrait_faces_right = true
+id = "lucy"
+roster_order = 60
+display_name = "露西"
+epithet = "指尖一线，心向月面"
+win_quote = "就这点程度……"
+element_name = "网络行者"
+role = "中距 · 单分子线牵制"
+accent = Color(0.72, 0.6, 1.0, 1)
+walk_speed = 2.3
+model_scale = 1.0
+visual_directory = "res://art/characters/lucy/"
+state_animations = {
+"round_intro": "round_intro",
+"round_victory": "round_victory",
+"round_defeat": "round_defeat","roll_forward": "roll_forward", "roll_back": "roll_back", "throw_forward": "throw_forward", "throw_back": "throw_success", "thrown_forward": "thrown_forward", "thrown_back": "thrown", "throw_tech": "throw_tech"}
+normals = {
+"5A": ExtResource("2"),
+"5B": ExtResource("3"),
+"5C": ExtResource("4"),
+"5D": ExtResource("5"),
+"2A": ExtResource("6"),
+"2B": ExtResource("7"),
+"2C": ExtResource("8"),
+"2D": ExtResource("9"),
+"jA": ExtResource("10"),
+"jB": ExtResource("11"),
+"jC": ExtResource("12"),
+"jD": ExtResource("13")
+}
+motions = {
+"236A": ExtResource("14"),
+"236C": ExtResource("15"),
+"623A": ExtResource("16"),
+"623C": ExtResource("17"),
+"214B": ExtResource("18"),
+"214D": ExtResource("19"),
+"super": ExtResource("20"),
+"max": ExtResource("21")
+}
+throw_move = ExtResource("22")
+command_normals = {
+"6B": ExtResource("x6B"),
+"3C": ExtResource("x3C")
+}
+air_motions = {
+"j236A": ExtResource("xj236A"),
+"j236C": ExtResource("xj236C"),
+"j214B": ExtResource("xj214B"),
+"j214D": ExtResource("xj214D")
+}
+advanced_list = Array[Dictionary]([{"input": "5A > A > C", "name": "单分子线·连斩", "description": "三段派生：反手回抽，再头顶回旋两段下劈；只有命中才能取消必杀"},
+{"input": "6 + B", "name": "新月踵", "description": "前空翻踵落，划出一道新月，中段技须站防；只有命中才能取消必杀"},
+{"input": "3 + C", "name": "单分子线·贴地斩", "description": "伏低贴地横扫长线，须蹲防；命中击倒"},
+{"input": "j.A/B > j.C/D", "name": "空中连携", "description": "空中轻技接触后可接重技或空中必杀；每跳同招一次"}])
+move_list = Array[Dictionary]([{"input": "236 + A/C", "name": "单分子线·远袭", "description": "甩出单分子线远距离突刺；重版更快更远"},
+{"input": "623 + A/C", "name": "单分子线·升月", "description": "跃起向上划出新月，对空"},
+{"input": "214 + B/D", "name": "光学迷彩·瞬袭", "description": "隐身疾冲，命中后穿到对手身后再踢；被防则停在身前"},
+{"input": "j.236 + A/C", "name": "单分子线·坠袭", "description": "空中斜下甩线突刺；命中击倒"},
+{"input": "j.214 + B/D", "name": "光学迷彩·坠影", "description": "空中隐身一闪，斜下俯冲踢；须站防，命中击倒"},
+{"input": "236236 + A/C", "name": "骇入·神经过载", "description": "甩线缠住对手，顺着线上传骇入，多段后收线 · 1格"},
+{"input": "236236 + A+C", "name": "月面之约", "description": "满月升起，线弧一道道把对手吊上半空，新月斩落 · 2格 MAX"}])

@@ -1,0 +1,34 @@
+{
+  "cell": [
+    512,
+    128
+  ],
+  "radius_px": 128,
+  "squash": 0.26,
+  "files": {
+    "crater-floor.png": {
+      "size": [
+        1024,
+        256
+      ]
+    },
+    "crater-cracks.png": {
+      "size": [
+        1024,
+        256
+      ]
+    },
+    "crater-glow.png": {
+      "size": [
+        1024,
+        256
+      ]
+    },
+    "trench-strip.png": {
+      "size": [
+        1024,
+        64
+      ]
+    }
+  }
+}

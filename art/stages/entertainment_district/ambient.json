@@ -1,0 +1,1221 @@
+{
+  "atlas": "ambient.png",
+  "atlas_scale": 1.5,
+  "sprites": {
+    "bridge_rail": {
+      "region": [
+        805,
+        4,
+        690,
+        159
+      ],
+      "pivot": [
+        0.0,
+        0.0
+      ]
+    },
+    "dancer_0": {
+      "region": [
+        1208,
+        174,
+        86,
+        87
+      ],
+      "pivot": [
+        40.1,
+        87.0
+      ]
+    },
+    "dancer_1": {
+      "region": [
+        1449,
+        174,
+        82,
+        79
+      ],
+      "pivot": [
+        33.2,
+        79.0
+      ]
+    },
+    "dancer_2": {
+      "region": [
+        1379,
+        174,
+        62,
+        81
+      ],
+      "pivot": [
+        28.7,
+        81.0
+      ]
+    },
+    "dancer_3": {
+      "region": [
+        1302,
+        174,
+        69,
+        85
+      ],
+      "pivot": [
+        23.4,
+        85.0
+      ]
+    },
+    "drinker_0": {
+      "region": [
+        1539,
+        174,
+        74,
+        73
+      ],
+      "pivot": [
+        32.0,
+        73.0
+      ]
+    },
+    "drinker_1": {
+      "region": [
+        1621,
+        174,
+        68,
+        72
+      ],
+      "pivot": [
+        26.7,
+        72.0
+      ]
+    },
+    "drinker_2": {
+      "region": [
+        1697,
+        174,
+        73,
+        72
+      ],
+      "pivot": [
+        34.3,
+        72.0
+      ]
+    },
+    "drinker_3": {
+      "region": [
+        1778,
+        174,
+        73,
+        72
+      ],
+      "pivot": [
+        29.7,
+        72.0
+      ]
+    },
+    "geisha_0": {
+      "region": [
+        1503,
+        4,
+        79,
+        159
+      ],
+      "pivot": [
+        39.7,
+        159.0
+      ]
+    },
+    "geisha_1": {
+      "region": [
+        1590,
+        4,
+        63,
+        159
+      ],
+      "pivot": [
+        35.4,
+        159.0
+      ]
+    },
+    "geisha_2": {
+      "region": [
+        1661,
+        4,
+        46,
+        159
+      ],
+      "pivot": [
+        23.1,
+        159.0
+      ]
+    },
+    "geisha_3": {
+      "region": [
+        1715,
+        4,
+        49,
+        159
+      ],
+      "pivot": [
+        22.9,
+        159.0
+      ]
+    },
+    "geisha_4": {
+      "region": [
+        1772,
+        4,
+        76,
+        159
+      ],
+      "pivot": [
+        37.0,
+        159.0
+      ]
+    },
+    "geisha_5": {
+      "region": [
+        1856,
+        4,
+        59,
+        159
+      ],
+      "pivot": [
+        32.7,
+        159.0
+      ]
+    },
+    "geisha_6": {
+      "region": [
+        1923,
+        4,
+        45,
+        159
+      ],
+      "pivot": [
+        23.2,
+        159.0
+      ]
+    },
+    "geisha_7": {
+      "region": [
+        1976,
+        4,
+        53,
+        159
+      ],
+      "pivot": [
+        23.7,
+        159.0
+      ]
+    },
+    "lantern_0": {
+      "region": [
+        201,
+        4,
+        99,
+        161
+      ],
+      "pivot": [
+        45.4,
+        161.0
+      ]
+    },
+    "lantern_1": {
+      "region": [
+        611,
+        4,
+        94,
+        160
+      ],
+      "pivot": [
+        41.8,
+        160.0
+      ]
+    },
+    "lantern_2": {
+      "region": [
+        713,
+        4,
+        84,
+        160
+      ],
+      "pivot": [
+        31.8,
+        160.0
+      ]
+    },
+    "lantern_3": {
+      "region": [
+        4,
+        4,
+        87,
+        162
+      ],
+      "pivot": [
+        34.5,
+        162.0
+      ]
+    },
+    "lantern_4": {
+      "region": [
+        308,
+        4,
+        103,
+        161
+      ],
+      "pivot": [
+        49.9,
+        161.0
+      ]
+    },
+    "lantern_5": {
+      "region": [
+        419,
+        4,
+        94,
+        161
+      ],
+      "pivot": [
+        42.1,
+        161.0
+      ]
+    },
+    "lantern_6": {
+      "region": [
+        521,
+        4,
+        82,
+        161
+      ],
+      "pivot": [
+        29.7,
+        161.0
+      ]
+    },
+    "lantern_7": {
+      "region": [
+        99,
+        4,
+        94,
+        162
+      ],
+      "pivot": [
+        42.4,
+        162.0
+      ]
+    },
+    "merchant_0": {
+      "region": [
+        4,
+        174,
+        86,
+        156
+      ],
+      "pivot": [
+        40.0,
+        156.0
+      ]
+    },
+    "merchant_1": {
+      "region": [
+        98,
+        174,
+        63,
+        156
+      ],
+      "pivot": [
+        35.6,
+        156.0
+      ]
+    },
+    "merchant_2": {
+      "region": [
+        293,
+        174,
+        52,
+        155
+      ],
+      "pivot": [
+        25.6,
+        155.0
+      ]
+    },
+    "merchant_3": {
+      "region": [
+        169,
+        174,
+        50,
+        156
+      ],
+      "pivot": [
+        23.9,
+        156.0
+      ]
+    },
+    "merchant_4": {
+      "region": [
+        353,
+        174,
+        89,
+        155
+      ],
+      "pivot": [
+        39.3,
+        155.0
+      ]
+    },
+    "merchant_5": {
+      "region": [
+        450,
+        174,
+        66,
+        154
+      ],
+      "pivot": [
+        34.8,
+        154.0
+      ]
+    },
+    "merchant_6": {
+      "region": [
+        524,
+        174,
+        56,
+        154
+      ],
+      "pivot": [
+        29.2,
+        154.0
+      ]
+    },
+    "merchant_7": {
+      "region": [
+        227,
+        174,
+        58,
+        156
+      ],
+      "pivot": [
+        28.9,
+        156.0
+      ]
+    },
+    "umbrella_0": {
+      "region": [
+        1119,
+        174,
+        81,
+        149
+      ],
+      "pivot": [
+        37.4,
+        149.0
+      ]
+    },
+    "umbrella_1": {
+      "region": [
+        588,
+        174,
+        64,
+        150
+      ],
+      "pivot": [
+        37.5,
+        150.0
+      ]
+    },
+    "umbrella_2": {
+      "region": [
+        660,
+        174,
+        66,
+        150
+      ],
+      "pivot": [
+        38.4,
+        150.0
+      ]
+    },
+    "umbrella_3": {
+      "region": [
+        734,
+        174,
+        70,
+        150
+      ],
+      "pivot": [
+        39.0,
+        150.0
+      ]
+    },
+    "umbrella_4": {
+      "region": [
+        812,
+        174,
+        84,
+        150
+      ],
+      "pivot": [
+        38.5,
+        150.0
+      ]
+    },
+    "umbrella_5": {
+      "region": [
+        904,
+        174,
+        63,
+        150
+      ],
+      "pivot": [
+        37.5,
+        150.0
+      ]
+    },
+    "umbrella_6": {
+      "region": [
+        975,
+        174,
+        63,
+        150
+      ],
+      "pivot": [
+        37.7,
+        150.0
+      ]
+    },
+    "umbrella_7": {
+      "region": [
+        1046,
+        174,
+        65,
+        150
+      ],
+      "pivot": [
+        38.0,
+        150.0
+      ]
+    }
+  },
+  "actors": [
+    {
+      "kind": "idle",
+      "layer": 0,
+      "frames": [
+        "dancer_0",
+        "dancer_1",
+        "dancer_2",
+        "dancer_3"
+      ],
+      "fps": 0.34,
+      "blend": true,
+      "at": [
+        0.4024621212121212,
+        0.44696969696969696
+      ],
+      "tint": [
+        1,
+        1,
+        1,
+        0.7
+      ],
+      "clip": [
+        0.38099747474747475,
+        0.3661616161616162,
+        0.40940656565656564,
+        0.4166666666666667
+      ]
+    },
+    {
+      "kind": "idle",
+      "layer": 0,
+      "frames": [
+        "drinker_0",
+        "drinker_1",
+        "drinker_2",
+        "drinker_3"
+      ],
+      "fps": 0.28,
+      "blend": true,
+      "phase": 1.3,
+      "at": [
+        0.4097222222222222,
+        0.6237373737373737
+      ],
+      "tint": [
+        1,
+        1,
+        1,
+        0.66
+      ],
+      "clip": [
+        0.38762626262626265,
+        0.5467171717171717,
+        0.42108585858585856,
+        0.5984848484848485
+      ]
+    },
+    {
+      "kind": "walker",
+      "layer": 0,
+      "frames": [
+        "lantern_0",
+        "lantern_1",
+        "lantern_2",
+        "lantern_3",
+        "lantern_4",
+        "lantern_5",
+        "lantern_6",
+        "lantern_7"
+      ],
+      "variants": [
+        [
+          "lantern_0",
+          "lantern_1",
+          "lantern_2",
+          "lantern_3",
+          "lantern_4",
+          "lantern_5",
+          "lantern_6",
+          "lantern_7"
+        ],
+        [
+          "umbrella_0",
+          "umbrella_1",
+          "umbrella_2",
+          "umbrella_3",
+          "umbrella_4",
+          "umbrella_5",
+          "umbrella_6",
+          "umbrella_7"
+        ],
+        [
+          "geisha_0",
+          "geisha_1",
+          "geisha_2",
+          "geisha_3",
+          "geisha_4",
+          "geisha_5",
+          "geisha_6",
+          "geisha_7"
+        ]
+      ],
+      "path": [
+        [
+          0.49821,
+          0.50977
+        ],
+        [
+          0.51123,
+          0.5013
+        ],
+        [
+          0.52751,
+          0.49219
+        ],
+        [
+          0.54378,
+          0.48438
+        ],
+        [
+          0.56006,
+          0.48242
+        ],
+        [
+          0.57633,
+          0.48438
+        ],
+        [
+          0.59261,
+          0.4974
+        ],
+        [
+          0.60889,
+          0.51172
+        ],
+        [
+          0.62516,
+          0.52995
+        ],
+        [
+          0.63493,
+          0.53906
+        ]
+      ],
+      "speed": 17,
+      "stride": 24,
+      "period": 63,
+      "phase": 5,
+      "fade": 28,
+      "scale": 0.385,
+      "tint": [
+        0.95,
+        0.88,
+        0.92,
+        1
+      ],
+      "lights": []
+    },
+    {
+      "kind": "walker",
+      "layer": 0,
+      "frames": [
+        "merchant_0",
+        "merchant_1",
+        "merchant_2",
+        "merchant_3",
+        "merchant_4",
+        "merchant_5",
+        "merchant_6",
+        "merchant_7"
+      ],
+      "variants": [
+        [
+          "merchant_0",
+          "merchant_1",
+          "merchant_2",
+          "merchant_3",
+          "merchant_4",
+          "merchant_5",
+          "merchant_6",
+          "merchant_7"
+        ],
+        [
+          "umbrella_0",
+          "umbrella_1",
+          "umbrella_2",
+          "umbrella_3",
+          "umbrella_4",
+          "umbrella_5",
+          "umbrella_6",
+          "umbrella_7"
+        ],
+        [
+          "lantern_0",
+          "lantern_1",
+          "lantern_2",
+          "lantern_3",
+          "lantern_4",
+          "lantern_5",
+          "lantern_6",
+          "lantern_7"
+        ]
+      ],
+      "path": [
+        [
+          0.49821,
+          0.50977
+        ],
+        [
+          0.51123,
+          0.5013
+        ],
+        [
+          0.52751,
+          0.49219
+        ],
+        [
+          0.54378,
+          0.48438
+        ],
+        [
+          0.56006,
+          0.48242
+        ],
+        [
+          0.57633,
+          0.48438
+        ],
+        [
+          0.59261,
+          0.4974
+        ],
+        [
+          0.60889,
+          0.51172
+        ],
+        [
+          0.62516,
+          0.52995
+        ],
+        [
+          0.63493,
+          0.53906
+        ]
+      ],
+      "speed": 15,
+      "stride": 22,
+      "period": 77,
+      "phase": 41,
+      "fade": 28,
+      "scale": 0.37400000000000005,
+      "tint": [
+        0.95,
+        0.88,
+        0.92,
+        1
+      ]
+    },
+    {
+      "kind": "walker",
+      "frames": [
+        "lantern_0",
+        "lantern_1",
+        "lantern_2",
+        "lantern_3",
+        "lantern_4",
+        "lantern_5",
+        "lantern_6",
+        "lantern_7"
+      ],
+      "variants": [
+        [
+          "lantern_0",
+          "lantern_1",
+          "lantern_2",
+          "lantern_3",
+          "lantern_4",
+          "lantern_5",
+          "lantern_6",
+          "lantern_7"
+        ],
+        [
+          "merchant_0",
+          "merchant_1",
+          "merchant_2",
+          "merchant_3",
+          "merchant_4",
+          "merchant_5",
+          "merchant_6",
+          "merchant_7"
+        ]
+      ],
+      "path": [
+        [
+          -0.03,
+          0.707
+        ],
+        [
+          1.03,
+          0.707
+        ]
+      ],
+      "speed": 44,
+      "stride": 66,
+      "period": 118,
+      "phase": 9,
+      "pause": [
+        0.42,
+        5
+      ],
+      "pause_frame": 2,
+      "pause_chance": 0.5
+    },
+    {
+      "kind": "walker",
+      "frames": [
+        "umbrella_0",
+        "umbrella_1",
+        "umbrella_2",
+        "umbrella_3",
+        "umbrella_4",
+        "umbrella_5",
+        "umbrella_6",
+        "umbrella_7"
+      ],
+      "variants": [
+        [
+          "umbrella_0",
+          "umbrella_1",
+          "umbrella_2",
+          "umbrella_3",
+          "umbrella_4",
+          "umbrella_5",
+          "umbrella_6",
+          "umbrella_7"
+        ],
+        [
+          "geisha_0",
+          "geisha_1",
+          "geisha_2",
+          "geisha_3",
+          "geisha_4",
+          "geisha_5",
+          "geisha_6",
+          "geisha_7"
+        ]
+      ],
+      "path": [
+        [
+          -0.03,
+          0.709
+        ],
+        [
+          1.03,
+          0.709
+        ]
+      ],
+      "speed": 40,
+      "stride": 58,
+      "period": 141,
+      "phase": 63,
+      "pause": [
+        0.58,
+        6
+      ],
+      "pause_frame": 2,
+      "pause_chance": 0.5
+    },
+    {
+      "kind": "walker",
+      "frames": [
+        "geisha_0",
+        "geisha_1",
+        "geisha_2",
+        "geisha_3",
+        "geisha_4",
+        "geisha_5",
+        "geisha_6",
+        "geisha_7"
+      ],
+      "variants": [
+        [
+          "geisha_0",
+          "geisha_1",
+          "geisha_2",
+          "geisha_3",
+          "geisha_4",
+          "geisha_5",
+          "geisha_6",
+          "geisha_7"
+        ],
+        [
+          "merchant_0",
+          "merchant_1",
+          "merchant_2",
+          "merchant_3",
+          "merchant_4",
+          "merchant_5",
+          "merchant_6",
+          "merchant_7"
+        ],
+        [
+          "lantern_0",
+          "lantern_1",
+          "lantern_2",
+          "lantern_3",
+          "lantern_4",
+          "lantern_5",
+          "lantern_6",
+          "lantern_7"
+        ],
+        [
+          "umbrella_0",
+          "umbrella_1",
+          "umbrella_2",
+          "umbrella_3",
+          "umbrella_4",
+          "umbrella_5",
+          "umbrella_6",
+          "umbrella_7"
+        ]
+      ],
+      "path": [
+        [
+          1.03,
+          0.705
+        ],
+        [
+          -0.03,
+          0.705
+        ]
+      ],
+      "speed": 38,
+      "stride": 54,
+      "period": 167,
+      "phase": 101,
+      "pause": [
+        0.5,
+        5
+      ],
+      "pause_frame": 2,
+      "pause_chance": 0.4
+    }
+  ],
+  "lights": [
+    {
+      "at": [
+        0.95354,
+        0.32369
+      ],
+      "size": [
+        171.6,
+        335.4
+      ],
+      "color": [
+        1.0,
+        0.5,
+        0.22,
+        0.1
+      ],
+      "pattern": "lantern",
+      "phase": 0.0,
+      "rate": 1.0
+    },
+    {
+      "at": [
+        0.0324,
+        0.32121
+      ],
+      "size": [
+        169.0,
+        171.6
+      ],
+      "color": [
+        1.0,
+        0.5,
+        0.22,
+        0.1
+      ],
+      "pattern": "lantern",
+      "phase": 1.37,
+      "rate": 1.0
+    },
+    {
+      "at": [
+        0.12114,
+        0.36917
+      ],
+      "size": [
+        137.8,
+        221.0
+      ],
+      "color": [
+        1.0,
+        0.5,
+        0.22,
+        0.1
+      ],
+      "pattern": "lantern",
+      "phase": 2.74,
+      "rate": 1.0
+    },
+    {
+      "at": [
+        0.00598,
+        0.30228
+      ],
+      "size": [
+        98.8,
+        187.2
+      ],
+      "color": [
+        1.0,
+        0.5,
+        0.22,
+        0.1
+      ],
+      "pattern": "lantern",
+      "phase": 4.11,
+      "rate": 1.0
+    },
+    {
+      "at": [
+        0.87224,
+        0.37409
+      ],
+      "size": [
+        127.4,
+        143.0
+      ],
+      "color": [
+        1.0,
+        0.5,
+        0.22,
+        0.1
+      ],
+      "pattern": "lantern",
+      "phase": 5.48,
+      "rate": 1.0
+    },
+    {
+      "at": [
+        0.19375,
+        0.414
+      ],
+      "size": [
+        122.2,
+        189.8
+      ],
+      "color": [
+        1.0,
+        0.5,
+        0.22,
+        0.1
+      ],
+      "pattern": "lantern",
+      "phase": 6.85,
+      "rate": 1.0
+    },
+    {
+      "at": [
+        0.82793,
+        0.40922
+      ],
+      "size": [
+        109.2,
+        150.8
+      ],
+      "color": [
+        1.0,
+        0.5,
+        0.22,
+        0.1
+      ],
+      "pattern": "lantern",
+      "phase": 8.22,
+      "rate": 1.0
+    },
+    {
+      "at": [
+        0.24609,
+        0.4398
+      ],
+      "size": [
+        104.0,
+        163.8
+      ],
+      "color": [
+        1.0,
+        0.5,
+        0.22,
+        0.1
+      ],
+      "pattern": "lantern",
+      "phase": 9.59,
+      "rate": 1.0
+    },
+    {
+      "at": [
+        0.79515,
+        0.42677
+      ],
+      "size": [
+        124.8,
+        135.2
+      ],
+      "color": [
+        1.0,
+        0.5,
+        0.22,
+        0.1
+      ],
+      "pattern": "lantern",
+      "phase": 10.96,
+      "rate": 1.0
+    },
+    {
+      "at": [
+        0.2805,
+        0.56072
+      ],
+      "size": [
+        88.4,
+        153.4
+      ],
+      "color": [
+        1.0,
+        0.5,
+        0.22,
+        0.1
+      ],
+      "pattern": "lantern",
+      "phase": 12.33,
+      "rate": 1.0
+    },
+    {
+      "at": [
+        0.2887,
+        0.46826
+      ],
+      "size": [
+        80.6,
+        135.2
+      ],
+      "color": [
+        1.0,
+        0.5,
+        0.22,
+        0.1
+      ],
+      "pattern": "lantern",
+      "phase": 13.7,
+      "rate": 1.0
+    },
+    {
+      "at": [
+        0.33352,
+        0.50497
+      ],
+      "size": [
+        83.2,
+        135.2
+      ],
+      "color": [
+        1.0,
+        0.5,
+        0.22,
+        0.1
+      ],
+      "pattern": "lantern",
+      "phase": 15.07,
+      "rate": 1.0
+    },
+    {
+      "at": [
+        0.43273,
+        0.39346
+      ],
+      "size": [
+        59.8,
+        166.4
+      ],
+      "color": [
+        1.0,
+        0.5,
+        0.22,
+        0.1
+      ],
+      "pattern": "lantern",
+      "phase": 16.44,
+      "rate": 1.0
+    },
+    {
+      "at": [
+        0.3192,
+        0.25843
+      ],
+      "size": [
+        83.2,
+        98.8
+      ],
+      "color": [
+        1.0,
+        0.5,
+        0.22,
+        0.1
+      ],
+      "pattern": "lantern",
+      "phase": 17.81,
+      "rate": 1.0
+    }
+  ],
+  "occluders": [
+    {
+      "sprite": "bridge_rail",
+      "at": [
+        0.494954,
+        0.439453
+      ]
+    }
+  ],
+  "weather": {}
+}

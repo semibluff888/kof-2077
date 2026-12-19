@@ -1,0 +1,678 @@
+{
+  "canvas_size": [
+    1024,
+    640
+  ],
+  "feet_anchor": [
+    448,
+    568
+  ],
+  "source_height": 340,
+  "canonical_height": 70,
+  "idle_vs_upright": 0.707,
+  "clips": {
+    "round_intro": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        6,
+        12
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "round-0.png",
+          "region": [
+            686,
+            420,
+            186,
+            339
+          ],
+          "offset": [
+            350,
+            229
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            818,
+            2,
+            249,
+            370
+          ],
+          "offset": [
+            338,
+            199
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            1535,
+            2,
+            215,
+            353
+          ],
+          "offset": [
+            360,
+            216
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            876,
+            420,
+            232,
+            328
+          ],
+          "offset": [
+            335,
+            240
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            1112,
+            420,
+            260,
+            328
+          ],
+          "offset": [
+            295,
+            241
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            826,
+            775,
+            181,
+            291
+          ],
+          "offset": [
+            343,
+            278
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            644,
+            775,
+            178,
+            293
+          ],
+          "offset": [
+            345,
+            276
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            1514,
+            775,
+            291,
+            278
+          ],
+          "offset": [
+            336,
+            291
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            290,
+            1088,
+            214,
+            275
+          ],
+          "offset": [
+            365,
+            293
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            2,
+            1368,
+            279,
+            252
+          ],
+          "offset": [
+            298,
+            316
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            1722,
+            1088,
+            232,
+            254
+          ],
+          "offset": [
+            307,
+            315
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            964,
+            1088,
+            240,
+            257
+          ],
+          "offset": [
+            305,
+            312
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            508,
+            1088,
+            225,
+            271
+          ],
+          "offset": [
+            315,
+            297
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            285,
+            1368,
+            235,
+            244
+          ],
+          "offset": [
+            307,
+            325
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            737,
+            1088,
+            223,
+            271
+          ],
+          "offset": [
+            315,
+            298
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            824,
+            1368,
+            233,
+            242
+          ],
+          "offset": [
+            309,
+            326
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            1275,
+            775,
+            235,
+            281
+          ],
+          "offset": [
+            310,
+            287
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            1208,
+            1088,
+            257,
+            257
+          ],
+          "offset": [
+            299,
+            311
+          ]
+        }
+      ]
+    },
+    "round_victory": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        6,
+        12
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "round-0.png",
+          "region": [
+            1469,
+            1088,
+            249,
+            255
+          ],
+          "offset": [
+            301,
+            314
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            1061,
+            1368,
+            230,
+            242
+          ],
+          "offset": [
+            322,
+            326
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            1376,
+            420,
+            242,
+            324
+          ],
+          "offset": [
+            321,
+            245
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            462,
+            420,
+            220,
+            343
+          ],
+          "offset": [
+            360,
+            225
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            429,
+            775,
+            211,
+            303
+          ],
+          "offset": [
+            370,
+            266
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            1754,
+            2,
+            227,
+            353
+          ],
+          "offset": [
+            357,
+            215
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            212,
+            775,
+            213,
+            306
+          ],
+          "offset": [
+            369,
+            263
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            1622,
+            420,
+            216,
+            309
+          ],
+          "offset": [
+            361,
+            259
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            2,
+            775,
+            206,
+            309
+          ],
+          "offset": [
+            371,
+            259
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            2,
+            420,
+            233,
+            351
+          ],
+          "offset": [
+            361,
+            218
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            1071,
+            2,
+            223,
+            354
+          ],
+          "offset": [
+            366,
+            214
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            1298,
+            2,
+            233,
+            354
+          ],
+          "offset": [
+            362,
+            214
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            239,
+            420,
+            219,
+            351
+          ],
+          "offset": [
+            368,
+            217
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            654,
+            2,
+            160,
+            386
+          ],
+          "offset": [
+            364,
+            183
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            2,
+            2,
+            161,
+            414
+          ],
+          "offset": [
+            361,
+            155
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            167,
+            2,
+            156,
+            402
+          ],
+          "offset": [
+            363,
+            167
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            327,
+            2,
+            156,
+            400
+          ],
+          "offset": [
+            363,
+            170
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            487,
+            2,
+            163,
+            400
+          ],
+          "offset": [
+            357,
+            169
+          ]
+        }
+      ]
+    },
+    "round_defeat": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        4,
+        8
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "round-0.png",
+          "region": [
+            1011,
+            775,
+            260,
+            291
+          ],
+          "offset": [
+            298,
+            277
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            2,
+            1088,
+            284,
+            276
+          ],
+          "offset": [
+            279,
+            292
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            524,
+            1368,
+            296,
+            244
+          ],
+          "offset": [
+            266,
+            325
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            318,
+            1624,
+            299,
+            149
+          ],
+          "offset": [
+            265,
+            421
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            2,
+            1624,
+            312,
+            151
+          ],
+          "offset": [
+            250,
+            418
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            1272,
+            1624,
+            316,
+            116
+          ],
+          "offset": [
+            238,
+            453
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            621,
+            1624,
+            311,
+            147
+          ],
+          "offset": [
+            245,
+            421
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            1592,
+            1624,
+            325,
+            113
+          ],
+          "offset": [
+            232,
+            456
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            1641,
+            1368,
+            321,
+            153
+          ],
+          "offset": [
+            239,
+            418
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            936,
+            1624,
+            332,
+            117
+          ],
+          "offset": [
+            227,
+            452
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            1295,
+            1368,
+            342,
+            161
+          ],
+          "offset": [
+            225,
+            408
+          ]
+        },
+        {
+          "texture": "round-0.png",
+          "region": [
+            2,
+            1779,
+            353,
+            104
+          ],
+          "offset": [
+            213,
+            465
+          ]
+        }
+      ]
+    }
+  }
+}

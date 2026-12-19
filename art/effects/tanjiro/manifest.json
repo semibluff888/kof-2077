@@ -1,0 +1,323 @@
+{
+  "assets": {
+    "water-strands": {
+      "kind": "band",
+      "key": "magenta",
+      "size": [
+        2048,
+        320
+      ]
+    },
+    "fire-strands": {
+      "kind": "band",
+      "key": "black",
+      "size": [
+        2048,
+        320
+      ]
+    },
+    "water-crescent": {
+      "kind": "sprite",
+      "key": "alpha",
+      "size": [
+        671,
+        1024
+      ]
+    },
+    "water-crescent-heavy": {
+      "kind": "sprite",
+      "key": "magenta",
+      "size": [
+        651,
+        1024
+      ]
+    },
+    "water-impact": {
+      "kind": "sprite",
+      "key": "magenta",
+      "size": [
+        1024,
+        683
+      ]
+    },
+    "water-foam": {
+      "kind": "sheet",
+      "key": "magenta",
+      "grid": [
+        4,
+        4
+      ],
+      "cells": [
+        {
+          "aspect": 1.447
+        },
+        {
+          "aspect": 1.23
+        },
+        {
+          "aspect": 1.25
+        },
+        {
+          "aspect": 1.465
+        },
+        {
+          "aspect": 2.11
+        },
+        {
+          "aspect": 1.394
+        },
+        {
+          "aspect": 1.337
+        },
+        {
+          "aspect": 1.544
+        },
+        {
+          "aspect": 1.117
+        },
+        {
+          "aspect": 1.0
+        },
+        {
+          "aspect": 1.783
+        },
+        {
+          "aspect": 1.23
+        },
+        {
+          "aspect": 1.394
+        },
+        {
+          "aspect": 1.223
+        },
+        {
+          "aspect": 1.503
+        },
+        {
+          "aspect": 1.198
+        }
+      ],
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "fire-petals": {
+      "kind": "sheet",
+      "key": "alpha",
+      "grid": [
+        4,
+        4
+      ],
+      "cells": [
+        {
+          "aspect": 1.122
+        },
+        {
+          "aspect": 0.9
+        },
+        {
+          "aspect": 0.578
+        },
+        {
+          "aspect": 1.027
+        },
+        {
+          "aspect": 1.106
+        },
+        {
+          "aspect": 1.278
+        },
+        {
+          "aspect": 0.604
+        },
+        {
+          "aspect": 0.783
+        },
+        {
+          "aspect": 0.917
+        },
+        {
+          "aspect": 0.939
+        },
+        {
+          "aspect": 1.06
+        },
+        {
+          "aspect": 0.835
+        },
+        {
+          "aspect": 0.809
+        },
+        {
+          "aspect": 0.717
+        },
+        {
+          "aspect": 1.07
+        },
+        {
+          "aspect": 1.095
+        }
+      ],
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "fire-wisps": {
+      "kind": "sheet",
+      "key": "alpha",
+      "grid": [
+        4,
+        4
+      ],
+      "cells": [
+        {
+          "aspect": 1.322
+        },
+        {
+          "aspect": 0.804
+        },
+        {
+          "aspect": 1.055
+        },
+        {
+          "aspect": 1.314
+        },
+        {
+          "aspect": 1.065
+        },
+        {
+          "aspect": 1.117
+        },
+        {
+          "aspect": 1.111
+        },
+        {
+          "aspect": 0.961
+        },
+        {
+          "aspect": 1.23
+        },
+        {
+          "aspect": 1.84
+        },
+        {
+          "aspect": 1.204
+        },
+        {
+          "aspect": 0.678
+        },
+        {
+          "aspect": 1.223
+        },
+        {
+          "aspect": 0.748
+        },
+        {
+          "aspect": 1.036
+        },
+        {
+          "aspect": 1.484
+        }
+      ],
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "hybrid-fire-strands": {
+      "kind": "band",
+      "key": "green",
+      "size": [
+        2048,
+        320
+      ]
+    },
+    "hybrid-fire-chips": {
+      "kind": "sheet",
+      "key": "alpha",
+      "grid": [
+        4,
+        4
+      ],
+      "cells": [
+        {
+          "aspect": 1.438
+        },
+        {
+          "aspect": 1.198
+        },
+        {
+          "aspect": 1.484
+        },
+        {
+          "aspect": 1.106
+        },
+        {
+          "aspect": 1.704
+        },
+        {
+          "aspect": 1.179
+        },
+        {
+          "aspect": 1.15
+        },
+        {
+          "aspect": 1.513
+        },
+        {
+          "aspect": 1.022
+        },
+        {
+          "aspect": 1.704
+        },
+        {
+          "aspect": 1.494
+        },
+        {
+          "aspect": 1.23
+        },
+        {
+          "aspect": 1.278
+        },
+        {
+          "aspect": 1.523
+        },
+        {
+          "aspect": 0.978
+        },
+        {
+          "aspect": 1.369
+        }
+      ],
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "white-brush-strands": {
+      "kind": "band",
+      "key": "magenta",
+      "size": [
+        2048,
+        320
+      ]
+    },
+    "water-dragon-head": {
+      "kind": "sprite",
+      "key": "magenta",
+      "size": [
+        1024,
+        683
+      ]
+    },
+    "noise": {
+      "kind": "procedural",
+      "size": [
+        256,
+        256
+      ]
+    }
+  }
+}

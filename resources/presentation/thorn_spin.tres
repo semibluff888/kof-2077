@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="MovePresentation" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/presentation/move_presentation.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+shape = "body"
+color = Color(0.86, 0.16, 0.26, 1)
+sound_key = "thorn"
+trail_count = 3
+trail_alpha = 0.16
+body_opacity = 0.88
+glow_strength = 0.55
+particle_scale = 1.1
+super_tier = 0

@@ -1,0 +1,16 @@
+[gd_resource type="Resource" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/presentation/character_visual.gd" id="1"]
+[ext_resource type="Texture2D" path="res://art/characters/nezuko/awakened-portrait.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+character_id = "nezuko_demon"
+card_id = "nezuko-awakened"
+display_name = "鬼化祢豆子"
+epithet = ""
+element_name = "血鬼术·爆血"
+accent = Color(1, 0.3, 0.6, 1)
+portrait = ExtResource("2")
+portrait_faces_right = true
+bust_region = Rect2(0.156, 0.08, 0.686, 0.86)

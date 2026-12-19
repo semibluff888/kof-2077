@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="DuelMove" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/move_data.gd" id="1"]
+
+[ext_resource type="Resource" path="res://resources/presentation/godspeed.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+presentation = ExtResource("2")
+display_name = "雷之呼吸·壹之型·霹雳一闪·神速"
+kind = "max"
+startup = 6
+active = 32
+recovery = 22
+damage = 289
+hitstun = 35
+blockstun = 15
+hitstop = 4
+push = 0.35
+meter_cost = 200
+freeze_frames = 18
+travel = 32.0
+knockdown = true
+hit_frames = PackedInt32Array(6, 22, 34)
+animation_id = "godspeed_flash"
+effect_id = "godspeed"
+box = Rect2(-8, -82, 64, 77)
+cross_turn = 12
+cross_reach = 84.0
+cross_float = 22.0
+cross_fling = Vector2(2.6, 5.2)
+id = "zenitsu_max"

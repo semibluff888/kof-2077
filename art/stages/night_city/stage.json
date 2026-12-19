@@ -1,0 +1,95 @@
+{
+  "world_width": 960,
+  "depth": {
+    "horizon": 401.5,
+    "back_edge": 533.0,
+    "focal": 800.0,
+    "layers": [
+      {
+        "texture": "city.png",
+        "speed": 0.05,
+        "position": [
+          -516.05,
+          -14.0
+        ],
+        "size": [
+          1864.6,
+          621.53
+        ],
+        "floor": true,
+        "river": {
+          "unit_row": 700.0,
+          "band": [
+            3.0,
+            9.0
+          ],
+          "dash": [
+            16.0,
+            48.0
+          ],
+          "wiggle": 4.0,
+          "heave": 0.7,
+          "roll": 0.8,
+          "shimmer": 0.35,
+          "sparkle": 0.5,
+          "flow": 7.0,
+          "flow_period": 2.4,
+          "rain": 0.4,
+          "drop_cell": [
+            9.0,
+            22.0
+          ],
+          "drop_ring": 6.0,
+          "drop_near": [
+            0.35,
+            0.7
+          ],
+          "line": 0.66851
+        }
+      },
+      {
+        "texture": "rail.png",
+        "speed": "back",
+        "position": [
+          -1160.0,
+          471.0
+        ],
+        "size": [
+          600.0,
+          62.0
+        ],
+        "repeat": true,
+        "span": 3600.0,
+        "floor": true
+      }
+    ],
+    "floor": {
+      "texture": "floor.png",
+      "tile": [
+        1920.0,
+        720.0
+      ],
+      "tint": [
+        0.88,
+        0.85,
+        0.83
+      ],
+      "bounce": 0.1,
+      "wet_darkening": 0.6,
+      "contrast": 2.4,
+      "reflection": 2.1,
+      "near_reflection": 2.2,
+      "dry_reflection": 0.45,
+      "streak": 40.0,
+      "ripple": 6.0,
+      "puddle_blur": 1.5,
+      "damp_blur": 2.0,
+      "roughness": 320.0,
+      "rain": 0.7,
+      "shift": [
+        0.0,
+        67.73
+      ]
+    }
+  }
+}

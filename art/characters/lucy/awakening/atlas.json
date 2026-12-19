@@ -1,0 +1,6109 @@
+{
+  "canvas_size": [
+    1024,
+    640
+  ],
+  "feet_anchor": [
+    448,
+    568
+  ],
+  "source_height": 340,
+  "canonical_height": 70,
+  "idle_vs_upright": 0.99,
+  "clips": {
+    "idle": {
+      "loop": true,
+      "fps": 10,
+      "cycle": true,
+      "phase_breaks": [
+        4,
+        8
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            127,
+            2,
+            128,
+            359
+          ],
+          "offset": [
+            367,
+            209
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            259,
+            2,
+            128,
+            359
+          ],
+          "offset": [
+            367,
+            209
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            1164,
+            1570,
+            128,
+            360
+          ],
+          "offset": [
+            367,
+            208
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            1296,
+            1570,
+            128,
+            360
+          ],
+          "offset": [
+            367,
+            208
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            1428,
+            1570,
+            127,
+            360
+          ],
+          "offset": [
+            368,
+            208
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            391,
+            2,
+            127,
+            359
+          ],
+          "offset": [
+            368,
+            209
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            274,
+            366,
+            126,
+            358
+          ],
+          "offset": [
+            368,
+            210
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            404,
+            366,
+            126,
+            358
+          ],
+          "offset": [
+            368,
+            210
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            1181,
+            729,
+            127,
+            357
+          ],
+          "offset": [
+            368,
+            211
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            1312,
+            729,
+            127,
+            357
+          ],
+          "offset": [
+            368,
+            211
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            1443,
+            729,
+            128,
+            357
+          ],
+          "offset": [
+            367,
+            211
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            534,
+            366,
+            128,
+            358
+          ],
+          "offset": [
+            367,
+            210
+          ]
+        }
+      ]
+    },
+    "walk": {
+      "loop": true,
+      "fps": 12,
+      "phase_breaks": [
+        2,
+        4
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            1267,
+            821,
+            147,
+            367
+          ],
+          "offset": [
+            365,
+            202
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            1418,
+            821,
+            133,
+            367
+          ],
+          "offset": [
+            376,
+            202
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            1555,
+            821,
+            121,
+            367
+          ],
+          "offset": [
+            373,
+            201
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            1680,
+            821,
+            158,
+            367
+          ],
+          "offset": [
+            355,
+            202
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            2,
+            821,
+            144,
+            374
+          ],
+          "offset": [
+            364,
+            195
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            150,
+            821,
+            125,
+            374
+          ],
+          "offset": [
+            378,
+            195
+          ]
+        }
+      ]
+    },
+    "walk_back": {
+      "loop": true,
+      "fps": 12,
+      "phase_breaks": [
+        2,
+        4
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            1575,
+            729,
+            140,
+            357
+          ],
+          "offset": [
+            357,
+            211
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            666,
+            366,
+            145,
+            358
+          ],
+          "offset": [
+            371,
+            211
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            500,
+            1199,
+            126,
+            366
+          ],
+          "offset": [
+            377,
+            203
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            938,
+            1199,
+            130,
+            365
+          ],
+          "offset": [
+            367,
+            204
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            1361,
+            1199,
+            131,
+            364
+          ],
+          "offset": [
+            372,
+            205
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            1496,
+            1199,
+            128,
+            364
+          ],
+          "offset": [
+            378,
+            205
+          ]
+        }
+      ]
+    },
+    "crouch": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        2,
+        4
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            815,
+            366,
+            124,
+            358
+          ],
+          "offset": [
+            371,
+            211
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            845,
+            2,
+            131,
+            344
+          ],
+          "offset": [
+            382,
+            225
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            169,
+            2,
+            153,
+            318
+          ],
+          "offset": [
+            378,
+            251
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            454,
+            939,
+            161,
+            277
+          ],
+          "offset": [
+            371,
+            292
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            270,
+            1498,
+            162,
+            255
+          ],
+          "offset": [
+            369,
+            314
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            436,
+            1498,
+            164,
+            255
+          ],
+          "offset": [
+            369,
+            314
+          ]
+        }
+      ]
+    },
+    "jump": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        2,
+        4
+      ],
+      "segment_sync": false,
+      "anchor_mode": "pelvis",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            1600,
+            2,
+            136,
+            314
+          ],
+          "offset": [
+            363,
+            255
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            1080,
+            821,
+            183,
+            368
+          ],
+          "offset": [
+            353,
+            200
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            472,
+            1076,
+            174,
+            349
+          ],
+          "offset": [
+            356,
+            219
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            1842,
+            821,
+            160,
+            367
+          ],
+          "offset": [
+            363,
+            202
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            1375,
+            325,
+            132,
+            302
+          ],
+          "offset": [
+            375,
+            266
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            522,
+            2,
+            128,
+            359
+          ],
+          "offset": [
+            367,
+            209
+          ]
+        }
+      ]
+    },
+    "jump_forward": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        4,
+        8
+      ],
+      "segment_sync": false,
+      "anchor_mode": "pelvis",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            1670,
+            639,
+            159,
+            285
+          ],
+          "offset": [
+            356,
+            229
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            1135,
+            719,
+            234,
+            352
+          ],
+          "offset": [
+            355,
+            192
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            170,
+            1226,
+            136,
+            267
+          ],
+          "offset": [
+            389,
+            253
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            391,
+            504,
+            157,
+            219
+          ],
+          "offset": [
+            393,
+            279
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            1032,
+            1226,
+            109,
+            263
+          ],
+          "offset": [
+            389,
+            300
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            1243,
+            2,
+            134,
+            242
+          ],
+          "offset": [
+            370,
+            268
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            2,
+            1498,
+            121,
+            257
+          ],
+          "offset": [
+            386,
+            254
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            2,
+            2,
+            157,
+            346
+          ],
+          "offset": [
+            361,
+            227
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            633,
+            698,
+            155,
+            334
+          ],
+          "offset": [
+            361,
+            211
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            326,
+            2,
+            166,
+            318
+          ],
+          "offset": [
+            358,
+            210
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            552,
+            504,
+            170,
+            219
+          ],
+          "offset": [
+            352,
+            279
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            654,
+            2,
+            128,
+            359
+          ],
+          "offset": [
+            367,
+            209
+          ]
+        }
+      ]
+    },
+    "jump_back": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        4,
+        8
+      ],
+      "segment_sync": false,
+      "anchor_mode": "pelvis",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            147,
+            939,
+            149,
+            280
+          ],
+          "offset": [
+            362,
+            239
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            631,
+            430,
+            163,
+            386
+          ],
+          "offset": [
+            330,
+            150
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            1381,
+            2,
+            164,
+            242
+          ],
+          "offset": [
+            358,
+            275
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            333,
+            737,
+            166,
+            199
+          ],
+          "offset": [
+            323,
+            284
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            604,
+            1498,
+            123,
+            255
+          ],
+          "offset": [
+            387,
+            293
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            925,
+            639,
+            141,
+            289
+          ],
+          "offset": [
+            386,
+            237
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            840,
+            939,
+            123,
+            274
+          ],
+          "offset": [
+            388,
+            244
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            1849,
+            1038,
+            172,
+            328
+          ],
+          "offset": [
+            359,
+            231
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            1650,
+            352,
+            147,
+            336
+          ],
+          "offset": [
+            379,
+            207
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            1763,
+            1374,
+            153,
+            325
+          ],
+          "offset": [
+            368,
+            201
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            2,
+            1226,
+            164,
+            268
+          ],
+          "offset": [
+            363,
+            235
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            786,
+            2,
+            128,
+            359
+          ],
+          "offset": [
+            367,
+            209
+          ]
+        }
+      ]
+    },
+    "dash_forward": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        2,
+        4
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            968,
+            1374,
+            149,
+            326
+          ],
+          "offset": [
+            356,
+            242
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            983,
+            2,
+            222,
+            315
+          ],
+          "offset": [
+            317,
+            253
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            1209,
+            2,
+            164,
+            315
+          ],
+          "offset": [
+            359,
+            253
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            1377,
+            2,
+            219,
+            315
+          ],
+          "offset": [
+            318,
+            253
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            1121,
+            1374,
+            172,
+            326
+          ],
+          "offset": [
+            356,
+            243
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            592,
+            1452,
+            124,
+            355
+          ],
+          "offset": [
+            370,
+            214
+          ]
+        }
+      ]
+    },
+    "dash_back": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        2,
+        4
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            930,
+            2,
+            124,
+            354
+          ],
+          "offset": [
+            369,
+            214
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            980,
+            325,
+            132,
+            305
+          ],
+          "offset": [
+            384,
+            264
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            199,
+            639,
+            140,
+            294
+          ],
+          "offset": [
+            385,
+            274
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            510,
+            352,
+            147,
+            340
+          ],
+          "offset": [
+            379,
+            228
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            726,
+            504,
+            161,
+            219
+          ],
+          "offset": [
+            362,
+            350
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            1719,
+            729,
+            121,
+            357
+          ],
+          "offset": [
+            371,
+            212
+          ]
+        }
+      ]
+    },
+    "roll_forward": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        4,
+        8
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        9,
+        12,
+        15,
+        18,
+        20,
+        23,
+        26
+      ],
+      "frames": [
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            1844,
+            729,
+            120,
+            357
+          ],
+          "offset": [
+            372,
+            212
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            228,
+            259,
+            159,
+            240
+          ],
+          "offset": [
+            374,
+            328
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            1246,
+            504,
+            192,
+            201
+          ],
+          "offset": [
+            385,
+            367
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            338,
+            1759,
+            167,
+            254
+          ],
+          "offset": [
+            346,
+            315
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            731,
+            1498,
+            157,
+            255
+          ],
+          "offset": [
+            358,
+            313
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            1000,
+            941,
+            223,
+            133
+          ],
+          "offset": [
+            296,
+            435
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            1372,
+            737,
+            153,
+            181
+          ],
+          "offset": [
+            349,
+            388
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            1076,
+            504,
+            166,
+            203
+          ],
+          "offset": [
+            354,
+            366
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            221,
+            504,
+            166,
+            223
+          ],
+          "offset": [
+            361,
+            346
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            300,
+            939,
+            150,
+            279
+          ],
+          "offset": [
+            349,
+            290
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            160,
+            1038,
+            144,
+            331
+          ],
+          "offset": [
+            370,
+            238
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            918,
+            2,
+            128,
+            359
+          ],
+          "offset": [
+            367,
+            209
+          ]
+        }
+      ]
+    },
+    "roll_back": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        4,
+        8
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [
+        0,
+        1,
+        2,
+        4,
+        6,
+        9,
+        12,
+        15,
+        18,
+        20,
+        23,
+        26
+      ],
+      "frames": [
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            2,
+            1091,
+            121,
+            357
+          ],
+          "offset": [
+            372,
+            212
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            1288,
+            1226,
+            156,
+            260
+          ],
+          "offset": [
+            356,
+            308
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            1008,
+            737,
+            181,
+            188
+          ],
+          "offset": [
+            332,
+            381
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            392,
+            2,
+            172,
+            252
+          ],
+          "offset": [
+            354,
+            317
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            1886,
+            1226,
+            156,
+            258
+          ],
+          "offset": [
+            360,
+            311
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            1529,
+            737,
+            191,
+            177
+          ],
+          "offset": [
+            367,
+            391
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            1193,
+            737,
+            175,
+            182
+          ],
+          "offset": [
+            377,
+            387
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            1106,
+            2,
+            133,
+            247
+          ],
+          "offset": [
+            388,
+            322
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            1145,
+            1226,
+            139,
+            261
+          ],
+          "offset": [
+            389,
+            307
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            308,
+            1038,
+            116,
+            331
+          ],
+          "offset": [
+            395,
+            238
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            980,
+            2,
+            127,
+            344
+          ],
+          "offset": [
+            376,
+            224
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            1050,
+            2,
+            128,
+            359
+          ],
+          "offset": [
+            367,
+            209
+          ]
+        }
+      ]
+    },
+    "guard": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        2,
+        4
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            1559,
+            1570,
+            129,
+            360
+          ],
+          "offset": [
+            378,
+            208
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            505,
+            1431,
+            115,
+            348
+          ],
+          "offset": [
+            387,
+            221
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            428,
+            1038,
+            98,
+            331
+          ],
+          "offset": [
+            397,
+            238
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            1740,
+            2,
+            109,
+            312
+          ],
+          "offset": [
+            395,
+            256
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            2,
+            1374,
+            98,
+            328
+          ],
+          "offset": [
+            396,
+            241
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            496,
+            2,
+            108,
+            317
+          ],
+          "offset": [
+            395,
+            251
+          ]
+        }
+      ]
+    },
+    "guard_low": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        2,
+        4
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            1200,
+            1759,
+            161,
+            253
+          ],
+          "offset": [
+            370,
+            315
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            127,
+            1498,
+            139,
+            256
+          ],
+          "offset": [
+            369,
+            312
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            1365,
+            1759,
+            135,
+            253
+          ],
+          "offset": [
+            369,
+            315
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            1504,
+            1759,
+            140,
+            253
+          ],
+          "offset": [
+            370,
+            315
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            1648,
+            1759,
+            134,
+            253
+          ],
+          "offset": [
+            369,
+            315
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            892,
+            1498,
+            136,
+            255
+          ],
+          "offset": [
+            369,
+            314
+          ]
+        }
+      ]
+    },
+    "hit": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        2,
+        4
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            650,
+            1076,
+            152,
+            349
+          ],
+          "offset": [
+            360,
+            220
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            792,
+            698,
+            148,
+            333
+          ],
+          "offset": [
+            370,
+            236
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            624,
+            1431,
+            158,
+            348
+          ],
+          "offset": [
+            364,
+            221
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            838,
+            2,
+            141,
+            316
+          ],
+          "offset": [
+            377,
+            253
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            1715,
+            2,
+            119,
+            342
+          ],
+          "offset": [
+            378,
+            227
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            1182,
+            2,
+            128,
+            359
+          ],
+          "offset": [
+            367,
+            209
+          ]
+        }
+      ]
+    },
+    "knockdown": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        2,
+        4
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            559,
+            821,
+            161,
+            372
+          ],
+          "offset": [
+            358,
+            169
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            367,
+            1706,
+            261,
+            324
+          ],
+          "offset": [
+            308,
+            237
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            1549,
+            2,
+            300,
+            241
+          ],
+          "offset": [
+            269,
+            288
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            2,
+            1102,
+            324,
+            123
+          ],
+          "offset": [
+            243,
+            447
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            1566,
+            941,
+            341,
+            128
+          ],
+          "offset": [
+            233,
+            441
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            356,
+            1344,
+            343,
+            88
+          ],
+          "offset": [
+            222,
+            482
+          ]
+        }
+      ]
+    },
+    "throw_tech": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        2,
+        4
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            1072,
+            1199,
+            112,
+            365
+          ],
+          "offset": [
+            380,
+            204
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            350,
+            1570,
+            151,
+            361
+          ],
+          "offset": [
+            395,
+            208
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            1571,
+            361,
+            188,
+            353
+          ],
+          "offset": [
+            368,
+            216
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            1649,
+            698,
+            122,
+            332
+          ],
+          "offset": [
+            388,
+            236
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            1801,
+            352,
+            127,
+            336
+          ],
+          "offset": [
+            381,
+            233
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            1371,
+            1091,
+            122,
+            356
+          ],
+          "offset": [
+            369,
+            213
+          ]
+        }
+      ]
+    },
+    "throw": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        2,
+        4
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            1497,
+            1091,
+            122,
+            356
+          ],
+          "offset": [
+            371,
+            213
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            1533,
+            719,
+            174,
+            351
+          ],
+          "offset": [
+            372,
+            218
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            505,
+            1570,
+            174,
+            361
+          ],
+          "offset": [
+            379,
+            207
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            1111,
+            2,
+            178,
+            343
+          ],
+          "offset": [
+            368,
+            226
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            163,
+            2,
+            167,
+            346
+          ],
+          "offset": [
+            377,
+            222
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            720,
+            1452,
+            124,
+            355
+          ],
+          "offset": [
+            369,
+            213
+          ]
+        }
+      ]
+    },
+    "throw_forward": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        4,
+        8
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [
+        0,
+        3,
+        8,
+        10,
+        15,
+        20,
+        23,
+        29
+      ],
+      "frames": [
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            1307,
+            1706,
+            182,
+            321
+          ],
+          "offset": [
+            375,
+            247
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            1628,
+            1199,
+            161,
+            364
+          ],
+          "offset": [
+            371,
+            204
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            1373,
+            719,
+            156,
+            352
+          ],
+          "offset": [
+            359,
+            217
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            1216,
+            1038,
+            165,
+            329
+          ],
+          "offset": [
+            352,
+            240
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            1594,
+            1431,
+            153,
+            347
+          ],
+          "offset": [
+            379,
+            221
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            530,
+            1038,
+            191,
+            331
+          ],
+          "offset": [
+            388,
+            237
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            1763,
+            361,
+            129,
+            353
+          ],
+          "offset": [
+            386,
+            216
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            1058,
+            2,
+            123,
+            354
+          ],
+          "offset": [
+            370,
+            215
+          ]
+        }
+      ]
+    },
+    "throw_success": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        4,
+        8
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [
+        0,
+        3,
+        8,
+        10,
+        15,
+        20,
+        23,
+        29
+      ],
+      "frames": [
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            943,
+            366,
+            143,
+            358
+          ],
+          "offset": [
+            395,
+            211
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            848,
+            1452,
+            113,
+            355
+          ],
+          "offset": [
+            383,
+            214
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            1711,
+            719,
+            139,
+            351
+          ],
+          "offset": [
+            369,
+            218
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            1297,
+            1374,
+            142,
+            326
+          ],
+          "offset": [
+            376,
+            243
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            516,
+            325,
+            156,
+            307
+          ],
+          "offset": [
+            353,
+            262
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            2,
+            325,
+            144,
+            310
+          ],
+          "offset": [
+            361,
+            259
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            1090,
+            366,
+            118,
+            358
+          ],
+          "offset": [
+            393,
+            211
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            1314,
+            2,
+            128,
+            359
+          ],
+          "offset": [
+            401,
+            209
+          ]
+        }
+      ]
+    },
+    "thrown_forward": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        4,
+        8
+      ],
+      "segment_sync": false,
+      "anchor_mode": "pelvis",
+      "timeline": [
+        0,
+        3,
+        5,
+        8,
+        10,
+        13,
+        15,
+        18,
+        20,
+        23,
+        26,
+        29
+      ],
+      "frames": [
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            1328,
+            2,
+            109,
+            401
+          ],
+          "offset": [
+            393,
+            168
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            2,
+            430,
+            191,
+            387
+          ],
+          "offset": [
+            348,
+            182
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            279,
+            821,
+            100,
+            373
+          ],
+          "offset": [
+            401,
+            178
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            1511,
+            325,
+            222,
+            301
+          ],
+          "offset": [
+            340,
+            254
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            1399,
+            1102,
+            336,
+            111
+          ],
+          "offset": [
+            313,
+            338
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            2,
+            941,
+            331,
+            157
+          ],
+          "offset": [
+            326,
+            314
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            337,
+            941,
+            317,
+            149
+          ],
+          "offset": [
+            333,
+            318
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            707,
+            1102,
+            349,
+            114
+          ],
+          "offset": [
+            311,
+            337
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            2,
+            1441,
+            400,
+            80
+          ],
+          "offset": [
+            249,
+            489
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            717,
+            1229,
+            401,
+            94
+          ],
+          "offset": [
+            248,
+            474
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            330,
+            1102,
+            373,
+            118
+          ],
+          "offset": [
+            262,
+            451
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            1109,
+            1441,
+            378,
+            79
+          ],
+          "offset": [
+            260,
+            490
+          ]
+        }
+      ]
+    },
+    "thrown": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        4,
+        8
+      ],
+      "segment_sync": false,
+      "anchor_mode": "pelvis",
+      "timeline": [
+        0,
+        3,
+        5,
+        8,
+        10,
+        13,
+        15,
+        18,
+        20,
+        23,
+        26,
+        29
+      ],
+      "frames": [
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            908,
+            430,
+            169,
+            381
+          ],
+          "offset": [
+            364,
+            187
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            2,
+            1199,
+            239,
+            367
+          ],
+          "offset": [
+            330,
+            202
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            2,
+            1570,
+            219,
+            363
+          ],
+          "offset": [
+            321,
+            170
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            582,
+            259,
+            329,
+            236
+          ],
+          "offset": [
+            241,
+            269
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            1300,
+            430,
+            230,
+            377
+          ],
+          "offset": [
+            340,
+            262
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            915,
+            259,
+            363,
+            234
+          ],
+          "offset": [
+            306,
+            268
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            1122,
+            1229,
+            342,
+            94
+          ],
+          "offset": [
+            322,
+            357
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            1227,
+            941,
+            335,
+            130
+          ],
+          "offset": [
+            317,
+            338
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            703,
+            1344,
+            368,
+            84
+          ],
+          "offset": [
+            265,
+            486
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            2,
+            1229,
+            364,
+            111
+          ],
+          "offset": [
+            267,
+            458
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            1075,
+            1344,
+            364,
+            82
+          ],
+          "offset": [
+            267,
+            487
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            1443,
+            1344,
+            364,
+            82
+          ],
+          "offset": [
+            266,
+            487
+          ]
+        }
+      ]
+    },
+    "victory": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        2,
+        4
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            1212,
+            366,
+            121,
+            358
+          ],
+          "offset": [
+            371,
+            211
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            1692,
+            1570,
+            101,
+            360
+          ],
+          "offset": [
+            396,
+            209
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            1185,
+            2,
+            111,
+            354
+          ],
+          "offset": [
+            385,
+            215
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            965,
+            1452,
+            102,
+            355
+          ],
+          "offset": [
+            388,
+            214
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            1896,
+            361,
+            106,
+            353
+          ],
+          "offset": [
+            387,
+            216
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            2,
+            719,
+            99,
+            353
+          ],
+          "offset": [
+            389,
+            216
+          ]
+        }
+      ]
+    },
+    "stand_light": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        2,
+        4
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            1623,
+            1091,
+            122,
+            356
+          ],
+          "offset": [
+            371,
+            213
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            1749,
+            1091,
+            142,
+            356
+          ],
+          "offset": [
+            365,
+            213
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            683,
+            1570,
+            174,
+            361
+          ],
+          "offset": [
+            376,
+            207
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            861,
+            1570,
+            175,
+            361
+          ],
+          "offset": [
+            376,
+            207
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            127,
+            1091,
+            131,
+            357
+          ],
+          "offset": [
+            373,
+            212
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            262,
+            1091,
+            120,
+            357
+          ],
+          "offset": [
+            374,
+            212
+          ]
+        }
+      ]
+    },
+    "stand_heavy": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        2,
+        4
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            1337,
+            366,
+            122,
+            358
+          ],
+          "offset": [
+            370,
+            211
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            786,
+            1431,
+            150,
+            348
+          ],
+          "offset": [
+            345,
+            221
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            2,
+            698,
+            142,
+            336
+          ],
+          "offset": [
+            377,
+            232
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            725,
+            1038,
+            179,
+            331
+          ],
+          "offset": [
+            371,
+            237
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            105,
+            719,
+            175,
+            353
+          ],
+          "offset": [
+            365,
+            215
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            1071,
+            1452,
+            117,
+            355
+          ],
+          "offset": [
+            373,
+            213
+          ]
+        }
+      ]
+    },
+    "crouch_light": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        2,
+        4
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            1032,
+            1498,
+            164,
+            255
+          ],
+          "offset": [
+            369,
+            314
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            1786,
+            1759,
+            141,
+            253
+          ],
+          "offset": [
+            370,
+            315
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            509,
+            1759,
+            202,
+            254
+          ],
+          "offset": [
+            369,
+            314
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            568,
+            2,
+            188,
+            252
+          ],
+          "offset": [
+            370,
+            316
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            715,
+            1759,
+            153,
+            254
+          ],
+          "offset": [
+            370,
+            314
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            1200,
+            1498,
+            164,
+            255
+          ],
+          "offset": [
+            369,
+            314
+          ]
+        }
+      ]
+    },
+    "crouch_heavy": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        2,
+        4
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            1368,
+            1498,
+            164,
+            255
+          ],
+          "offset": [
+            369,
+            314
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            872,
+            1759,
+            173,
+            254
+          ],
+          "offset": [
+            335,
+            314
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            2,
+            2,
+            190,
+            253
+          ],
+          "offset": [
+            370,
+            315
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            760,
+            2,
+            192,
+            251
+          ],
+          "offset": [
+            370,
+            317
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            196,
+            2,
+            192,
+            253
+          ],
+          "offset": [
+            370,
+            315
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            1536,
+            1498,
+            164,
+            255
+          ],
+          "offset": [
+            369,
+            314
+          ]
+        }
+      ]
+    },
+    "air_light": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        2,
+        4
+      ],
+      "segment_sync": false,
+      "anchor_mode": "pelvis",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            806,
+            1076,
+            174,
+            349
+          ],
+          "offset": [
+            356,
+            219
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            1300,
+            2,
+            164,
+            354
+          ],
+          "offset": [
+            361,
+            219
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            1468,
+            2,
+            178,
+            354
+          ],
+          "offset": [
+            367,
+            219
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            284,
+            719,
+            166,
+            353
+          ],
+          "offset": [
+            382,
+            219
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            454,
+            719,
+            153,
+            353
+          ],
+          "offset": [
+            369,
+            219
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            984,
+            1076,
+            174,
+            349
+          ],
+          "offset": [
+            356,
+            219
+          ]
+        }
+      ]
+    },
+    "air_heavy": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        2,
+        4
+      ],
+      "segment_sync": false,
+      "anchor_mode": "pelvis",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            1162,
+            1076,
+            174,
+            349
+          ],
+          "offset": [
+            356,
+            219
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            724,
+            821,
+            138,
+            372
+          ],
+          "offset": [
+            366,
+            175
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            908,
+            1038,
+            148,
+            330
+          ],
+          "offset": [
+            370,
+            219
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            944,
+            698,
+            154,
+            333
+          ],
+          "offset": [
+            374,
+            219
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            1293,
+            2,
+            143,
+            343
+          ],
+          "offset": [
+            375,
+            219
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            1340,
+            1076,
+            174,
+            349
+          ],
+          "offset": [
+            356,
+            219
+          ]
+        }
+      ]
+    },
+    "body_stand_light": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        2,
+        4
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            386,
+            1091,
+            122,
+            357
+          ],
+          "offset": [
+            370,
+            212
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            1192,
+            1452,
+            151,
+            355
+          ],
+          "offset": [
+            369,
+            213
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            1650,
+            2,
+            237,
+            354
+          ],
+          "offset": [
+            385,
+            215
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            2,
+            361,
+            230,
+            354
+          ],
+          "offset": [
+            388,
+            214
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            1347,
+            1452,
+            147,
+            355
+          ],
+          "offset": [
+            383,
+            214
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            1498,
+            1452,
+            122,
+            355
+          ],
+          "offset": [
+            371,
+            213
+          ]
+        }
+      ]
+    },
+    "body_stand_heavy": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        2,
+        4
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            225,
+            1570,
+            121,
+            362
+          ],
+          "offset": [
+            370,
+            206
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            236,
+            361,
+            168,
+            354
+          ],
+          "offset": [
+            362,
+            215
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            1440,
+            2,
+            271,
+            343
+          ],
+          "offset": [
+            357,
+            225
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            230,
+            352,
+            276,
+            341
+          ],
+          "offset": [
+            353,
+            227
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            1446,
+            2,
+            171,
+            359
+          ],
+          "offset": [
+            360,
+            210
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            1621,
+            2,
+            128,
+            359
+          ],
+          "offset": [
+            367,
+            209
+          ]
+        }
+      ]
+    },
+    "body_crouch_light": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        2,
+        4
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            1704,
+            1498,
+            164,
+            255
+          ],
+          "offset": [
+            369,
+            314
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            956,
+            2,
+            146,
+            250
+          ],
+          "offset": [
+            377,
+            319
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            1477,
+            259,
+            257,
+            230
+          ],
+          "offset": [
+            365,
+            339
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            1738,
+            259,
+            251,
+            229
+          ],
+          "offset": [
+            365,
+            339
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            1282,
+            259,
+            191,
+            231
+          ],
+          "offset": [
+            373,
+            337
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            1872,
+            1498,
+            164,
+            255
+          ],
+          "offset": [
+            369,
+            314
+          ]
+        }
+      ]
+    },
+    "body_crouch_heavy": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        2,
+        3
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            2,
+            1759,
+            164,
+            255
+          ],
+          "offset": [
+            369,
+            314
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            1442,
+            504,
+            301,
+            200
+          ],
+          "offset": [
+            363,
+            368
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            1747,
+            504,
+            293,
+            200
+          ],
+          "offset": [
+            390,
+            369
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            503,
+            737,
+            282,
+            198
+          ],
+          "offset": [
+            394,
+            370
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            891,
+            504,
+            181,
+            218
+          ],
+          "offset": [
+            367,
+            350
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            170,
+            1759,
+            164,
+            255
+          ],
+          "offset": [
+            369,
+            314
+          ]
+        }
+      ]
+    },
+    "body_air_light": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        2,
+        4
+      ],
+      "segment_sync": false,
+      "anchor_mode": "pelvis",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            1518,
+            1076,
+            215,
+            349
+          ],
+          "offset": [
+            367,
+            205
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            630,
+            1199,
+            170,
+            366
+          ],
+          "offset": [
+            356,
+            205
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            940,
+            1431,
+            205,
+            348
+          ],
+          "offset": [
+            372,
+            213
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            168,
+            1076,
+            173,
+            350
+          ],
+          "offset": [
+            373,
+            204
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            1493,
+            1706,
+            180,
+            320
+          ],
+          "offset": [
+            355,
+            217
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            1102,
+            698,
+            161,
+            333
+          ],
+          "offset": [
+            371,
+            203
+          ]
+        }
+      ]
+    },
+    "body_air_heavy": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        2,
+        4
+      ],
+      "segment_sync": false,
+      "anchor_mode": "pelvis",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            1737,
+            1076,
+            174,
+            349
+          ],
+          "offset": [
+            356,
+            219
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            1797,
+            1570,
+            149,
+            360
+          ],
+          "offset": [
+            370,
+            219
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            1027,
+            1706,
+            276,
+            323
+          ],
+          "offset": [
+            373,
+            219
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            347,
+            1374,
+            271,
+            327
+          ],
+          "offset": [
+            384,
+            219
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            334,
+            2,
+            151,
+            346
+          ],
+          "offset": [
+            376,
+            219
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            2,
+            1431,
+            174,
+            349
+          ],
+          "offset": [
+            356,
+            219
+          ]
+        }
+      ]
+    },
+    "air_land": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        1,
+        2
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            659,
+            2,
+            182,
+            345
+          ],
+          "offset": [
+            354,
+            224
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            1481,
+            939,
+            174,
+            271
+          ],
+          "offset": [
+            343,
+            298
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            1147,
+            352,
+            137,
+            337
+          ],
+          "offset": [
+            373,
+            232
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            1753,
+            2,
+            128,
+            359
+          ],
+          "offset": [
+            367,
+            209
+          ]
+        }
+      ]
+    },
+    "wire_2": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        2,
+        4
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            1188,
+            1199,
+            169,
+            365
+          ],
+          "offset": [
+            384,
+            203
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            245,
+            1199,
+            123,
+            367
+          ],
+          "offset": [
+            385,
+            202
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            804,
+            1199,
+            130,
+            366
+          ],
+          "offset": [
+            384,
+            202
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            1793,
+            1199,
+            154,
+            364
+          ],
+          "offset": [
+            387,
+            204
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            1040,
+            1570,
+            120,
+            361
+          ],
+          "offset": [
+            384,
+            208
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            2,
+            2,
+            121,
+            360
+          ],
+          "offset": [
+            372,
+            209
+          ]
+        }
+      ]
+    },
+    "wire_3": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        3,
+        6
+      ],
+      "segment_sync": true,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            1463,
+            366,
+            96,
+            358
+          ],
+          "offset": [
+            395,
+            211
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            1870,
+            2,
+            105,
+            390
+          ],
+          "offset": [
+            394,
+            178
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            798,
+            430,
+            106,
+            382
+          ],
+          "offset": [
+            391,
+            187
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            1751,
+            1431,
+            156,
+            347
+          ],
+          "offset": [
+            381,
+            222
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            1853,
+            2,
+            152,
+            312
+          ],
+          "offset": [
+            372,
+            257
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            650,
+            1226,
+            172,
+            265
+          ],
+          "offset": [
+            371,
+            304
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            1267,
+            698,
+            142,
+            333
+          ],
+          "offset": [
+            386,
+            236
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            1624,
+            1452,
+            124,
+            355
+          ],
+          "offset": [
+            369,
+            213
+          ]
+        }
+      ]
+    },
+    "crescent_heel": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        4,
+        6
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [
+        0,
+        5,
+        9,
+        13,
+        16,
+        19,
+        22,
+        27,
+        32
+      ],
+      "frames": [
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            1563,
+            366,
+            128,
+            358
+          ],
+          "offset": [
+            376,
+            210
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            408,
+            361,
+            177,
+            354
+          ],
+          "offset": [
+            373,
+            215
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            1470,
+            639,
+            196,
+            286
+          ],
+          "offset": [
+            406,
+            238
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            1695,
+            366,
+            226,
+            358
+          ],
+          "offset": [
+            277,
+            198
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            2,
+            2,
+            163,
+            319
+          ],
+          "offset": [
+            336,
+            170
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            619,
+            939,
+            217,
+            276
+          ],
+          "offset": [
+            354,
+            258
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            1448,
+            1226,
+            234,
+            260
+          ],
+          "offset": [
+            322,
+            309
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            1443,
+            1374,
+            155,
+            326
+          ],
+          "offset": [
+            375,
+            243
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            1895,
+            1091,
+            124,
+            356
+          ],
+          "offset": [
+            369,
+            213
+          ]
+        }
+      ]
+    },
+    "floor_lash": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        3,
+        5
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            512,
+            1091,
+            120,
+            357
+          ],
+          "offset": [
+            372,
+            211
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            1686,
+            1226,
+            196,
+            259
+          ],
+          "offset": [
+            305,
+            309
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            391,
+            259,
+            187,
+            240
+          ],
+          "offset": [
+            348,
+            329
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            2,
+            504,
+            215,
+            229
+          ],
+          "offset": [
+            335,
+            339
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            2,
+            259,
+            222,
+            241
+          ],
+          "offset": [
+            343,
+            328
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            1049,
+            1759,
+            147,
+            254
+          ],
+          "offset": [
+            375,
+            315
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            1737,
+            325,
+            152,
+            298
+          ],
+          "offset": [
+            360,
+            271
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            1752,
+            1452,
+            122,
+            355
+          ],
+          "offset": [
+            369,
+            213
+          ]
+        }
+      ]
+    },
+    "wire_lance": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        3,
+        5
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            1925,
+            366,
+            120,
+            358
+          ],
+          "offset": [
+            372,
+            210
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            1149,
+            1431,
+            132,
+            348
+          ],
+          "offset": [
+            368,
+            221
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            1285,
+            1431,
+            160,
+            348
+          ],
+          "offset": [
+            374,
+            220
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            1413,
+            698,
+            232,
+            333
+          ],
+          "offset": [
+            325,
+            235
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            2,
+            352,
+            224,
+            342
+          ],
+          "offset": [
+            342,
+            226
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            1449,
+            1431,
+            141,
+            348
+          ],
+          "offset": [
+            368,
+            220
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            180,
+            1431,
+            161,
+            349
+          ],
+          "offset": [
+            360,
+            220
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            589,
+            361,
+            122,
+            354
+          ],
+          "offset": [
+            369,
+            214
+          ]
+        }
+      ]
+    },
+    "rising_moon": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        3,
+        8
+      ],
+      "segment_sync": true,
+      "anchor_mode": "feet",
+      "timeline": [
+        0,
+        2,
+        4,
+        7,
+        9,
+        14,
+        20,
+        27,
+        34,
+        39
+      ],
+      "frames": [
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            372,
+            1199,
+            124,
+            367
+          ],
+          "offset": [
+            371,
+            202
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            2,
+            939,
+            141,
+            283
+          ],
+          "offset": [
+            370,
+            286
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            383,
+            821,
+            172,
+            373
+          ],
+          "offset": [
+            359,
+            196
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            260,
+            2,
+            160,
+            423
+          ],
+          "offset": [
+            360,
+            146
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            1081,
+            430,
+            215,
+            379
+          ],
+          "offset": [
+            370,
+            230
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            1711,
+            430,
+            278,
+            376
+          ],
+          "offset": [
+            334,
+            241
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            633,
+            639,
+            288,
+            291
+          ],
+          "offset": [
+            325,
+            252
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            2,
+            1706,
+            212,
+            325
+          ],
+          "offset": [
+            336,
+            232
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            789,
+            737,
+            215,
+            195
+          ],
+          "offset": [
+            352,
+            373
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            715,
+            361,
+            125,
+            354
+          ],
+          "offset": [
+            368,
+            214
+          ]
+        }
+      ]
+    },
+    "rising_moon_tween": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        1,
+        3
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            1659,
+            939,
+            361,
+            269
+          ],
+          "offset": [
+            246,
+            216
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            1288,
+            352,
+            358,
+            337
+          ],
+          "offset": [
+            255,
+            213
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            1116,
+            325,
+            255,
+            305
+          ],
+          "offset": [
+            352,
+            238
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            1070,
+            639,
+            213,
+            288
+          ],
+          "offset": [
+            338,
+            249
+          ]
+        }
+      ]
+    },
+    "camo_strike": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        3,
+        9
+      ],
+      "segment_sync": true,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            1885,
+            2,
+            120,
+            359
+          ],
+          "offset": [
+            370,
+            210
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            456,
+            1226,
+            190,
+            266
+          ],
+          "offset": [
+            348,
+            303
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            967,
+            939,
+            226,
+            274
+          ],
+          "offset": [
+            350,
+            295
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            608,
+            2,
+            226,
+            317
+          ],
+          "offset": [
+            309,
+            252
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            826,
+            1226,
+            202,
+            265
+          ],
+          "offset": [
+            346,
+            304
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            622,
+            1374,
+            189,
+            327
+          ],
+          "offset": [
+            342,
+            242
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            1854,
+            719,
+            183,
+            351
+          ],
+          "offset": [
+            371,
+            218
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            148,
+            698,
+            332,
+            335
+          ],
+          "offset": [
+            234,
+            234
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            817,
+            352,
+            326,
+            339
+          ],
+          "offset": [
+            237,
+            229
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            2,
+            729,
+            166,
+            358
+          ],
+          "offset": [
+            380,
+            212
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            1878,
+            1452,
+            114,
+            355
+          ],
+          "offset": [
+            378,
+            214
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            2,
+            2,
+            122,
+            355
+          ],
+          "offset": [
+            370,
+            214
+          ]
+        }
+      ]
+    },
+    "air_lance": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        2,
+        4
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            2,
+            366,
+            136,
+            359
+          ],
+          "offset": [
+            379,
+            213
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            172,
+            729,
+            160,
+            358
+          ],
+          "offset": [
+            388,
+            214
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            2,
+            1076,
+            162,
+            351
+          ],
+          "offset": [
+            385,
+            221
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            345,
+            1076,
+            123,
+            350
+          ],
+          "offset": [
+            393,
+            221
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            1775,
+            698,
+            160,
+            332
+          ],
+          "offset": [
+            373,
+            237
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            676,
+            325,
+            149,
+            306
+          ],
+          "offset": [
+            379,
+            262
+          ]
+        }
+      ]
+    },
+    "camo_dive": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        3,
+        6
+      ],
+      "segment_sync": false,
+      "anchor_mode": "pelvis",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            611,
+            719,
+            184,
+            353
+          ],
+          "offset": [
+            350,
+            217
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            343,
+            639,
+            123,
+            294
+          ],
+          "offset": [
+            380,
+            249
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            829,
+            325,
+            147,
+            306
+          ],
+          "offset": [
+            357,
+            253
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            2,
+            639,
+            193,
+            296
+          ],
+          "offset": [
+            354,
+            233
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            330,
+            325,
+            182,
+            308
+          ],
+          "offset": [
+            361,
+            219
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            150,
+            325,
+            176,
+            310
+          ],
+          "offset": [
+            364,
+            215
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            815,
+            1374,
+            149,
+            327
+          ],
+          "offset": [
+            367,
+            227
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            470,
+            639,
+            159,
+            294
+          ],
+          "offset": [
+            367,
+            219
+          ]
+        }
+      ]
+    },
+    "neural_overload": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        4,
+        10
+      ],
+      "segment_sync": true,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            636,
+            1091,
+            120,
+            357
+          ],
+          "offset": [
+            372,
+            211
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            799,
+            719,
+            186,
+            353
+          ],
+          "offset": [
+            369,
+            215
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            336,
+            729,
+            161,
+            358
+          ],
+          "offset": [
+            387,
+            211
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            489,
+            2,
+            166,
+            346
+          ],
+          "offset": [
+            376,
+            223
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            218,
+            1706,
+            145,
+            325
+          ],
+          "offset": [
+            382,
+            244
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            1602,
+            1374,
+            157,
+            326
+          ],
+          "offset": [
+            372,
+            243
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            1385,
+            1038,
+            157,
+            329
+          ],
+          "offset": [
+            369,
+            240
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            1060,
+            1038,
+            152,
+            330
+          ],
+          "offset": [
+            373,
+            239
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            2,
+            1038,
+            154,
+            332
+          ],
+          "offset": [
+            373,
+            237
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            632,
+            1706,
+            165,
+            324
+          ],
+          "offset": [
+            356,
+            244
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            844,
+            361,
+            158,
+            354
+          ],
+          "offset": [
+            348,
+            215
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            2,
+            1452,
+            96,
+            356
+          ],
+          "offset": [
+            391,
+            212
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            760,
+            1091,
+            124,
+            357
+          ],
+          "offset": [
+            371,
+            211
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            888,
+            1091,
+            118,
+            357
+          ],
+          "offset": [
+            371,
+            211
+          ]
+        }
+      ]
+    },
+    "moon_promise": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        4,
+        13
+      ],
+      "segment_sync": true,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            1010,
+            1091,
+            121,
+            357
+          ],
+          "offset": [
+            371,
+            211
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            310,
+            1226,
+            142,
+            267
+          ],
+          "offset": [
+            375,
+            302
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            484,
+            698,
+            145,
+            335
+          ],
+          "offset": [
+            371,
+            234
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            545,
+            2,
+            141,
+            415
+          ],
+          "offset": [
+            372,
+            153
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            2,
+            2,
+            145,
+            424
+          ],
+          "offset": [
+            379,
+            145
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            1534,
+            430,
+            173,
+            377
+          ],
+          "offset": [
+            327,
+            192
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            690,
+            2,
+            104,
+            414
+          ],
+          "offset": [
+            379,
+            155
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            1699,
+            2,
+            167,
+            398
+          ],
+          "offset": [
+            340,
+            171
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            1175,
+            2,
+            149,
+            403
+          ],
+          "offset": [
+            340,
+            166
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            424,
+            2,
+            117,
+            419
+          ],
+          "offset": [
+            377,
+            150
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            151,
+            2,
+            105,
+            424
+          ],
+          "offset": [
+            383,
+            145
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            1833,
+            639,
+            198,
+            284
+          ],
+          "offset": [
+            347,
+            285
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            1287,
+            639,
+            179,
+            288
+          ],
+          "offset": [
+            367,
+            281
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            661,
+            352,
+            152,
+            340
+          ],
+          "offset": [
+            374,
+            229
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            501,
+            729,
+            97,
+            358
+          ],
+          "offset": [
+            390,
+            211
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            1135,
+            1091,
+            122,
+            357
+          ],
+          "offset": [
+            370,
+            212
+          ]
+        }
+      ]
+    },
+    "moon_dance": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        3,
+        8
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            197,
+            430,
+            142,
+            387
+          ],
+          "offset": [
+            382,
+            182
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            798,
+            2,
+            136,
+            412
+          ],
+          "offset": [
+            382,
+            157
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            866,
+            821,
+            210,
+            371
+          ],
+          "offset": [
+            357,
+            198
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            1724,
+            737,
+            295,
+            165
+          ],
+          "offset": [
+            284,
+            215
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            1546,
+            1038,
+            299,
+            329
+          ],
+          "offset": [
+            267,
+            240
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            343,
+            430,
+            284,
+            387
+          ],
+          "offset": [
+            334,
+            182
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            1677,
+            1706,
+            285,
+            320
+          ],
+          "offset": [
+            356,
+            250
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            104,
+            1374,
+            239,
+            328
+          ],
+          "offset": [
+            329,
+            138
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            938,
+            2,
+            233,
+            408
+          ],
+          "offset": [
+            307,
+            161
+          ]
+        },
+        {
+          "texture": "atlas-0.png",
+          "region": [
+            1441,
+            2,
+            254,
+            400
+          ],
+          "offset": [
+            283,
+            169
+          ]
+        }
+      ]
+    },
+    "round_intro": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        3,
+        5
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [
+        0,
+        10,
+        18,
+        26,
+        40,
+        50,
+        60,
+        78
+      ],
+      "frames": [
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            102,
+            1452,
+            124,
+            356
+          ],
+          "offset": [
+            369,
+            213
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            230,
+            1452,
+            119,
+            356
+          ],
+          "offset": [
+            373,
+            213
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            602,
+            729,
+            113,
+            358
+          ],
+          "offset": [
+            380,
+            211
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            719,
+            729,
+            113,
+            358
+          ],
+          "offset": [
+            379,
+            211
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            836,
+            729,
+            113,
+            358
+          ],
+          "offset": [
+            380,
+            211
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            953,
+            729,
+            118,
+            358
+          ],
+          "offset": [
+            375,
+            211
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            128,
+            2,
+            121,
+            355
+          ],
+          "offset": [
+            372,
+            214
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            142,
+            366,
+            128,
+            359
+          ],
+          "offset": [
+            367,
+            209
+          ]
+        }
+      ]
+    },
+    "round_victory": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        6,
+        8
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            253,
+            2,
+            123,
+            355
+          ],
+          "offset": [
+            369,
+            214
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            353,
+            1452,
+            107,
+            356
+          ],
+          "offset": [
+            385,
+            213
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            380,
+            2,
+            104,
+            355
+          ],
+          "offset": [
+            391,
+            214
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            488,
+            2,
+            102,
+            355
+          ],
+          "offset": [
+            392,
+            214
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            1261,
+            1091,
+            106,
+            357
+          ],
+          "offset": [
+            389,
+            211
+          ]
+        },
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            1075,
+            729,
+            102,
+            358
+          ],
+          "offset": [
+            391,
+            211
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            594,
+            2,
+            102,
+            355
+          ],
+          "offset": [
+            389,
+            214
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            1006,
+            361,
+            102,
+            354
+          ],
+          "offset": [
+            390,
+            215
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            1112,
+            361,
+            106,
+            354
+          ],
+          "offset": [
+            386,
+            215
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            1222,
+            361,
+            102,
+            354
+          ],
+          "offset": [
+            390,
+            215
+          ]
+        }
+      ]
+    },
+    "round_defeat": {
+      "loop": false,
+      "fps": 12,
+      "phase_breaks": [
+        4,
+        8
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            345,
+            1431,
+            156,
+            349
+          ],
+          "offset": [
+            371,
+            220
+          ]
+        },
+        {
+          "texture": "atlas-3.png",
+          "region": [
+            801,
+            1706,
+            222,
+            324
+          ],
+          "offset": [
+            313,
+            245
+          ]
+        },
+        {
+          "texture": "atlas-4.png",
+          "region": [
+            1197,
+            939,
+            280,
+            274
+          ],
+          "offset": [
+            286,
+            294
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            2,
+            737,
+            327,
+            200
+          ],
+          "offset": [
+            248,
+            372
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            658,
+            941,
+            338,
+            137
+          ],
+          "offset": [
+            232,
+            432
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            370,
+            1229,
+            343,
+            103
+          ],
+          "offset": [
+            224,
+            469
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            1060,
+            1102,
+            335,
+            113
+          ],
+          "offset": [
+            237,
+            457
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            406,
+            1441,
+            341,
+            80
+          ],
+          "offset": [
+            227,
+            488
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            1468,
+            1229,
+            348,
+            93
+          ],
+          "offset": [
+            227,
+            477
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            2,
+            1344,
+            350,
+            93
+          ],
+          "offset": [
+            226,
+            477
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            1491,
+            1441,
+            350,
+            79
+          ],
+          "offset": [
+            221,
+            489
+          ]
+        },
+        {
+          "texture": "atlas-5.png",
+          "region": [
+            751,
+            1441,
+            354,
+            80
+          ],
+          "offset": [
+            220,
+            489
+          ]
+        }
+      ]
+    },
+    "awakening_start": {
+      "loop": false,
+      "fps": 20,
+      "phase_breaks": [
+        2,
+        4
+      ],
+      "segment_sync": false,
+      "anchor_mode": "feet",
+      "timeline": [],
+      "frames": [
+        {
+          "texture": "atlas-1.png",
+          "region": [
+            464,
+            1452,
+            124,
+            356
+          ],
+          "offset": [
+            369,
+            213
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            700,
+            2,
+            111,
+            355
+          ],
+          "offset": [
+            381,
+            214
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            1328,
+            361,
+            111,
+            354
+          ],
+          "offset": [
+            380,
+            215
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            815,
+            2,
+            111,
+            355
+          ],
+          "offset": [
+            381,
+            214
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            989,
+            719,
+            142,
+            353
+          ],
+          "offset": [
+            373,
+            216
+          ]
+        },
+        {
+          "texture": "atlas-2.png",
+          "region": [
+            1443,
+            361,
+            124,
+            354
+          ],
+          "offset": [
+            369,
+            215
+          ]
+        }
+      ]
+    }
+  }
+}

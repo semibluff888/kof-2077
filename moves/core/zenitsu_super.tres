@@ -1,0 +1,33 @@
+[gd_resource type="Resource" script_class="DuelMove" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/move_data.gd" id="1"]
+
+[ext_resource type="Resource" path="res://resources/presentation/sixfold.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+presentation = ExtResource("2")
+display_name = "雷之呼吸·壹之型·霹雳一闪·六连"
+kind = "super"
+startup = 8
+active = 55
+recovery = 30
+damage = 182
+hitstun = 35
+blockstun = 15
+hitstop = 4
+push = 0.35
+meter_cost = 100
+freeze_frames = 12
+travel = 16.0
+knockdown = true
+hit_frames = PackedInt32Array(8, 21, 28, 35, 43, 59)
+rush_turns = PackedInt32Array(17, 25, 32, 39, 47)
+rush_dash = 4
+rush_reach = 64.0
+rush_float = 24.0
+rush_fling = Vector2(0.6, 4.4)
+animation_id = "sixfold_rush"
+effect_id = "sixfold"
+box = Rect2(-8, -82, 72, 77)
+id = "zenitsu_super"

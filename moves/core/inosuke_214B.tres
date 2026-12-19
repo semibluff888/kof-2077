@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="DuelMove" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/move_data.gd" id="1"]
+
+[ext_resource type="Resource" path="res://resources/presentation/boar_rush.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+presentation = ExtResource("2")
+display_name = "猪突猛进·轻"
+kind = "skill"
+startup = 11
+active = 14
+recovery = 25
+damage = 65
+hitstun = 34
+blockstun = 16
+hitstop = 6
+push = 0.6
+box = Rect2(4, -52, 62, 44)
+cancel_targets = PackedStringArray("super", "max")
+cancel_window = 26
+animation_id = "boar_rush"
+effect_id = "body"
+travel = 4.0
+startup_travel = 0.0
+hit_frames = PackedInt32Array(11, 18)
+id = "inosuke_214B"

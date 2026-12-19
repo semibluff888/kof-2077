@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="DuelMove" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/move_data.gd" id="1"]
+
+[ext_resource type="Resource" path="res://resources/presentation/thorn_low.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+presentation = ExtResource("2")
+display_name = "荆棘·伏刺"
+kind = "heavy"
+level = "low"
+startup = 13
+active = 3
+recovery = 21
+damage = 44
+hitstun = 30
+blockstun = 15
+hitstop = 6
+push = 0.9
+startup_travel = 3.0
+travel = 4.0
+stance = "crouch"
+animation_id = "low_stab"
+effect_id = "crouch_heavy"
+knockdown = true
+box = Rect2(10, -24, 72, 22)
+cancel_targets = PackedStringArray()
+id = "yor_3C"

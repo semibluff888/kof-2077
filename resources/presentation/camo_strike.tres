@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="MovePresentation" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/presentation/move_presentation.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+shape = "body"
+color = Color(0.88, 0.25, 0.98, 1)
+sound_key = "net"
+trail_count = 3
+trail_alpha = 0.18
+body_opacity = 0.88
+glow_strength = 0.55
+particle_scale = 1.0
+super_tier = 0
+trail_interval = 0.05
+trail_lifetime = 0.2
+trail_color = Color(0.44, 0.95, 1.0, 1)
+trail_end_color = Color(0.88, 0.25, 0.98, 1)
+camo = "cross"

@@ -1,0 +1,99 @@
+[gd_resource type="Resource" script_class="CharacterDefinition" load_steps=30 format=3]
+
+[ext_resource type="Script" path="res://scripts/character_definition.gd" id="1"]
+[ext_resource type="Resource" path="res://moves/core/inosuke_5A.tres" id="2"]
+[ext_resource type="Resource" path="res://moves/core/inosuke_5B.tres" id="3"]
+[ext_resource type="Resource" path="res://moves/core/inosuke_5C.tres" id="4"]
+[ext_resource type="Resource" path="res://moves/core/inosuke_5D.tres" id="5"]
+[ext_resource type="Resource" path="res://moves/core/inosuke_2A.tres" id="6"]
+[ext_resource type="Resource" path="res://moves/core/inosuke_2B.tres" id="7"]
+[ext_resource type="Resource" path="res://moves/core/inosuke_2C.tres" id="8"]
+[ext_resource type="Resource" path="res://moves/core/inosuke_2D.tres" id="9"]
+[ext_resource type="Resource" path="res://moves/core/inosuke_jA.tres" id="10"]
+[ext_resource type="Resource" path="res://moves/core/inosuke_jB.tres" id="11"]
+[ext_resource type="Resource" path="res://moves/core/inosuke_jC.tres" id="12"]
+[ext_resource type="Resource" path="res://moves/core/inosuke_jD.tres" id="13"]
+[ext_resource type="Resource" path="res://moves/core/inosuke_236A.tres" id="14"]
+[ext_resource type="Resource" path="res://moves/core/inosuke_236C.tres" id="15"]
+[ext_resource type="Resource" path="res://moves/core/inosuke_623A.tres" id="16"]
+[ext_resource type="Resource" path="res://moves/core/inosuke_623C.tres" id="17"]
+[ext_resource type="Resource" path="res://moves/core/inosuke_214B.tres" id="18"]
+[ext_resource type="Resource" path="res://moves/core/inosuke_214D.tres" id="19"]
+[ext_resource type="Resource" path="res://moves/core/inosuke_super.tres" id="20"]
+[ext_resource type="Resource" path="res://moves/core/inosuke_max.tres" id="21"]
+[ext_resource type="Resource" path="res://moves/core/inosuke_throw.tres" id="22"]
+
+[ext_resource type="Resource" path="res://moves/core/inosuke_6B.tres" id="x6B"]
+[ext_resource type="Resource" path="res://moves/core/inosuke_3C.tres" id="x3C"]
+[ext_resource type="Resource" path="res://moves/core/inosuke_j236A.tres" id="xj236A"]
+[ext_resource type="Resource" path="res://moves/core/inosuke_j236C.tres" id="xj236C"]
+[ext_resource type="Resource" path="res://moves/core/inosuke_j214B.tres" id="xj214B"]
+[ext_resource type="Resource" path="res://moves/core/inosuke_j214D.tres" id="xj214D"]
+
+[ext_resource type="Resource" path="res://resources/awakening/inosuke.tres" id="awakening"]
+
+[resource]
+script = ExtResource("1")
+awakening = ExtResource("awakening")
+portrait_faces_right = true
+select_video_lift = 67.0
+id = "inosuke"
+roster_order = 20
+display_name = "嘴平伊之助"
+epithet = "猪突猛进，山野称王"
+win_quote = "我乃山中之王！"
+element_name = "兽之呼吸"
+role = "突进 · 上下二择"
+accent = Color(0.56, 0.8, 0.84, 1)
+walk_speed = 2.35
+visual_directory = "res://art/characters/inosuke/"
+state_animations = {
+"round_intro": "round_intro",
+"round_victory": "round_victory",
+"round_defeat": "round_defeat","roll_forward": "roll_forward", "roll_back": "roll_back", "throw_forward": "throw_forward", "throw_back": "throw_success", "thrown_forward": "thrown_forward", "thrown_back": "thrown", "throw_tech": "throw_tech"}
+normals = {
+"5A": ExtResource("2"),
+"5B": ExtResource("3"),
+"5C": ExtResource("4"),
+"5D": ExtResource("5"),
+"2A": ExtResource("6"),
+"2B": ExtResource("7"),
+"2C": ExtResource("8"),
+"2D": ExtResource("9"),
+"jA": ExtResource("10"),
+"jB": ExtResource("11"),
+"jC": ExtResource("12"),
+"jD": ExtResource("13")
+}
+motions = {
+"236A": ExtResource("14"),
+"236C": ExtResource("15"),
+"623A": ExtResource("16"),
+"623C": ExtResource("17"),
+"214B": ExtResource("18"),
+"214D": ExtResource("19"),
+"super": ExtResource("20"),
+"max": ExtResource("21")
+}
+throw_move = ExtResource("22")
+command_normals = {
+"6B": ExtResource("x6B"),
+"3C": ExtResource("x3C")
+}
+air_motions = {
+"j236A": ExtResource("xj236A"),
+"j236C": ExtResource("xj236C"),
+"j214B": ExtResource("xj214B"),
+"j214D": ExtResource("xj214D")
+}
+advanced_list = Array[Dictionary]([{"input": "5A > A > C", "name": "兽之呼吸·肆之牙 切细", "description": "三段派生，末段双刀乱斩多段；只有命中才能取消必杀"},
+{"input": "6 + B", "name": "兽扑", "description": "小跳前扑踏下，中段技须站防；只有命中才能取消必杀"},
+{"input": "3 + C", "name": "兽之呼吸·玖之牙 伸·蜿蜒切", "description": "超远贴地斩，须蹲防；命中击倒"},
+{"input": "j.A/B > j.C/D", "name": "空中连携", "description": "空中轻技接触后可接重技或空中必杀；每跳同招一次"}])
+move_list = Array[Dictionary]([{"input": "236 + A/C", "name": "兽之呼吸·壹之牙 穿透", "description": "双刀并刺直线突进；重版更远、两段"},
+{"input": "623 + A/C", "name": "兽之呼吸·伍之牙 狂裂", "description": "绕身乱斩上升，对空"},
+{"input": "214 + B/D", "name": "猪突猛进", "description": "低头冲撞两段；重版更远"},
+{"input": "j.236 + A/C", "name": "兽之呼吸·壹之牙 穿透·落", "description": "空中陡角度俯冲刺；须站防，命中击倒"},
+{"input": "j.214 + B/D", "name": "猪突猛进·空", "description": "空中急停后斜下冲撞；命中击倒"},
+{"input": "236236 + A/C", "name": "兽之呼吸·叁之牙 猛进·噬裂", "description": "冲撞后双刀交叉噬斩 · 1格"},
+{"input": "236236 + A+C", "name": "兽之呼吸·陆之牙 乱杭咬", "description": "双刀锯拉多段 · 2格 MAX"}])
