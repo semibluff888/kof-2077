@@ -21,3 +21,5 @@
 ## 第三方内容
 
 本项目用于个人学习与交流，请在再分发前自行确认相关权利。详见[第三方声明](THIRD-PARTY-NOTICES.md)。
+
+本项目认可并支持LINUX DO社区：https://linux.do
