@@ -1,6 +1,9 @@
 # KOF2077
 
 一款使用 Godot 4.7.1 制作的 2D 格斗游戏。支持本地双人、对战 AI、无尽试炼、自由练习和在线对战。
+<img width="2537" height="1423" alt="1" src="https://github.com/user-attachments/assets/71ac2e38-d05f-44fe-9dcf-afc150778e50" />
+<img width="2416" height="1360" alt="2" src="https://github.com/user-attachments/assets/39423f65-48d1-42d4-9c40-cc171fe4f336" />
+
 
 ## 下载正式版
 
@@ -21,5 +24,3 @@
 ## 第三方内容
 
 本项目用于个人学习与交流，请在再分发前自行确认相关权利。详见[第三方声明](THIRD-PARTY-NOTICES.md)。
-
-本项目认可并支持LINUX DO社区：https://linux.do
