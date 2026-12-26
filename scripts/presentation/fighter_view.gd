@@ -388,9 +388,14 @@ func _frame_index() -> int:
 ## dash. A held forward dash runs on (KOF run): a looping clip keeps turning; a clip
 ## that ends on stop drawings cycles its strides (after the push-off drawing, before its
 ## second phase break) while held, then plays the stop drawings over the last
-## Arena.RUN_STOP_TICKS once the direction is let go.
+## Arena.RUN_STOP_TICKS once the direction is let go. A clip with a timeline paces itself: it
+## names the tick of the short dash each drawing starts on, and "run_ticks" is one turn of
+## the strides (two steps), counted from the first footfall, the second stride drawing, so
+## that the feet come down with the footsteps (Claude).
 func dash_clip_frame(count: int) -> int:
 	var duration: int = Arena.DASH_BACK_TICKS if fighter.dash_back else Arena.DASH_FORWARD_TICKS
+	var info: Dictionary = _drawn_info(clip)
+	var timeline: Array = info.get("timeline", [])
 	var step := float(count) / duration
 	if _frames().get_animation_loop(clip):
 		return int(maxi(0, fighter.dash_frame - 1) * step) % count
@@ -399,32 +404,39 @@ func dash_clip_frame(count: int) -> int:
 	if fighter.dash_held and fighter.dash_frame > clock:
 		var breaks: Array = visual.phases.get(clip, [count, count])
 		if uses_awakened_frames():
-			breaks = _drawn_info(clip).get("phase_breaks", breaks)
+			breaks = info.get("phase_breaks", breaks)
 		var running: int = clampi(int(breaks[1]) if breaks.size() > 1 else count, 1, count)
 		# The first drawing pushes off (Nezuko and Inosuke crouch on it): the run cycles the
 		# strides after it.
 		var first: int = 1 if running > 2 else 0
+		var turn: int = int(info.get("run_ticks", 0))
+		if turn > 0 and timeline.size() > first + 1:
+			var since: int = maxi(0, fighter.dash_frame - 1 - int(timeline[first + 1]))
+			return first + (1 + int(since * float(running - first) / turn)) % (running - first)
 		return first + int(maxi(0, fighter.dash_frame - 1) * step) % (running - first)
+	if not timeline.is_empty():
+		return _timeline_frame(clock - 1, count)
 	return clampi(int((clock - 1) * step), 0, count - 1)
 
 ## Drawing of the current move's own clip on `tick` of that move. Effects use
-## it to find where the blade was on earlier ticks of the same swing.
-func move_clip_frame(tick: int) -> int:
-	var count: int = _frames().get_frame_count(clip)
+## it to find where the blade was on earlier ticks of the same swing, and, naming
+## the clip as `drawn`, before the view has turned to it (a move's first tick).
+func move_clip_frame(tick: int, drawn: String = clip) -> int:
+	var count: int = _frames().get_frame_count(drawn)
 	# A clip with a timeline (a composed clip, art/characters/<id>/sequences.json) starts
 	# drawing n on move frame timeline[n] instead of splitting the move at its phase breaks.
-	if not _drawn_info(clip).get("timeline", []).is_empty():
+	if not _drawn_info(drawn).get("timeline", []).is_empty():
 		return _timeline_frame(tick, count)
-	var cuts: Array = visual.phases.get(clip, [maxi(1, count / 3), maxi(2, count * 2 / 3)])
+	var cuts: Array = visual.phases.get(drawn, [maxi(1, count / 3), maxi(2, count * 2 / 3)])
 	if uses_awakened_frames():
-		cuts = _drawn_info(clip).get("phase_breaks", cuts)
+		cuts = _drawn_info(drawn).get("phase_breaks", cuts)
 	var first := clampi(int(cuts[0]), 1, count)
 	var second := clampi(int(cuts[1]), first, count)
 	var move: Resource = fighter.move
 	if tick < move.startup:
 		return mini(first - 1, int(float(tick) / move.startup * first))
 	if tick < move.startup + move.active:
-		if _drawn_info(clip).get("segment_sync", false):
+		if _drawn_info(drawn).get("segment_sync", false):
 			var segment: int = move.segment(tick)
 			var group_start := first + int(segment * float(second - first) / move.hit_count())
 			var group_end := first + int((segment + 1) * float(second - first) / move.hit_count())

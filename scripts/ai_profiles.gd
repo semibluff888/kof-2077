@@ -16,6 +16,8 @@ const STYLES := {
 		"weights": {"236C": 155, "3C": 140, "214B": 120}},
 	"lucy": {"space": 132, "run": 10, "jump": 10, "bait": 37,
 		"weights": {"236C": 170, "3C": 175, "214B": 165}},
+	"claude": {"space": 206, "run": 5, "jump": 7, "bait": 34,
+		"weights": {"236A": 210, "236C": 400, "3C": 150, "6B": 80}},
 }
 
 ## Integer percentages, except for tick counts. Fractional levels interpolate

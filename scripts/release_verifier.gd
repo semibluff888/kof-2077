@@ -21,8 +21,8 @@ static func run(game: Node) -> void:
 		failures.append("Expected the full profile portrait library")
 	print("PROFILE PORTRAITS: %d" % seen.size())
 	var catalog = game.catalog
-	if catalog.characters.size() != 7 or catalog.stages.keys() != STAGE_IDS:
-		failures.append("Expected seven playable characters and the ordered stages " + str(STAGE_IDS))
+	if catalog.characters.size() != 8 or catalog.stages.keys() != STAGE_IDS:
+		failures.append("Expected eight playable characters and the ordered stages " + str(STAGE_IDS))
 	for id in catalog.characters:
 		var visual = catalog.characters[id]
 		visual.load_local_assets()
@@ -36,7 +36,7 @@ static func run(game: Node) -> void:
 			if visual.awakening_frames.get_frame_count(visual.awakening.start_clip) != 6:
 				failures.append("Awakening activation frames missing: " + id)
 		# Akaza's, Inosuke's, Yor's and Lucy's awakenings are drawn by their rebuilt effects, without the fx layers.
-		var awakening_art: Array = [] if id == "akaza" else (["portrait"] if id in ["inosuke", "yor", "lucy"] else ["portrait","fx-aura","fx-wisp","fx-sweep","fx-burst"])
+		var awakening_art: Array = [] if id == "akaza" else (["portrait"] if id in ["inosuke", "yor", "lucy", "claude"] else ["portrait","fx-aura","fx-wisp","fx-sweep","fx-burst"])
 		for asset in awakening_art:
 			if not ResourceLoader.exists("res://art/characters/%s/awakening/%s.png" % [id,asset]):
 				failures.append("Packaged awakening artwork missing: " + id + "/" + asset)
@@ -82,7 +82,7 @@ static func run(game: Node) -> void:
 		practice.release_assets()
 	if game.screen != "home" or catalog.body_font == null or catalog.title_font == null:
 		failures.append("Home screen or fonts did not initialize")
-	game.view.cinematic.prepare(["tanjiro", "zenitsu", "nezuko", "akaza", "inosuke", "yor", "lucy"])
+	game.view.cinematic.prepare(["tanjiro", "zenitsu", "nezuko", "akaza", "inosuke", "yor", "lucy", "claude"])
 	if game.view.cinematic.has_videos() and game.view.cinematic.available_moves().size() != 10:
 		failures.append("Packaged cinematic videos missing")
 	if game.view.cinematic.profiles.get("akaza_max", {}).get("video", "") != game.view.cinematic.profiles.get("akaza_super", {}).get("video", ""):

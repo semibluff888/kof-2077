@@ -33,7 +33,8 @@ extends Resource
 # same shape as move_list; air specials are listed in move_list with the ground ones.
 @export var advanced_list: Array[Dictionary] = []
 
-## Every reachable move: base tables first (original order), then follow-up stages.
+## Every reachable move: base tables first (original order), then follow-up stages, held
+## versions and what called pages strike with.
 func all_moves() -> Array:
 	var result: Array = []
 	var queue: Array = normals.values() + motions.values() + [throw_move] + command_normals.values() + air_motions.values()
@@ -43,4 +44,6 @@ func all_moves() -> Array:
 			continue
 		result.append(move)
 		queue.append_array(move.follow_ups.values())
+		queue.append(move.hold_move)
+		queue.append(move.page_shot)
 	return result

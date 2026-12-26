@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="DuelMove" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/move_data.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/presentation/page_cast.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+presentation = ExtResource("2")
+display_name = "言灵·俳句·凝思·重"
+kind = "skill"
+startup = 14
+active = 3
+recovery = 30
+damage = 96
+hitstun = 34
+blockstun = 16
+hitstop = 5
+push = 0.8
+box = Rect2(8, -48, 65, 32)
+cancel_targets = PackedStringArray("super", "max", "page")
+cancel_window = 26
+animation_id = "page_cast"
+effect_id = "page_cast"
+projectile_speed = 8.5
+projectile_lifetime = 46
+projectile_box = Rect2(-20, -18, 40, 36)
+page_ticks = 480
+projectile_hits = 3
+projectile_pierce = 1
+id = "claude_236C_held"

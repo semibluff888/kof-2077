@@ -3,6 +3,9 @@ render_mode blend_premul_alpha, unshaded;
 uniform float colour_end = 0.495413;
 uniform float matte_start = 0.504587;
 uniform bool mirror = false;
+// Writing in the clip (left, top, right, bottom of the frame; empty for none): when the clip is
+// mirrored, this box is turned back, so that it still reads.
+uniform vec4 upright = vec4(0.0);
 // Feather only the side facing the screen centre: clips touch their outer frame edge,
 // which the layout puts on the screen edge.
 uniform bool inner_right = true;
@@ -23,6 +26,8 @@ void vertex() {
 
 void fragment() {
 	float x = mirror ? 1.0 - UV.x : UV.x;
+	if (mirror && x > upright.x && x < upright.z && UV.y > upright.y && UV.y < upright.w)
+		x = upright.x + upright.z - x;
 	float half_texel = TEXTURE_PIXEL_SIZE.y * 0.5;
 	float colour_y = clamp(UV.y * colour_end, half_texel, colour_end - half_texel);
 	float matte_y = clamp(matte_start + UV.y * (1.0 - matte_start), matte_start + half_texel, 1.0 - half_texel);

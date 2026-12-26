@@ -105,4 +105,27 @@ func ground(me: Dictionary, obs: Observation, tune: Dictionary, distance: float,
 			value /= 2
 		var risk: int = impact(move, distance) + move.recovery
 		weights[key] = value * 36 / (risk + (12 if careful else 0))
+	_pages(weights, me, seen)
 	return _pick(weights, rng)
+
+## Her own pages in the arena (DuelMove.page_command, `me.pages`): call them home while the
+## opponent stands on their way, set them off while it stands by one; with none due, keep to
+## laying more.
+func _pages(weights: Dictionary, me: Dictionary, seen: Dictionary) -> void:
+	var pages: Array = me.get("pages", [])
+	if pages.is_empty():
+		return
+	var crossing := 0
+	var beside := 0
+	for page: Dictionary in pages:
+		if (seen.x - page.x) * (me.x - seen.x) > 0.0:
+			crossing += 1
+		if absf(seen.x - page.x) < 38.0 and seen.y > page.y - 26.0:
+			beside += 1
+	if crossing > 0:
+		weights["214B"] = 34 + 26 * crossing
+	if beside > 0:
+		weights["214D"] = 40 + 30 * beside
+	if pages.size() >= 3:
+		weights.erase("236A")
+		weights.erase("236C")

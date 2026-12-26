@@ -57,6 +57,7 @@
   "fallbacks": {
     "impact.serrated.": "impact.blade.",
     "impact.claw.": "impact.blade.",
+    "impact.quill.": "impact.blade.",
     "impact.headbutt.": "impact.fist.",
     "impact.kick.": "impact.fist.",
     "impact.energy.": "impact.blade.",
@@ -418,6 +419,41 @@
           ]
         }
       }
+    },
+    "claude": {
+      "hand": "quill",
+      "foot": "kick",
+      "skill_ac": "quill",
+      "skill_bd": "quill",
+      "super": "quill",
+      "guard": "arm",
+      "element": "word",
+      "awakened_elements": [
+        "word"
+      ],
+      "breath": false,
+      "iai": false,
+      "moves": {
+        "claude_6B": {
+          "material": "quill"
+        },
+        "claude_super": {
+          "cast": "write"
+        },
+        "claude_max": {
+          "first": "open",
+          "cast": "write",
+          "last": "close"
+        }
+      },
+      "voice": {
+        "intro": {
+          "at": 0.02
+        },
+        "win": {
+          "at": 0.02
+        }
+      }
     }
   },
   "cues": {
@@ -532,6 +568,46 @@
       "pitch_cents": 8,
       "jitter_db": 0.3,
       "level_db": 0.0
+    },
+    "impact.quill.heavy": {
+      "pool": "impact",
+      "priority": 72,
+      "files": [],
+      "max_instances": 3,
+      "pitch_cents": 8,
+      "jitter_db": 0.3
+    },
+    "impact.quill.light": {
+      "pool": "impact",
+      "priority": 60,
+      "files": [],
+      "max_instances": 3,
+      "pitch_cents": 8,
+      "jitter_db": 0.3
+    },
+    "impact.quill.medium": {
+      "pool": "impact",
+      "priority": 65,
+      "files": [],
+      "max_instances": 3,
+      "pitch_cents": 8,
+      "jitter_db": 0.3
+    },
+    "impact.quill.rapid": {
+      "pool": "impact",
+      "priority": 58,
+      "files": [],
+      "max_instances": 4,
+      "pitch_cents": 12,
+      "jitter_db": 0.3
+    },
+    "impact.quill.super": {
+      "pool": "impact",
+      "priority": 76,
+      "max_instances": 2,
+      "files": [],
+      "pitch_cents": 8,
+      "jitter_db": 0.3
     },
     "impact.energy.heavy": {
       "pool": "impact",
@@ -1889,6 +1965,157 @@
       "files": [
         "voice/voice_lucy_win_01.wav"
       ],
+      "level_db": 0.0
+    },
+    "voice.claude.intro": {
+      "pool": "voice",
+      "priority": 96,
+      "max_instances": 2,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "files": [
+        "voice/voice_claude_intro_01.wav"
+      ],
+      "level_db": 0.0
+    },
+    "voice.claude.win": {
+      "pool": "voice",
+      "priority": 96,
+      "max_instances": 2,
+      "pitch_cents": 0,
+      "jitter_db": 0,
+      "files": [
+        "voice/voice_claude_win_01.wav"
+      ],
+      "level_db": 0.0
+    },
+    "element.word.cast": {
+      "pool": "combat",
+      "priority": 45,
+      "files": [
+        "element/element_word_cast_01.wav",
+        "element/element_word_cast_02.wav",
+        "element/element_word_cast_03.wav",
+        "element/element_word_cast_04.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 0.0
+    },
+    "element.word.end": {
+      "pool": "combat",
+      "priority": 30,
+      "files": [
+        "element/element_word_end_01.wav",
+        "element/element_word_end_02.wav"
+      ],
+      "max_instances": 2,
+      "level_db": 0.0
+    },
+    "element.word.hit": {
+      "pool": "impact",
+      "priority": 62,
+      "files": [
+        "element/element_word_hit_01.wav",
+        "element/element_word_hit_02.wav",
+        "element/element_word_hit_03.wav",
+        "element/element_word_hit_04.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 3.4
+    },
+    "element.word.recall": {
+      "pool": "combat",
+      "priority": 47,
+      "files": [
+        "element/element_word_recall_01.wav",
+        "element/element_word_recall_02.wav",
+        "element/element_word_recall_03.wav"
+      ],
+      "max_instances": 2,
+      "level_db": 0.0
+    },
+    "element.word.burst": {
+      "pool": "combat",
+      "priority": 47,
+      "files": [
+        "element/element_word_burst_01.wav",
+        "element/element_word_burst_02.wav",
+        "element/element_word_burst_03.wav"
+      ],
+      "max_instances": 2,
+      "level_db": 0.0
+    },
+    "element.word.write": {
+      "pool": "combat",
+      "priority": 44,
+      "files": [
+        "element/element_word_write_01.wav",
+        "element/element_word_write_02.wav",
+        "element/element_word_write_03.wav",
+        "element/element_word_write_04.wav",
+        "element/element_word_write_05.wav",
+        "element/element_word_write_06.wav",
+        "element/element_word_write_07.wav",
+        "element/element_word_write_08.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 0.0
+    },
+    "element.word.open": {
+      "pool": "combat",
+      "priority": 50,
+      "files": [
+        "element/element_word_open_01.wav"
+      ],
+      "max_instances": 1,
+      "level_db": 0.0
+    },
+    "element.word.close": {
+      "pool": "combat",
+      "priority": 55,
+      "files": [
+        "element/element_word_close_01.wav"
+      ],
+      "max_instances": 1,
+      "level_db": 0.0
+    },
+    "whoosh.quill.light": {
+      "pool": "combat",
+      "priority": 35,
+      "files": [
+        "whoosh/whoosh_quill_light_01.wav",
+        "whoosh/whoosh_quill_light_02.wav",
+        "whoosh/whoosh_quill_light_03.wav",
+        "whoosh/whoosh_quill_light_04.wav",
+        "whoosh/whoosh_quill_light_05.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 0.0
+    },
+    "whoosh.quill.medium": {
+      "pool": "combat",
+      "priority": 38,
+      "files": [
+        "whoosh/whoosh_quill_medium_01.wav",
+        "whoosh/whoosh_quill_medium_02.wav",
+        "whoosh/whoosh_quill_medium_03.wav",
+        "whoosh/whoosh_quill_medium_04.wav",
+        "whoosh/whoosh_quill_medium_05.wav"
+      ],
+      "max_instances": 3,
+      "level_db": 0.0
+    },
+    "whoosh.quill.heavy": {
+      "pool": "combat",
+      "priority": 42,
+      "files": [
+        "whoosh/whoosh_quill_heavy_01.wav",
+        "whoosh/whoosh_quill_heavy_02.wav",
+        "whoosh/whoosh_quill_heavy_03.wav",
+        "whoosh/whoosh_quill_heavy_04.wav",
+        "whoosh/whoosh_quill_heavy_05.wav"
+      ],
+      "max_instances": 3,
       "level_db": 0.0
     }
   }

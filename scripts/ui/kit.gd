@@ -28,7 +28,7 @@ const P1 := Color("4fd2f0")
 const P2 := Color("ff5d7a")
 
 const NUMERALS := ["零", "壹", "贰", "叁", "肆", "伍", "陆", "柒", "捌", "玖", "拾"]
-const PATTERNS := {"tanjiro": "ichimatsu", "zenitsu": "uroko", "nezuko": "asanoha", "akaza": "rashin", "inosuke": "kiba", "yor": "ibara", "lucy": "kikko"}
+const PATTERNS := {"tanjiro": "ichimatsu", "zenitsu": "uroko", "nezuko": "asanoha", "akaza": "rashin", "inosuke": "kiba", "yor": "ibara", "lucy": "kikko", "claude": "fumi"}
 const PAD_COLORS := {"A": Color("5fc46a"), "B": Color("e2504a"), "X": Color("4c8fe8"), "Y": Color("e8bf3c")}
 const ARROWS := {1: Vector2(-1, 1), 2: Vector2(0, 1), 3: Vector2(1, 1), 4: Vector2(-1, 0), 6: Vector2(1, 0),
 	7: Vector2(-1, -1), 8: Vector2(0, -1), 9: Vector2(1, -1)}
@@ -485,6 +485,14 @@ static func pattern(canvas: CanvasItem, rect: Rect2, kind: String, color: Color,
 					for n in range(7):
 						hexagon.append(center + Vector2.from_angle(n * TAU / 6.0 + PI / 6.0) * cell * 0.38)
 					canvas.draw_polyline(hexagon, color, 1.0, true)
+				"fumi":
+					# Lines of handwriting (Claude): each row a line of verse in short pen strokes, the words
+					# of uneven length, so the rows never line up into a grid.
+					var word := (column * 5 + row * 3) % 7
+					if word != 0:
+						var length := cell * (0.55 + 0.4 * float(word % 3) / 2.0)
+						canvas.draw_polyline(PackedVector2Array([at + Vector2(0, cell * 0.6), at + Vector2(length * 0.3, cell * 0.36),
+							at + Vector2(length * 0.55, cell * 0.66), at + Vector2(length, cell * 0.44)]), color, 1.0, true)
 				"rashin":
 					for n in range(4):
 						var direction := Vector2.from_angle(n * PI / 4)

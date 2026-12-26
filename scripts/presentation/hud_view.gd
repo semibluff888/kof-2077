@@ -692,6 +692,13 @@ func _awakening_emblem(at: Vector2, cid: String, color: Color) -> void:
 		overlay.draw_polyline(hexagon, color, 1.2, true)
 		overlay.draw_circle(at, 5.2, color, true, -1.0, true)
 		overlay.draw_circle(at + Vector2(2.4, -1.6), 4.6, INK, true, -1.0, true)
+	elif cid == "claude":
+		# Her quill, writing (言灵): a curved feather with its shaft and a notch, and the nib at the foot.
+		overlay.draw_colored_polygon(PackedVector2Array([at + Vector2(-4.6, 4.2), at + Vector2(-5.2, -0.6), at + Vector2(-2.4, -5.2),
+			at + Vector2(2.6, -8.4), at + Vector2(8.4, -9.4), at + Vector2(7.4, -4.0), at + Vector2(4.4, -1.6), at + Vector2(4.9, 0.4),
+			at + Vector2(0.8, 3.6), at + Vector2(-3.0, 5.2)]), color)
+		overlay.draw_polyline(PackedVector2Array([at + Vector2(-5.0, 5.6), at + Vector2(-0.6, -0.8), at + Vector2(5.6, -6.8)]), INK, 1.3, true)
+		overlay.draw_line(at + Vector2(-4.2, 4.6), at + Vector2(-8.4, 9.4), color, 1.6, true)
 	elif cid == "nezuko":
 		var points := PackedVector2Array([at+Vector2(0,-9),at+Vector2(2,-2),at+Vector2(6,-5),at+Vector2(7,3),at+Vector2(2,8),at+Vector2(-3,8),at+Vector2(-7,3),at+Vector2(-5,-3),at+Vector2(-3,1)])
 		overlay.draw_colored_polygon(points, color)

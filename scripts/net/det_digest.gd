@@ -15,12 +15,14 @@ const LINES := {
 	"inosuke": {"intro": {"anim": 120, "at": 20, "ticks": 90}, "win": {"anim": 105, "at": 30, "ticks": 120}},
 	"yor": {"intro": {"anim": 120, "at": 12, "ticks": 80}, "win": {"anim": 105, "at": 24, "ticks": 110}},
 	"lucy": {"intro": {"anim": 120, "at": 16, "ticks": 90}, "win": {"anim": 105, "at": 20, "ticks": 140}},
+	"claude": {"intro": {"anim": 120, "at": 16, "ticks": 90}, "win": {"anim": 105, "at": 20, "ticks": 140}},
 }
 const MATCHES := [
 	{"label": "solo time-up", "teams": [["lucy"], ["akaza"]], "seeds": [701, 801], "first_round": 600},
 	{"label": "solo lines", "teams": [["yor"], ["inosuke"]], "seeds": [702, 802], "lines": true},
 	{"label": "team lines", "teams": [["tanjiro", "zenitsu", "nezuko"], ["akaza", "inosuke", "yor"]], "seeds": [709, 809], "lines": true},
 	{"label": "team", "teams": [["lucy", "yor", "akaza"], ["zenitsu", "tanjiro", "nezuko"]], "seeds": [713, 913]},
+	{"label": "pages", "teams": [["claude"], ["claude"]], "seeds": [719, 919]},
 	{"label": "team head starts", "teams": [["inosuke", "lucy", "tanjiro"], ["yor", "akaza", "zenitsu"]], "seeds": [717, 917],
 		"boosts": [{"meter": 200, "awaken": "start"}, {"meter_infinite": true, "awaken": "infinite"}]}]
 

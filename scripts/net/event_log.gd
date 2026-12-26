@@ -11,6 +11,7 @@ const KEY_FIELDS := {
 	"swing": ["move"], "super": ["move"], "projectile": ["move"], "projectile_end": ["move"],
 	"recover": ["move"], "cinematic_start": ["move"],
 	"throw": ["move", "defender"],
+	"page": ["move"], "page_end": ["why"], "page_call": ["why"], "focus": ["move"],
 	"land": ["kind"], "jump": ["dash", "back"], "dash": ["back"],
 	"awakening_start": ["quick"],
 	"voice": ["line"], "voice_skip": ["line"],

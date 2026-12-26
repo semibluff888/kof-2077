@@ -25,11 +25,19 @@ const AIR_CHAIN_LIMIT := 3
 const AIR_SPECIAL_LIMIT := 1
 const AIR_SPECIAL_MIN_HEIGHT := 20.0
 const GRAVITY := 0.42
+## Pages: how many one fighter keeps, how far behind the opponent it struck one settles, how far
+## past the fighters' limits it may hang, the ticks between two called home, and between two
+## strikes of one shot (DuelMove.projectile_hits).
+const PAGE_LIMIT := 3
+const PAGE_BEHIND := 40.0
+const PAGE_MARGIN := 20.0
+const PAGE_STAGGER := 4
+const SHOT_REHIT := 5
 ## Share of its dash speed a whiffed pass-through slides on with (DuelMove.cross_turn).
 const CROSS_SKID := 0.3
 const Flow = preload("res://scripts/round_flow.gd")
 const DetMath = preload("res://scripts/det_math.gd")
-const MODEL_REVISION := 6
+const MODEL_REVISION := 7
 const STATE_FIELDS: Array[StringName] = [&"fighters", &"wins", &"format", &"teams", &"eliminated",
 	&"fighting", &"drawn_out", &"replay_round", &"entering", &"phase", &"phase_frames", &"go_frames",
 	&"outro_ticks", &"outro_landed_at", &"outro_paths", &"victory_at", &"outro_tail_until",
@@ -38,7 +46,7 @@ const STATE_FIELDS: Array[StringName] = [&"fighters", &"wins", &"format", &"team
 	&"projectiles", &"next_instance", &"round_open_meter", &"round_open_hp", &"pending_healing",
 	&"intro_plan", &"opening_ticks", &"curtain_ticks", &"intro_skipped", &"skip_held",
 	&"previous_round_winner", &"round_characters", &"result_ticks", &"victory_anim_at",
-	&"win_voice_at", &"win_skipped", &"cinematic", &"cinematic_victory_form_slot"]
+	&"win_voice_at", &"win_skipped", &"cinematic", &"cinematic_victory_form_slot", &"pages"]
 const CONFIG_FIELDS: Array[StringName] = [&"catalog", &"moves", &"practice", &"awakening_infinite",
 	&"cinematic_moves", &"voice_lines", &"voice_skippers", &"opening_curtain", &"boosts"]
 const TRANSIENT_FIELDS: Array[StringName] = [&"events"]
@@ -90,6 +98,10 @@ var events: Array[Dictionary] = []
 var ticks: int = 0
 var throw_link: Dictionary = {}
 var projectiles: Array[Dictionary] = []
+## Pages hovering in the arena (DuelMove.page_ticks), oldest first: {"owner", "move" (the move
+## that left it), "x", "y", "from" (the x its shot ended at; the view glides it from there),
+## "facing", "age", "life"}. They strike nothing until a page_command turns them into shots.
+var pages: Array[Dictionary] = []
 var next_instance: int = 1
 var round_open_meter: Array[int] = [0, 0]
 var round_open_hp: Array[int] = [1000, 1000]
@@ -232,6 +244,7 @@ func start_round(meters: Array = []) -> void:
 	remaining = ROUND_TICKS
 	throw_link.clear()
 	projectiles.clear()
+	pages.clear()
 	hitstop = 0
 	super_freeze = 0
 	phase = "fight" if practice else "intro"
@@ -379,7 +392,7 @@ func _step(commands: Array) -> void:
 		a.hit_registry.append(segment)
 		contacts.append(_contact(a, d, a.move, a.attack_instance, segment, false))
 	for projectile in projectiles:
-		if projectile.life <= 0:
+		if projectile.life <= 0 or int(projectile.get("pause", 0)) > 0 or projectile.get("spent", false):
 			continue
 		var a: Fighter = fighters[projectile.owner]
 		var d: Fighter = fighters[1 - int(projectile.owner)]
@@ -387,8 +400,8 @@ func _step(commands: Array) -> void:
 		var bounds := projectile_box(projectile)
 		bounds = bounds.merge(Rect2(bounds.position - Vector2(projectile.vx, projectile.get("vy", 0.0)), bounds.size))
 		if bounds.intersects(d.hurtbox()) and _can_be_struck(d, a, move, projectile.instance, true):
-			contacts.append(_contact(a, d, move, projectile.instance, 0, true, projectile))
-			projectile.life = 0
+			contacts.append(_contact(a, d, move, projectile.instance, int(projectile.get("hits", 0)), true, projectile))
+			_spend_projectile(projectile, d)
 	var struck: Array[int] = []
 	# Determine trades before resolving either side. A blocked projectile or
 	# a throw interrupted on the same tick does not count as a trade.
@@ -420,7 +433,7 @@ func _step(commands: Array) -> void:
 		_tick_awakenings()
 		return
 	for f in fighters:
-		if f.move != null:
+		if f.move != null and not _holding(f):
 			f.move_frame += 1
 			_rush_whiff(f)
 			if f.move_frame >= f.move.total_frames():
@@ -857,6 +870,8 @@ func _advance(f: Fighter) -> void:
 				f.x += travel * f.facing
 			if f.move.projectile_speed != 0 and not f.projectile_spawned:
 				_spawn_projectile(f)
+			if not f.move.page_command.is_empty() and not f.projectile_spawned:
+				_call_pages(f)
 	elif f.dash_ticks > 0:
 		f.state = "dash"
 		f.x += f.dash_direction * (Arena.DASH_BACK_SPEED if f.dash_back else Arena.DASH_FORWARD_SPEED) * awakening_movement(f, true)
@@ -933,7 +948,7 @@ func _try_action(f: Fighter) -> void:
 			return
 		# Target-combo stages skip the cancel categories; chain limits still apply.
 		var follow_up: bool = selected in f.move.follow_ups.values()
-		if not f.connected or (not follow_up and selected.kind not in f.move.cancel_targets):
+		if not f.connected or (not follow_up and not f.move.cancels_into(selected)):
 			return
 		if f.move.cancel_requires_hit and not f.confirmed:
 			return
@@ -950,7 +965,7 @@ func _try_action(f: Fighter) -> void:
 			return
 		if selected.kind == "light" and int(f.chain_counts.get("light", 0)) >= 2:
 			return
-		if selected.kind in ["heavy", "skill", "super", "max"] and int(f.chain_counts.get(selected.kind, 0)) >= 1:
+		if selected.kind in ["heavy", "skill", "super", "max"] and int(f.chain_counts.get(selected.chain_key(), 0)) >= 1:
 			return
 	if selected.projectile_speed != 0:
 		for p in projectiles:
@@ -1000,6 +1015,9 @@ func move_meter_cost(f: Fighter, selected: Move) -> int:
 	return AWAKENING_MAX_COST if selected.kind == "max" and f.awakening_ticks > 0 else selected.meter_cost
 
 func _begin_move(f: Fighter, selected: Move) -> void:
+	if selected.hold_move != null and f.awakening_ticks > 0:
+		selected = selected.hold_move
+	f.hold_count = 0
 	var cost := move_meter_cost(f, selected)
 	f.attack_awakened = f.awakening_ticks > 0
 	_stop_dash(f)
@@ -1272,7 +1290,8 @@ func _record_chain(a: Fighter, attack: Move, instance: int) -> void:
 		return
 	a.chain_instances.append(instance)
 	if attack.stance != "air":
-		a.chain_counts[attack.kind] = int(a.chain_counts.get(attack.kind, 0)) + 1
+		var group := attack.chain_key()
+		a.chain_counts[group] = int(a.chain_counts.get(group, 0)) + 1
 		if attack.kind in ["light", "heavy"]:
 			a.chain_normals.append(attack.id)
 
@@ -1371,10 +1390,14 @@ func _resolve_contact(contact: Dictionary, trade: bool = false) -> void:
 			_rush_hold(a, d, attack, contact)
 		if d.hp == 0:
 			d.state = "knockdown"
+		_scatter_pages(d)
 		a.combo += 1
 		a.combo_damage += damage
 		a.combo_display = 100
-		if attack.kind in ["light", "heavy", "skill"] and not contact.get("guard_push", false):
+		# The later strikes of a shot thrown while awakened earn nothing either, even once a MAX
+		# has ended the awakening.
+		var spent: bool = contact.get("awakened", false) and contact.get("projectile", false) and attack.projectile_hits > 1
+		if attack.kind in ["light", "heavy", "skill"] and not contact.get("guard_push", false) and not spent:
 			_change_meter(a, int(damage * 0.25))
 		_change_meter(d, int(damage * 0.15))
 		events.append({"type": "hit", "position": contact.position, "attacker": contact.attacker,
@@ -1404,6 +1427,10 @@ func _spawn_projectile(f: Fighter) -> void:
 		"awakened": f.attack_awakened}
 	if f.move.projectile_vy != 0:
 		projectile.vy = f.move.projectile_vy
+	if f.move.projectile_hits > 1:
+		projectile.hits = 0
+	if f.move.projectile_pierce > 0:
+		projectile.pierce = f.move.projectile_pierce
 	projectiles.append(projectile)
 	events.append({"type": "projectile", "attacker": f.slot, "move": f.move.id})
 
@@ -1415,7 +1442,14 @@ func projectile_box(projectile: Dictionary) -> Rect2:
 	return rect
 
 func _advance_projectiles() -> void:
+	_tick_pages()
 	for p in projectiles:
+		if int(p.get("pause", 0)) > 0:
+			p.pause -= 1
+			continue
+		if p.get("call", "") == "recall":
+			_fly_home(p)
+			continue
 		p.x += p.vx
 		p.life -= 1
 		if p.has("vy"):
@@ -1426,14 +1460,129 @@ func _advance_projectiles() -> void:
 			p.life = 0
 		if p.life <= 0:
 			events.append({"type": "projectile_end", "attacker": p.owner, "move": p.move, "instance": p.instance, "position": Vector2(p.x, p.y)})
+			_leave_page(p, p.x)
 	for i in range(projectiles.size()):
 		for j in range(i + 1, projectiles.size()):
 			var a: Dictionary = projectiles[i]
 			var b: Dictionary = projectiles[j]
 			if a.life > 0 and b.life > 0 and a.owner != b.owner and projectile_box(a).intersects(projectile_box(b)):
-				a.life = 0
-				b.life = 0
+				_clash_projectile(a)
+				_clash_projectile(b)
 				events.append({"type": "clash", "position": Vector2((a.x + b.x) * 0.5, a.y)})
+
+func _clash_projectile(p: Dictionary) -> void:
+	if int(p.get("pierce", 0)) > 0:
+		p.pierce -= 1
+	else:
+		p.life = 0
+
+## A shot that touched the opponent. One that strikes several times stays on them for the next;
+## a called page strikes once and goes on; any other is spent, and may leave a page behind them.
+func _spend_projectile(p: Dictionary, d: Fighter) -> void:
+	if p.has("call"):
+		p.spent = true
+		return
+	if p.has("hits"):
+		p.hits += 1
+		if p.hits < moves[p.move].projectile_hits:
+			p.pause = SHOT_REHIT
+			return
+	p.life = 0
+	_leave_page(p, d.x + int(p.facing) * PAGE_BEHIND)
+
+# --- Pages (DuelMove.page_ticks) ---------------------------------
+
+func _leave_page(shot: Dictionary, x: float) -> void:
+	var move: Move = moves[shot.move]
+	if move.page_ticks <= 0:
+		return
+	var kept: Array = pages.filter(func(p: Dictionary) -> bool: return int(p.owner) == int(shot.owner))
+	if kept.size() >= PAGE_LIMIT:
+		_end_page(kept[0], "replaced")
+		pages.erase(kept[0])
+	var page := {"owner": shot.owner, "move": shot.move, "x": clampf(x, LEFT - PAGE_MARGIN, RIGHT + PAGE_MARGIN),
+		"y": minf(shot.y, FLOOR_Y - 14.0), "from": shot.x, "facing": shot.facing, "age": 0, "life": move.page_ticks}
+	pages.append(page)
+	events.append({"type": "page", "attacker": page.owner, "move": page.move, "position": Vector2(page.x, page.y)})
+
+func _end_page(page: Dictionary, why: String) -> void:
+	events.append({"type": "page_end", "attacker": page.owner, "why": why, "position": Vector2(page.x, page.y)})
+
+func _tick_pages() -> void:
+	if pages.is_empty():
+		return
+	for page in pages:
+		page.age += 1
+		page.life -= 1
+		if page.life <= 0:
+			_end_page(page, "timeout")
+	pages.assign(pages.filter(func(p: Dictionary) -> bool: return int(p.life) > 0))
+
+## A fighter who is hit or thrown loses its pages, those on their way home too.
+func _scatter_pages(f: Fighter) -> void:
+	for page in pages:
+		if int(page.owner) == f.slot:
+			_end_page(page, "scatter")
+	pages.assign(pages.filter(func(p: Dictionary) -> bool: return int(p.owner) != f.slot))
+	for p in projectiles:
+		if int(p.owner) == f.slot and p.get("call", "") == "recall" and p.life > 0:
+			p.life = 0
+			events.append({"type": "page_end", "attacker": f.slot, "why": "scatter", "position": Vector2(p.x, p.y)})
+
+## Every page of `f` becomes a shot of its current attack (one instance with the move's own
+## strike): called home one after another, or set off at once.
+func _call_pages(f: Fighter) -> void:
+	f.projectile_spawned = true
+	var shot: Move = f.move.page_shot
+	var called := 0
+	for page in pages:
+		if int(page.owner) != f.slot:
+			continue
+		var toward: int = 1 if f.x > page.x else -1
+		var p := {"owner": f.slot, "instance": f.attack_instance, "move": shot.id, "x": page.x, "y": page.y,
+			"vx": 0.0, "vy": 0.0, "facing": toward, "life": shot.projectile_lifetime,
+			"damage_percent": f.attack_damage_percent, "awakened": f.attack_awakened, "call": f.move.page_command}
+		if f.move.page_command == "recall":
+			p.pause = called * PAGE_STAGGER
+		else:
+			p.pierce = PAGE_LIMIT
+		projectiles.append(p)
+		called += 1
+		events.append({"type": "page_call", "attacker": f.slot, "why": f.move.page_command, "position": Vector2(page.x, page.y)})
+	if called > 0:
+		pages.assign(pages.filter(func(p: Dictionary) -> bool: return int(p.owner) != f.slot))
+
+## A page called home: straight to its owner's hand wherever that has moved to.
+func _fly_home(p: Dictionary) -> void:
+	var f: Fighter = fighters[p.owner]
+	var speed: float = moves[p.move].projectile_speed
+	var gap: float = f.x + f.facing * 14.0 - p.x
+	p.life -= 1
+	if absf(gap) <= speed or p.life <= 0:
+		p.life = 0
+		events.append({"type": "page_home", "attacker": f.slot, "position": Vector2(p.x, p.y)})
+		return
+	p.facing = 1 if gap > 0 else -1
+	p.vx = speed * int(p.facing)
+	p.vy = (f.y - 36.0 - p.y) * speed / absf(gap)
+	p.x += p.vx
+	p.y += p.vy
+
+## The current move waits on its hold_frame while the button stays down (DuelMove.hold_ticks).
+func _holding(f: Fighter) -> bool:
+	if f.move.hold_ticks <= 0 or f.move_frame != f.move.hold_frame or f.hold_count >= f.move.hold_ticks:
+		return false
+	if (f.input.last_buttons & (Commands.A | Commands.C)) == 0:
+		f.hold_count = f.move.hold_ticks
+		return false
+	f.hold_count += 1
+	if f.hold_count == f.move.hold_ticks:
+		f.move = f.move.hold_move
+		f.last_move = f.move.id
+		f.input.last_action = f.move.shown_name(false)
+		events.append({"type": "focus", "attacker": f.slot, "move": f.move.id})
+		return false
+	return true
 
 func _finish_round() -> void:
 	if phase != "fight":
@@ -1481,8 +1630,12 @@ func _finish_round() -> void:
 			eliminated[1 - round_winner] += 1
 		reason = "K.O." if mini(a, b) == 0 else "TIME UP"
 	finale = is_knockout() and round_winner >= 0 and has_won(round_winner)
+	pages.clear()
 	if not is_knockout():
 		projectiles.clear()
+	else:
+		# Pages on their way home steer by the fight; the outro only carries plain shots on.
+		projectiles.assign(projectiles.filter(func(p: Dictionary) -> bool: return not p.has("call")))
 	_prepare_defeats()
 	_schedule_ko_call()
 	events.append({"type": "round_end", "knockout": is_knockout(), "reason": reason, "winner": round_winner})
@@ -1916,7 +2069,7 @@ func save_state() -> Array:
 		pending_healing.duplicate(), intro_plan.duplicate(true), opening_ticks, curtain_ticks,
 		intro_skipped, skip_held.duplicate(), previous_round_winner, round_characters.duplicate(),
 		result_ticks, victory_anim_at, win_voice_at, win_skipped, _save_cinematic(),
-		cinematic_victory_form_slot]
+		cinematic_victory_form_slot, pages.duplicate(true)]
 
 ## Restores a save_state() result into the objects in place (views keep their references) and
 ## clears the events. The save is copied, never shared, so it can be loaded again.
@@ -1970,6 +2123,7 @@ func load_state(saved: Array) -> void:
 	win_skipped = saved[44]
 	cinematic = _load_cinematic(saved[45])
 	cinematic_victory_form_slot = saved[46]
+	pages.assign(saved[47].duplicate(true))
 	events.clear()
 
 ## A running cinematic's contact holds its DuelMove; its save holds the id.
@@ -2065,6 +2219,7 @@ func _start_throw(contact: Dictionary) -> void:
 	d.throw_role = "victim"
 	a.state = "throwing"
 	d.state = "thrown"
+	_scatter_pages(d)
 	events.append({"type": "grab", "attacker": a.slot, "position": Vector2(d.x, d.y - 35)})
 
 func _tech_throw() -> void:

@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="DuelMove" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/move_data.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/presentation/page_call.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+presentation = ExtResource("2")
+display_name = "绽页·书页"
+kind = "skill"
+startup = 1
+active = 1
+recovery = 1
+damage = 36
+blockstun = 16
+box = Rect2(0, 0, 0, 0)
+cancel_targets = PackedStringArray("super", "max")
+cancel_window = 26
+animation_id = "page_call"
+effect_id = "page_burst"
+chain_group = "page"
+hitstun = 36
+hitstop = 8
+push = 0.5
+launch = -4.8
+projectile_lifetime = 5
+projectile_box = Rect2(-36, -50, 72, 84)
+id = "claude_burst"

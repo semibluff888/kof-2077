@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="DuelMove" load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/move_data.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/presentation/page_call.tres" id="2"]
+[ext_resource type="Resource" path="res://moves/core/claude_recall.tres" id="3"]
+
+[resource]
+script = ExtResource("1")
+presentation = ExtResource("2")
+display_name = "召回"
+kind = "skill"
+startup = 10
+active = 4
+recovery = 24
+damage = 26
+hitstun = 34
+blockstun = 16
+hitstop = 6
+push = 0.4
+box = Rect2(4, -60, 62, 54)
+cancel_targets = PackedStringArray("light", "super", "max")
+cancel_window = 26
+cancel_requires_hit = true
+animation_id = "page_call"
+effect_id = "page_recall"
+page_command = "recall"
+page_shot = ExtResource("3")
+chain_group = "page"
+id = "claude_214B"

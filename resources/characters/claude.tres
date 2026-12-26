@@ -1,0 +1,99 @@
+[gd_resource type="Resource" script_class="CharacterDefinition" load_steps=30 format=3]
+
+[ext_resource type="Script" path="res://scripts/character_definition.gd" id="1"]
+[ext_resource type="Resource" path="res://moves/core/claude_5A.tres" id="2"]
+[ext_resource type="Resource" path="res://moves/core/claude_5B.tres" id="3"]
+[ext_resource type="Resource" path="res://moves/core/claude_5C.tres" id="4"]
+[ext_resource type="Resource" path="res://moves/core/claude_5D.tres" id="5"]
+[ext_resource type="Resource" path="res://moves/core/claude_2A.tres" id="6"]
+[ext_resource type="Resource" path="res://moves/core/claude_2B.tres" id="7"]
+[ext_resource type="Resource" path="res://moves/core/claude_2C.tres" id="8"]
+[ext_resource type="Resource" path="res://moves/core/claude_2D.tres" id="9"]
+[ext_resource type="Resource" path="res://moves/core/claude_jA.tres" id="10"]
+[ext_resource type="Resource" path="res://moves/core/claude_jB.tres" id="11"]
+[ext_resource type="Resource" path="res://moves/core/claude_jC.tres" id="12"]
+[ext_resource type="Resource" path="res://moves/core/claude_jD.tres" id="13"]
+[ext_resource type="Resource" path="res://moves/core/claude_236A.tres" id="14"]
+[ext_resource type="Resource" path="res://moves/core/claude_236C.tres" id="15"]
+[ext_resource type="Resource" path="res://moves/core/claude_623A.tres" id="16"]
+[ext_resource type="Resource" path="res://moves/core/claude_623C.tres" id="17"]
+[ext_resource type="Resource" path="res://moves/core/claude_214B.tres" id="18"]
+[ext_resource type="Resource" path="res://moves/core/claude_214D.tres" id="19"]
+[ext_resource type="Resource" path="res://moves/core/claude_super.tres" id="20"]
+[ext_resource type="Resource" path="res://moves/core/claude_max.tres" id="21"]
+[ext_resource type="Resource" path="res://moves/core/claude_throw.tres" id="22"]
+[ext_resource type="Resource" path="res://moves/core/claude_6B.tres" id="23"]
+[ext_resource type="Resource" path="res://moves/core/claude_3C.tres" id="24"]
+[ext_resource type="Resource" path="res://moves/core/claude_j236A.tres" id="25"]
+[ext_resource type="Resource" path="res://moves/core/claude_j236C.tres" id="26"]
+[ext_resource type="Resource" path="res://moves/core/claude_j214B.tres" id="27"]
+[ext_resource type="Resource" path="res://moves/core/claude_j214D.tres" id="28"]
+[ext_resource type="Resource" path="res://resources/awakening/claude.tres" id="awakening"]
+
+[resource]
+script = ExtResource("1")
+awakening = ExtResource("awakening")
+portrait_faces_right = true
+id = "claude"
+roster_order = 70
+display_name = "克劳德"
+epithet = "落笔成章，思无止境"
+win_quote = "真是个精彩的故事。"
+element_name = "言灵"
+role = "远程 · 布阵回收"
+accent = Color(0.93, 0.5, 0.34, 1)
+walk_speed = 2.0
+model_scale = 1.0
+visual_directory = "res://art/characters/claude/"
+state_animations = {
+"round_intro": "round_intro",
+"round_victory": "round_victory",
+"round_defeat": "round_defeat", "roll_forward": "roll_forward", "roll_back": "roll_back", "throw_forward": "throw_forward", "throw_back": "throw_success", "thrown_forward": "thrown_forward", "thrown_back": "thrown", "throw_tech": "throw_tech"}
+normals = {
+"5A": ExtResource("2"),
+"5B": ExtResource("3"),
+"5C": ExtResource("4"),
+"5D": ExtResource("5"),
+"2A": ExtResource("6"),
+"2B": ExtResource("7"),
+"2C": ExtResource("8"),
+"2D": ExtResource("9"),
+"jA": ExtResource("10"),
+"jB": ExtResource("11"),
+"jC": ExtResource("12"),
+"jD": ExtResource("13")
+}
+motions = {
+"236A": ExtResource("14"),
+"236C": ExtResource("15"),
+"623A": ExtResource("16"),
+"623C": ExtResource("17"),
+"214B": ExtResource("18"),
+"214D": ExtResource("19"),
+"super": ExtResource("20"),
+"max": ExtResource("21")
+}
+throw_move = ExtResource("22")
+command_normals = {
+"6B": ExtResource("23"),
+"3C": ExtResource("24")
+}
+air_motions = {
+"j236A": ExtResource("25"),
+"j236C": ExtResource("26"),
+"j214B": ExtResource("27"),
+"j214D": ExtResource("28")
+}
+advanced_list = Array[Dictionary]([{"input": "5A > A > C", "name": "五·七·五", "description": "三段派生，发生正好 5、7、5 帧；只有命中才能取消必杀"},
+{"input": "6 + B", "name": "划重点", "description": "羽毛笔当头划下，中段技须站防；只有命中才能取消必杀"},
+{"input": "3 + C", "name": "脚注", "description": "一行小字贴地扫过，须蹲防；命中击倒"},
+{"input": "236 + A/C 按住", "name": "言灵·俳句·凝思", "description": "按住约半秒再松开，书页变大，打三段，还能穿过对手一发飞行道具"},
+{"input": "j.A/B > j.C/D", "name": "空中连携", "description": "空中轻技接触后可接重技或空中必杀；每跳同招一次"}])
+move_list = Array[Dictionary]([{"input": "236 + A/C", "name": "言灵·俳句", "description": "放出书页，打中、被防或飞到头都会留下书签；最多三张，留八秒"},
+{"input": "214 + B", "name": "召回", "description": "近身挥击，所有书签飞回手中，从背后打中对手并拉近"},
+{"input": "214 + D", "name": "绽页", "description": "近身挥击，所有书签原地绽开，把附近的对手挑空"},
+{"input": "623 + A/C", "name": "寓言·千纸鹤", "description": "纸鹤盘旋冲天，对空"},
+{"input": "j.236 + A/C", "name": "断章", "description": "空中斜下放页，书签留在低处；命中击倒"},
+{"input": "j.214 + B/D", "name": "召回 / 绽页·空", "description": "空中短暂悬停，召回或绽开所有书签"},
+{"input": "236236 + A/C", "name": "十四行诗", "description": "十四行诗句依次扫过，多段 · 1格"},
+{"input": "236236 + A+C", "name": "鸿篇巨著", "description": "舞台化作摊开的巨书，写下结尾后合卷 · 2格 MAX"}])

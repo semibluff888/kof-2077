@@ -1,0 +1,26 @@
+[gd_resource type="Resource" script_class="DuelMove" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/move_data.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/presentation/footnote.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+presentation = ExtResource("2")
+display_name = "脚注"
+kind = "heavy"
+level = "low"
+startup = 13
+active = 3
+recovery = 22
+damage = 40
+hitstun = 30
+blockstun = 15
+hitstop = 6
+push = 0.9
+stance = "crouch"
+animation_id = "footnote"
+effect_id = "footnote"
+knockdown = true
+box = Rect2(10, -22, 116, 20)
+cancel_targets = PackedStringArray()
+id = "claude_3C"

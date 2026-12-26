@@ -22,8 +22,8 @@ func sync(delta: float, frozen: bool) -> void:
 	if actor == null or actor.fighter == null:
 		return
 	var cid: String = actor.fighter.character
-	# Akaza's, Nezuko's, Inosuke's, Yor's and Lucy's awakenings are drawn by their rebuilt effects (AkazaVfx, NezukoVfx, InosukeVfx, YorVfx, LucyVfx).
-	visible = actor.form_active() and cid not in ["akaza", "nezuko", "inosuke", "yor", "lucy"]
+	# Akaza's, Nezuko's, Inosuke's, Yor's, Lucy's and Claude's awakenings are drawn by their rebuilt effects (AkazaVfx, NezukoVfx, InosukeVfx, YorVfx, LucyVfx, ClaudeVfx).
+	visible = actor.form_active() and cid not in ["akaza", "nezuko", "inosuke", "yor", "lucy", "claude"]
 	if selected != cid:
 		selected = cid
 		textures.clear()

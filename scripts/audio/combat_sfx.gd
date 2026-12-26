@@ -1,5 +1,5 @@
 extends RefCounted
-const ELEMENT_KEYS := ["water_slash", "water_wheel", "iai", "thunder", "flame", "blood", "shockwave", "beast", "thorn", "net"]
+const ELEMENT_KEYS := ["water_slash", "water_wheel", "iai", "thunder", "flame", "blood", "shockwave", "beast", "thorn", "net", "word"]
 var bank: RefCounted
 ## Game mode ("cpu", "local", "practice"); kept for mode-specific announcer lines.
 var mode: String = ""
@@ -11,6 +11,8 @@ func resolve(events: Array, combat: RefCounted) -> Array[Dictionary]:
 	var out: Array[Dictionary] = []
 	var contacts := {}
 	var tech := false
+	# Claude's pages answering a 214: slot -> "recall" / "burst".
+	var called := {}
 	# An awakening that ends because the round ended, a blow was lethal or a MAX consumed it
 	# makes no sound of its own: the KO / MAX flash owns that moment.
 	var settled: bool = combat != null and str(combat.get("phase")) not in ["fight", "<null>"]
@@ -20,6 +22,8 @@ func resolve(events: Array, combat: RefCounted) -> Array[Dictionary]:
 			contacts[_contact_key(event)] = true
 		elif type == "throw_tech":
 			tech = true
+		elif type == "page_call":
+			called[int(event.get("attacker", 0))] = str(event.get("why", ""))
 		if type in ["round_end", "super", "ko_announce"] or bool(event.get("lethal", false)):
 			settled = true
 	var speed := 1.0
@@ -29,7 +33,7 @@ func resolve(events: Array, combat: RefCounted) -> Array[Dictionary]:
 		var before := out.size()
 		match str(event.get("type", "")):
 			"swing": _swing(out, event, combat)
-			"strike": _strike(out, event, combat, contacts)
+			"strike": _strike(out, event, combat, contacts, str(called.get(int(event.get("attacker", 0)), "")))
 			"hit": _hit(out, event, combat)
 			"block": _block(out, event, combat)
 			"grab": _add(out, "throw.grab", event, _x(event, combat, 1), 0.0, "", _key(event))
@@ -183,7 +187,7 @@ func _swing(out: Array[Dictionary], event: Dictionary, combat: RefCounted) -> vo
 		return
 	_add(out, "cloth.start", event, _fighter_x(combat, event), 0.0, "", _key(event))
 
-func _strike(out: Array[Dictionary], event: Dictionary, combat: RefCounted, contacts: Dictionary) -> void:
+func _strike(out: Array[Dictionary], event: Dictionary, combat: RefCounted, contacts: Dictionary, called: String = "") -> void:
 	var move := _move(combat, event)
 	var slot := int(event.get("attacker", 0))
 	var later: float = bank.mix_value("later_segment_db", -5.0) if int(event.get("segment", 0)) > 0 else 0.0
@@ -203,11 +207,31 @@ func _strike(out: Array[Dictionary], event: Dictionary, combat: RefCounted, cont
 		if not elem.is_empty():
 			_add(out, "element.%s.cast" % elem, event, x, later + bank.mix_value("awakened_normal_element_db", -9.0), "element", pin)
 		return
-	_add(out, "element.%s.cast" % elem, event, x, later + bank.mix_value("element_cast_db", -2.0), "element", pin)
+	var part := called if not called.is_empty() else _cast_part(cfg, move, int(event.get("segment", 0)))
+	if part != "cast":
+		# Pages that answer replace the flick of the hand that called them: one sound for one
+		# action. A line written is a new line each time; the book opens and shuts at full level.
+		if part == "write":
+			pin = "%s:%d" % [pin, int(event.get("segment", 0))]
+		else:
+			later = 0.0
+	_add(out, "element.%s.%s" % [elem, part], event, x, later + bank.mix_value("element_cast_db", -2.0), "element", pin)
 	# The swing only steps back when the element layer actually sounds (Zenitsu's thunder,
 	# Nezuko's blood and Inosuke's beast casts have no files yet).
 	var under: float = bank.mix_value("whoosh_under_cast_db", -7.0) if bank.has_sound("element.%s.cast" % elem) else 0.0
+	if part in ["write", "open", "close"]:
+		return
 	_add(out, whoosh, event, x, base + under, "", pin)
+
+## The element cue of a strike: "cast", or what the character's rules name for the move
+## (`first` and `last` for its first and last strike, `cast` for the ones between).
+func _cast_part(cfg: Dictionary, move: Resource, segment: int) -> String:
+	var own: Dictionary = cfg.get("moves", {}).get(str(move.id), {})
+	if segment <= 0 and own.has("first"):
+		return own.first
+	if segment >= move.hit_count() - 1 and own.has("last"):
+		return own.last
+	return own.get("cast", "cast")
 
 func _hit(out: Array[Dictionary], event: Dictionary, combat: RefCounted) -> void:
 	var move := _move(combat, event)

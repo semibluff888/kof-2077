@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="DuelMove" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/move_data.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/presentation/paper_crane.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+presentation = ExtResource("2")
+display_name = "寓言·千纸鹤·轻"
+kind = "skill"
+startup = 7
+active = 9
+recovery = 31
+damage = 71
+hitstun = 34
+blockstun = 16
+hitstop = 6
+push = 0.6
+box = Rect2(2, -92, 60, 85)
+cancel_targets = PackedStringArray("super", "max")
+cancel_window = 12
+animation_id = "paper_crane"
+effect_id = "paper_crane"
+anti_air_until = 9
+launch = -4.8
+knockdown = true
+id = "claude_623A"

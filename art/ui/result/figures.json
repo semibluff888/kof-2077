@@ -26,5 +26,9 @@
  "lucy": {
   "feet_x": 0.51,
   "height": 0.955
+ },
+ "claude": {
+  "feet_x": 0.5417,
+  "height": 0.99
  }
 }

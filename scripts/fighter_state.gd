@@ -15,7 +15,7 @@ const STATE_FIELDS: Array[StringName] = [&"character", &"slot", &"x", &"y", &"pr
 	&"reaction", &"combo", &"combo_damage", &"combo_display", &"combo_active", &"combo_instances",
 	&"chain_instances", &"chain_normals", &"chain_counts", &"juggle_instances", &"last_move",
 	&"rush_instance", &"rush_anchor", &"rush_facing", &"jump_duration", &"guard_cancel",
-	&"jump_hold"]
+	&"jump_hold", &"hold_count"]
 var character: String = ""
 var slot: int = 0
 var x: float = 200.0
@@ -72,6 +72,8 @@ var jump_duration: int = 0
 ## Ticks up was held since the press behind the jump, buffered ones included (a tap hops).
 ## Stops counting once the hold is long enough for a full jump.
 var jump_hold: int = 0
+## Ticks the current move has waited on its hold_frame with the button held (DuelMove.hold_ticks).
+var hold_count: int = 0
 var air_used_move: bool = false
 # Air moves started during the current jump (cancel repeat ban) and air specials used.
 var air_chain: Array[String] = []
@@ -175,7 +177,7 @@ func save_state() -> Array:
 		combo_damage, combo_display, combo_active, combo_instances.duplicate(true),
 		chain_instances.duplicate(), chain_normals.duplicate(), chain_counts.duplicate(true),
 		juggle_instances.duplicate(), last_move, rush_instance, rush_anchor, rush_facing, jump_duration, guard_cancel,
-		jump_hold]
+		jump_hold, hold_count]
 
 ## Restores a save_state() result into this object (views keep their reference). `moves` is
 ## the combat's id -> DuelMove table. The save is copied, never shared, so it can be loaded again.
@@ -256,6 +258,7 @@ func load_state(saved: Array, moves: Dictionary) -> void:
 	jump_duration = saved[73]
 	guard_cancel = saved[74]
 	jump_hold = saved[75]
+	hold_count = saved[76]
 
 func snapshot() -> Dictionary:
 	var saved := save_state()

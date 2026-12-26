@@ -12,6 +12,7 @@ const NezukoVfx = preload("res://scripts/presentation/vfx/nezuko_vfx.gd")
 const InosukeVfx = preload("res://scripts/presentation/vfx/inosuke_vfx.gd")
 const YorVfx = preload("res://scripts/presentation/vfx/yor_vfx.gd")
 const LucyVfx = preload("res://scripts/presentation/vfx/lucy_vfx.gd")
+const ClaudeVfx = preload("res://scripts/presentation/vfx/claude_vfx.gd")
 ## Character flavor for blade trails and impact motes (Akaza's, Nezuko's, Inosuke's and Yor's moves are all rebuilt).
 const FLAVORS := {"tanjiro": "water", "zenitsu": "thunder"}
 const CUT_CURVES := {
@@ -50,6 +51,7 @@ var nezuko: Node2D
 var inosuke: Node2D
 var yor: Node2D
 var lucy: Node2D
+var claude: Node2D
 
 func _ready() -> void:
 	var additive := CanvasItemMaterial.new()
@@ -132,16 +134,23 @@ func _ready() -> void:
 	lucy.actors = actors
 	lucy.glow = glow
 	add_child(lucy)
+	claude = ClaudeVfx.new()
+	claude.name = "ClaudeVfx"
+	claude.combat = combat
+	claude.camera = camera
+	claude.actors = actors
+	claude.glow = glow
+	add_child(claude)
 
 func _rebuilt(move: Resource) -> bool:
-	return (tanjiro != null and tanjiro.handles(move)) or (zenitsu != null and zenitsu.handles(move)) or (akaza != null and akaza.handles(move)) or (nezuko != null and nezuko.handles(move)) or (inosuke != null and inosuke.handles(move)) or (yor != null and yor.handles(move)) or (lucy != null and lucy.handles(move))
+	return (tanjiro != null and tanjiro.handles(move)) or (zenitsu != null and zenitsu.handles(move)) or (akaza != null and akaza.handles(move)) or (nezuko != null and nezuko.handles(move)) or (inosuke != null and inosuke.handles(move)) or (yor != null and yor.handles(move)) or (lucy != null and lucy.handles(move)) or (claude != null and claude.handles(move))
 
 ## Rebuilt supers draw their own charge through the freeze.
 func draws_charge(move: Resource) -> bool:
 	return move != null and move.is_super() and _rebuilt(move)
 
 func consume(events: Array) -> void:
-	for rebuilt in [tanjiro, zenitsu, akaza, nezuko, inosuke, yor, lucy]:
+	for rebuilt in [tanjiro, zenitsu, akaza, nezuko, inosuke, yor, lucy, claude]:
 		if rebuilt != null:
 			rebuilt.consume(events)
 	# A tech also emits clash for the combat contract; render one clear escape cue.
@@ -226,7 +235,7 @@ func reset_effects() -> void:
 	screen_flash = 0
 	trauma = 0
 	time = 0
-	for rebuilt in [tanjiro, zenitsu, akaza, nezuko, inosuke, yor, lucy]:
+	for rebuilt in [tanjiro, zenitsu, akaza, nezuko, inosuke, yor, lucy, claude]:
 		if rebuilt != null:
 			rebuilt.reset()
 
@@ -235,7 +244,7 @@ func _process(delta: float) -> void:
 	if freeze:
 		return
 	time += delta
-	for rebuilt in [tanjiro, zenitsu, akaza, nezuko, inosuke, yor, lucy]:
+	for rebuilt in [tanjiro, zenitsu, akaza, nezuko, inosuke, yor, lucy, claude]:
 		if rebuilt != null:
 			rebuilt.frac = Engine.get_physics_interpolation_fraction() if rebuilt.interpolate else 0.0
 			rebuilt.advance(delta)

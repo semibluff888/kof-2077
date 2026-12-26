@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="DuelMove" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/move_data.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/presentation/magnum_opus.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+presentation = ExtResource("2")
+display_name = "鸿篇巨著"
+kind = "max"
+startup = 11
+active = 60
+recovery = 34
+damage = 289
+hitstun = 35
+blockstun = 15
+hitstop = 2
+push = 0.2
+meter_cost = 200
+freeze_frames = 18
+travel = 0.0
+knockdown = true
+hit_frames = PackedInt32Array(11, 15, 19, 23, 27, 31, 35, 39, 43, 47, 51, 55, 59, 63, 69)
+animation_id = "magnum_opus"
+effect_id = "magnum_opus"
+box = Rect2(-8, -130, 220, 125)
+id = "claude_max"

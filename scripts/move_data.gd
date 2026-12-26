@@ -75,6 +75,27 @@ extends Resource
 @export var cross_reach: float = 0.0
 @export var cross_float: float = 0.0
 @export var cross_fling: Vector2 = Vector2.ZERO
+# Pages (Claude's 书签). A shot of a move with page_ticks leaves a page
+# hovering where it ends (past the opponent it touched, where its flight ran out, on the
+# floor) for that many ticks; it has no hitbox. A move with a page_command calls every page
+# of its fighter on its first active frame: "recall" flies them back through the opponent,
+# "burst" sets them off where they hang. page_shot is what a called page strikes with; all
+# of it is one attack with the move itself.
+@export var page_ticks: int = 0
+@export var page_command: String = ""
+@export var page_shot: Resource
+# Counts (one per chain) and cancels (cancel_targets) under this name instead of `kind`, so
+# a page call may follow the skill that left the page. Empty: the kind.
+@export var chain_group: String = ""
+# A shot that strikes this many times, and how many opposing shots it survives.
+@export var projectile_hits: int = 1
+@export var projectile_pierce: int = 0
+# Holding A or C on move frame hold_frame waits there; after hold_ticks the move goes on as
+# hold_move (same startup), let go earlier it goes on as itself. An awakened fighter gets
+# hold_move at once.
+@export var hold_frame: int = 0
+@export var hold_ticks: int = 0
+@export var hold_move: Resource
 
 func total_frames() -> int:
 	return startup + active + recovery
@@ -112,7 +133,15 @@ func segment_progress(frame: int) -> float:
 	return float(frame - segment_start(index)) / maxi(1, segment_end(index) - segment_start(index) - 1)
 
 func hit_count() -> int:
-	return maxi(1, hit_frames.size())
+	return maxi(maxi(1, hit_frames.size()), projectile_hits)
+
+## What this move counts as in a chain.
+func chain_key() -> String:
+	return kind if chain_group.is_empty() else chain_group
+
+## Whether this move's contact may be cancelled into `next`.
+func cancels_into(next: DuelMove) -> bool:
+	return next.kind in cancel_targets or (not next.chain_group.is_empty() and next.chain_group in cancel_targets)
 
 func segment_damage(index: int, scale_percent: int = 100, attack_percent: int = 100, defense_percent: int = 100) -> int:
 	var count := hit_count()

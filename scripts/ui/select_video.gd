@@ -2,6 +2,8 @@ extends Control
 const SHADER = preload("res://scripts/ui/shaders/stacked_alpha.gdshader")
 const DEBOUNCE := 0.18
 const FADE := 0.28
+## Share of the clip's width that fades out on the side facing the screen's centre.
+const INNER_FEATHER := 0.07
 ## Headless runs keep the poster only (the decoder works there but slows every UI suite);
 ## tests that exercise real playback switch this on.
 static var headless_playback := false
@@ -102,6 +104,10 @@ func _apply_layout(node: Control, source: Resource) -> void:
 	paint.set_shader_parameter("lift", lift / node.size.y)
 	paint.set_shader_parameter("colour_end", height / total)
 	paint.set_shader_parameter("matte_start", (height + gutter) / total)
+	var box: Array = layout.get("upright", [0, 0, 0, 0])
+	paint.set_shader_parameter("upright", Vector4(float(box[0]) / float(frame[0]), float(box[1]) / height,
+		float(box[2]) / float(frame[0]), float(box[3]) / height))
+	paint.set_shader_parameter("inner_feather", float(layout.get("inner_feather", INNER_FEATHER)))
 
 func _start() -> void:
 	pending = -1.0

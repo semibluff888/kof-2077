@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="DuelMove" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/move_data.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/presentation/sonnet.tres" id="2"]
+
+[resource]
+script = ExtResource("1")
+presentation = ExtResource("2")
+display_name = "十四行诗"
+kind = "super"
+startup = 8
+active = 56
+recovery = 34
+damage = 182
+hitstun = 35
+blockstun = 15
+hitstop = 2
+push = 0.3
+meter_cost = 100
+freeze_frames = 12
+travel = 0.0
+knockdown = true
+hit_frames = PackedInt32Array(8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48, 52, 56, 60)
+animation_id = "sonnet"
+effect_id = "sonnet"
+box = Rect2(-8, -82, 170, 77)
+id = "claude_super"

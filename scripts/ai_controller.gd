@@ -84,7 +84,11 @@ func match_command(model: Combat, slot: int) -> Dictionary:
 		if p.owner != slot and p.life > 0:
 			shots.append({"x": p.x, "y": p.y, "vx": p.vx, "vy": p.get("vy", 0.0), "move": p.move,
 				"instance": p.instance})
-	return command(model.fighters[slot].observable(), model.fighters[1 - slot].observable(), shots,
+	var me: Dictionary = model.fighters[slot].observable()
+	for p: Dictionary in model.pages:
+		if p.owner == slot:
+			me.get_or_add("pages", []).append({"x": p.x, "y": p.y})
+	return command(me, model.fighters[1 - slot].observable(), shots,
 		model.hitstop > 0 or model.super_freeze > 0)
 
 func _chance(percent: int) -> bool:
@@ -391,7 +395,13 @@ func _follow_up(me: Dictionary, distance: float) -> String:
 	if move.stance == "air":
 		return "C" if "heavy" in move.cancel_targets and _chance(tune.confirm) else ""
 	if move.kind == "skill" or move.knockdown:
-		return _finisher(me, move, distance)
+		var finisher := _finisher(me, move, distance)
+		if finisher.is_empty() and "page" in move.cancel_targets and me.has("pages") and _chance(tune.confirm):
+			# The page just laid hangs behind them: call it back through them.
+			return "214B" if distance > 70 or _chance(65) else "214D"
+		if finisher.is_empty() and move.page_command == "recall" and "light" in move.cancel_targets and distance <= Tactics.reach(tactics.definition.normals["2A"]) and _chance(tune.confirm):
+			return "2A"
+		return finisher
 	if move.kind == "light":
 		if not _chance(tune.confirm):
 			return ""

@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="MovePresentation" load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/presentation/move_presentation.gd" id="1"]
+
+[ext_resource type="Texture2D" path="res://art/ui/super-titles/sonnet.png" id="2"]
+
+[resource]
+script = ExtResource("1")
+shape = "blade"
+color = Color(0.98, 0.5, 0.3, 1)
+sound_key = "swing"
+trail_count = 2
+trail_alpha = 0.14
+body_opacity = 0.88
+glow_strength = 0.55
+particle_scale = 1.0
+super_tier = 1
+trail_interval = 0.06
+trail_lifetime = 0.24
+trail_color = Color(1, 0.8, 0.46, 1)
+trail_end_color = Color(0.93, 0.47, 0.3, 1)
+title_texture = ExtResource("2")
